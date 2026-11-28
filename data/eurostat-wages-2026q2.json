@@ -1,0 +1,178 @@
+{
+  "dataset": "lc_lci_r2_q",
+  "base": "2022-Q2",
+  "latest": "2026-Q2",
+  "retrieved": "2026-11-28",
+  "filters": {
+    "freq": "Q",
+    "s_adj": "SCA",
+    "unit": "I20",
+    "lcstruct": "D11",
+    "geo": "EL"
+  },
+  "rows": [
+    {
+      "code": "B-S",
+      "label": "Industry, construction and services (except activities of households as employers and extra-territorial organisations and bodies)",
+      "base": 104.1,
+      "baseFlag": null,
+      "latest": 133.6,
+      "latestFlag": null,
+      "change": 28.34
+    },
+    {
+      "code": "B",
+      "label": "Mining and quarrying",
+      "base": 87.5,
+      "baseFlag": null,
+      "latest": 118.7,
+      "latestFlag": null,
+      "change": 35.66
+    },
+    {
+      "code": "C",
+      "label": "Manufacturing",
+      "base": 102.5,
+      "baseFlag": null,
+      "latest": 132.2,
+      "latestFlag": null,
+      "change": 28.98
+    },
+    {
+      "code": "D",
+      "label": "Electricity, gas, steam and air conditioning supply",
+      "base": 109.1,
+      "baseFlag": null,
+      "latest": 130.5,
+      "latestFlag": null,
+      "change": 19.62
+    },
+    {
+      "code": "E",
+      "label": "Water supply; sewerage, waste management and remediation activities",
+      "base": 102.4,
+      "baseFlag": null,
+      "latest": 133.1,
+      "latestFlag": null,
+      "change": 29.98
+    },
+    {
+      "code": "F",
+      "label": "Construction",
+      "base": 104.1,
+      "baseFlag": null,
+      "latest": 144.6,
+      "latestFlag": null,
+      "change": 38.9
+    },
+    {
+      "code": "G",
+      "label": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+      "base": 98.6,
+      "baseFlag": null,
+      "latest": 136.4,
+      "latestFlag": null,
+      "change": 38.34
+    },
+    {
+      "code": "H",
+      "label": "Transportation and storage",
+      "base": 113.4,
+      "baseFlag": null,
+      "latest": 163.5,
+      "latestFlag": null,
+      "change": 44.18
+    },
+    {
+      "code": "I",
+      "label": "Accommodation and food service activities",
+      "base": 120.4,
+      "baseFlag": null,
+      "latest": 175.9,
+      "latestFlag": null,
+      "change": 46.1
+    },
+    {
+      "code": "J",
+      "label": "Information and communication",
+      "base": 111.6,
+      "baseFlag": null,
+      "latest": 156.3,
+      "latestFlag": null,
+      "change": 40.05
+    },
+    {
+      "code": "K",
+      "label": "Financial and insurance activities",
+      "base": 108.2,
+      "baseFlag": null,
+      "latest": 141.9,
+      "latestFlag": null,
+      "change": 31.15
+    },
+    {
+      "code": "L",
+      "label": "Real estate activities",
+      "base": 98.9,
+      "baseFlag": null,
+      "latest": 133.3,
+      "latestFlag": null,
+      "change": 34.78
+    },
+    {
+      "code": "M",
+      "label": "Professional, scientific and technical activities",
+      "base": 124.1,
+      "baseFlag": null,
+      "latest": 157.3,
+      "latestFlag": null,
+      "change": 26.75
+    },
+    {
+      "code": "N",
+      "label": "Administrative and support service activities",
+      "base": 114.7,
+      "baseFlag": null,
+      "latest": 152.1,
+      "latestFlag": null,
+      "change": 32.61
+    },
+    {
+      "code": "P",
+      "label": "Education",
+      "base": 101.4,
+      "baseFlag": null,
+      "latest": 117.2,
+      "latestFlag": null,
+      "change": 15.58
+    },
+    {
+      "code": "Q",
+      "label": "Human health and social work activities",
+      "base": 97.7,
+      "baseFlag": null,
+      "latest": 100.0,
+      "latestFlag": null,
+      "change": 2.35
+    },
+    {
+      "code": "R",
+      "label": "Arts, entertainment and recreation",
+      "base": 88.0,
+      "baseFlag": null,
+      "latest": 143.6,
+      "latestFlag": null,
+      "change": 63.18
+    },
+    {
+      "code": "S",
+      "label": "Other service activities",
+      "base": 94.8,
+      "baseFlag": null,
+      "latest": 131.1,
+      "latestFlag": null,
+      "change": 38.29
+    }
+  ],
+  "url": "https://ec.europa.eu/eurostat/databrowser/product/view/lc_lci_r2_q?lang=en"
+}

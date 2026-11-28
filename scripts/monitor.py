@@ -7,6 +7,12 @@ from pathlib import Path
 NOW=dt.datetime.now(dt.timezone.utc).isoformat()
 BASE='https://bigboy87.github.io/misthos-axias/'
 SOURCES={
+ 'lci':('Eurostat · δείκτης ωριαίων μισθών D11','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?lang=EN&geo=EL&lcstruct=D11&s_adj=SCA&unit=I20&nace_r2=B-S&lastTimePeriod=5'),
+ 'hotel_cba':('ΟΜΕΔ · Ξενοδοχοϋπάλληλοι','https://www.omed.gr/el/print/2324952'),
+ 'food_cba':('ΟΜΕΔ · Επισιτισμός','https://www.omed.gr/el/print/2485435'),
+ 'omed':('ΟΜΕΔ · συλλογικές ρυθμίσεις','https://www.omed.gr/el'),
+ 'elstat':('ΕΛΣΤΑΤ · ημερολόγιο δημοσιεύσεων','https://www.statistics.gr/el/web/guest/calendar'),
+ 'randstad':('Randstad HR Trends','https://www.randstad.gr/hr-trends/'),
  'aade':('ΑΑΔΕ','https://www.aade.gr/deltia-typoy-anakoinoseis'),
  'labour':('Υπουργείο Εργασίας','https://ypergasias.gov.gr/'),
  'finance':('Υπουργείο Οικονομικών','https://minfin.gov.gr/'),
@@ -44,8 +50,14 @@ def request(url):
 def source(key,old):
  name,url=SOURCES[key];out={'name':name,'url':url,'ok':False}
  try:
-  b,enc=request(url);p=Parser();p.feed(b.decode(enc,errors='replace'));visible=' '.join(p.parts)
-  if len(visible)<300:raise ValueError('Insufficient page content')
+  b,enc=request(url);p=Parser();
+  if key=='lci':
+   j=json.loads(b); times=j.get('dimension',{}).get('time',{}).get('category',{}).get('index',{}); vals=j.get('value',{});
+   if not times or not vals:raise ValueError('Empty Eurostat response')
+   visible=json.dumps({'periods':times,'values':vals,'status':j.get('status',{})},sort_keys=True)
+  else:
+   p.feed(b.decode(enc,errors='replace'));visible=' '.join(p.parts)
+  if key!='lci' and len(visible)<300:raise ValueError('Insufficient page content')
   if re.search(r'captcha|access denied|verify you are human',visible[:250].lower()):raise ValueError('Blocked page')
   # Hash visible content, not tracking IDs or JS. Changes may be cosmetic.
   digest=hashlib.sha256(norm(visible).encode()).hexdigest()
