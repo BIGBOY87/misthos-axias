@@ -1,0 +1,78 @@
+{
+  "dataset": "earn_ses22_28",
+  "year": 2022,
+  "retrieved": "2026-11-28",
+  "filters": {
+    "freq": "A",
+    "sex": "T",
+    "indic_se": "ERN",
+    "age": "TOTAL",
+    "sizeclas": "GE10",
+    "unit": "EUR",
+    "geo": "EL",
+    "time": "2022"
+  },
+  "rows": [
+    {
+      "code": "TOTAL",
+      "label": "Total",
+      "annualMean": 24513,
+      "flag": null
+    },
+    {
+      "code": "OC1",
+      "label": "Managers",
+      "annualMean": 58807,
+      "flag": null
+    },
+    {
+      "code": "OC2",
+      "label": "Professionals",
+      "annualMean": 30221,
+      "flag": null
+    },
+    {
+      "code": "OC3",
+      "label": "Technicians and associate professionals",
+      "annualMean": 27170,
+      "flag": null
+    },
+    {
+      "code": "OC4",
+      "label": "Clerical support workers",
+      "annualMean": 24048,
+      "flag": null
+    },
+    {
+      "code": "OC5",
+      "label": "Service and sales workers",
+      "annualMean": 19153,
+      "flag": null
+    },
+    {
+      "code": "OC6",
+      "label": "Skilled agricultural, forestry and fishery workers",
+      "annualMean": 19297,
+      "flag": null
+    },
+    {
+      "code": "OC7",
+      "label": "Craft and related trades workers",
+      "annualMean": 23912,
+      "flag": null
+    },
+    {
+      "code": "OC8",
+      "label": "Plant and machine operators and assemblers",
+      "annualMean": 23208,
+      "flag": null
+    },
+    {
+      "code": "OC9",
+      "label": "Elementary occupations",
+      "annualMean": 18094,
+      "flag": null
+    }
+  ],
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/earn_ses22_28/default/table?lang=en"
+}

@@ -1,0 +1,139 @@
+{
+  "dataset": "earn_ses_monthly",
+  "year": 2022,
+  "retrieved": "2026-11-28",
+  "filters": {
+    "freq": "A",
+    "nace_r2": "B-S_X_O",
+    "worktime": "FT",
+    "age": "TOTAL",
+    "sex": "T",
+    "geo": "EL",
+    "time": "2022"
+  },
+  "rows": [
+    {
+      "code": "TOTAL",
+      "label": "Total",
+      "mean": 1584,
+      "mean_flag": null,
+      "median": 1274,
+      "median_flag": null,
+      "d1": 816,
+      "d1_flag": null,
+      "d9": 2566,
+      "d9_flag": null
+    },
+    {
+      "code": "OC1",
+      "label": "Managers",
+      "mean": null,
+      "mean_flag": null,
+      "median": null,
+      "median_flag": null,
+      "d1": null,
+      "d1_flag": null,
+      "d9": null,
+      "d9_flag": null
+    },
+    {
+      "code": "OC2",
+      "label": "Professionals",
+      "mean": null,
+      "mean_flag": null,
+      "median": null,
+      "median_flag": null,
+      "d1": null,
+      "d1_flag": null,
+      "d9": null,
+      "d9_flag": null
+    },
+    {
+      "code": "OC3",
+      "label": "Technicians and associate professionals",
+      "mean": null,
+      "mean_flag": null,
+      "median": null,
+      "median_flag": null,
+      "d1": null,
+      "d1_flag": null,
+      "d9": null,
+      "d9_flag": null
+    },
+    {
+      "code": "OC4",
+      "label": "Clerical support workers",
+      "mean": null,
+      "mean_flag": null,
+      "median": null,
+      "median_flag": null,
+      "d1": null,
+      "d1_flag": null,
+      "d9": null,
+      "d9_flag": null
+    },
+    {
+      "code": "OC5",
+      "label": "Service and sales workers",
+      "mean": null,
+      "mean_flag": null,
+      "median": null,
+      "median_flag": null,
+      "d1": null,
+      "d1_flag": null,
+      "d9": null,
+      "d9_flag": null
+    },
+    {
+      "code": "OC6",
+      "label": "Skilled agricultural, forestry and fishery workers",
+      "mean": null,
+      "mean_flag": null,
+      "median": null,
+      "median_flag": null,
+      "d1": null,
+      "d1_flag": null,
+      "d9": null,
+      "d9_flag": null
+    },
+    {
+      "code": "OC7",
+      "label": "Craft and related trades workers",
+      "mean": null,
+      "mean_flag": null,
+      "median": null,
+      "median_flag": null,
+      "d1": null,
+      "d1_flag": null,
+      "d9": null,
+      "d9_flag": null
+    },
+    {
+      "code": "OC8",
+      "label": "Plant and machine operators and assemblers",
+      "mean": null,
+      "mean_flag": null,
+      "median": null,
+      "median_flag": null,
+      "d1": null,
+      "d1_flag": null,
+      "d9": null,
+      "d9_flag": null
+    },
+    {
+      "code": "OC9",
+      "label": "Elementary occupations",
+      "mean": null,
+      "mean_flag": null,
+      "median": null,
+      "median_flag": null,
+      "d1": null,
+      "d1_flag": null,
+      "d9": null,
+      "d9_flag": null
+    }
+  ],
+  "source": "https://ec.europa.eu/eurostat/databrowser/product/view/earn_ses_monthly?lang=en",
+  "metadata": "https://ec.europa.eu/eurostat/cache/metadata/EN/earn_ses2022_esqrs_el.htm",
+  "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_ses_monthly?lang=EN&geo=EL&time=2022"
+}
