@@ -1,0 +1,1624 @@
+<!DOCTYPE html>
+<html lang="el"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Μισθός Αξίας | Public Beta 4.0</title><style>
+:root{--navy:#0b1f3a;--deep:#071426;--teal:#0d9488;--mint:#5eead4;--bg:#f3f6fa;--text:#172b44;--muted:#60728a;--line:#dce5ee;--white:#fff}*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,'Segoe UI',sans-serif;color:var(--text);background:var(--bg)}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:#087c77}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #5eead4;outline-offset:2px}.shell{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:100vh}.side{background:var(--deep);color:white;padding:28px 20px;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:11px;margin:0 0 28px}.logo{width:42px;height:42px;border-radius:13px;background:#123653;display:grid;place-items:center;color:var(--mint);flex-shrink:0}.brand b{font-size:17px;letter-spacing:.02em}.brand small{display:block;font-size:10px;letter-spacing:.22em;color:#91b5cc}.nav{display:grid;gap:5px}.nav button{border:0;background:none;color:#a9bfd2;padding:11px 12px;text-align:left;border-radius:9px;display:flex;gap:11px;align-items:center;font-size:14px}.nav button.active{background:#183957;color:#fff;box-shadow:inset 3px 0 var(--mint)}.nav button:hover{background:#19334d}.nav .num{font-size:10px;color:#75a8bc;font-variant-numeric:tabular-nums}.sidefoot{margin-top:auto;padding:24px 8px 0;font-size:12px;color:#93a8bc}.main{padding:26px 38px 45px;max-width:1460px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}.eyebrow{font-size:11px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:#60728a}.tag{display:inline-block;border:1px solid var(--line);background:white;padding:5px 10px;border-radius:20px;font-size:11px;color:var(--muted);white-space:nowrap}.hero{padding:30px 32px;border-radius:20px;background:linear-gradient(120deg,#0b1f3a,#153e5a);color:#fff;position:relative;overflow:hidden;margin-bottom:22px}.hero:after{content:'';position:absolute;right:-120px;top:-160px;width:380px;height:380px;border:1px solid #ffffff19;border-radius:50%;box-shadow:0 0 0 40px #ffffff07,0 0 0 80px #ffffff05;pointer-events:none}.hero>*{position:relative;z-index:1}.hero .eyebrow{color:#72e8d6}.hero h1{font-size:clamp(25px,3.1vw,40px);line-height:1.2;margin:9px 0;letter-spacing:-.035em;max-width:760px}.hero p{margin:9px 0 20px;color:#c7dbe7;max-width:680px}.actions{display:flex;gap:9px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:white;color:var(--navy);font-weight:650;padding:9px 15px;border-radius:9px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}.btn:hover{filter:brightness(.96)}.btn.primary{background:var(--teal);border-color:var(--teal);color:#fff}.hero .btn.primary{background:var(--mint);color:#0b1f3a;border-color:var(--mint)}.hero .btn:not(.primary){color:white;background:#ffffff12;border-color:#ffffff35}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:16px}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{border:1px solid var(--line);border-radius:15px;background:#fff;padding:19px 21px;min-width:0;box-shadow:0 3px 12px #112e4c05}.panel h2,.panel h3{margin:0 0 10px;line-height:1.3}.panel h2{font-size:20px}.panel h3{font-size:16px}.panel p{margin:8px 0}.metric{display:flex;flex-direction:column;gap:4px}.metric .label{font-size:12px;font-weight:700;color:var(--muted)}.metric .value{font-size:clamp(23px,2.5vw,32px);font-weight:800;letter-spacing:-.04em;line-height:1.25;overflow-wrap:anywhere}.metric .sub{font-size:12px;color:var(--muted)}.metric.target{background:#0b1f3a;color:white;border-color:#0b1f3a}.target .label,.target .sub{color:#b5cde0}.target .value{color:#5eead4}.small{font-size:12px;color:var(--muted)}.warning{border-left:3px solid #b38a42;background:#fbf7ef;padding:11px 14px;border-radius:0 8px 8px 0;color:#795a24;font-size:13px;margin:12px 0}.notice{background:#eef7f7;border-left:3px solid var(--teal);padding:11px 14px;border-radius:0 8px 8px 0;color:#245b59;font-size:13px;margin:12px 0}.titleline{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:16px 0 12px}.titleline h2{font-size:24px;margin:0;letter-spacing:-.025em}.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{display:grid;gap:5px;min-width:0}.field label{font-weight:650;font-size:12px;color:#43576c}.field.full{grid-column:1/-1}input:not([type=checkbox]),select,textarea{width:100%;border:1px solid #cddae5;padding:10px 12px;border-radius:8px;background:white;color:var(--text);min-width:0}textarea{min-height:105px;resize:vertical}.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.check{display:flex;align-items:start;gap:8px;padding:8px;border:1px solid var(--line);border-radius:8px;font-size:13px}.check input{accent-color:var(--teal);margin-top:4px}.barrow{margin:13px 0}.barlabel{display:flex;justify-content:space-between;gap:10px;font-size:13px}.bar{height:9px;border-radius:8px;background:#e6edf3;overflow:hidden;margin-top:6px}.bar>i{display:block;background:var(--teal);height:100%;border-radius:8px}.bar.gray>i{background:#8ea2b7}.bar.dark>i{background:#28496c}.listrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.listrow:last-child{border-bottom:0}.listrow>div{min-width:0;overflow-wrap:anywhere}.listrow b{font-size:14px}.section{display:none}.section.active{display:block}.stack{display:grid;gap:14px}.split{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}.textout{white-space:pre-wrap;background:#f4f7fa;border-radius:9px;padding:14px;font-size:14px;overflow-wrap:anywhere}.danger{color:#a33b35}.footer{padding:18px 0;color:var(--muted);font-size:11px;border-top:1px solid var(--line);margin-top:28px}.empty{color:var(--muted);padding:16px 0}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:11px}td a{overflow-wrap:anywhere}.mini{font-size:12px;padding:6px 10px}.divider{height:1px;background:var(--line);margin:14px 0}.kpi{font-size:22px;font-weight:750}.spaced{margin-top:14px}.section>.panel{margin-bottom:14px}@media(max-width:900px){.shell{grid-template-columns:1fr}.side{position:static;height:auto;padding:15px}.brand{margin-bottom:12px}.nav{display:flex;overflow-x:auto}.nav button{white-space:nowrap}.sidefoot{display:none}.main{padding:18px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}}@media(max-width:540px){.grid,.grid.two,.form,.checks{grid-template-columns:1fr}.hero{padding:22px}.main{padding:12px}.panel{padding:15px}.top{align-items:start}.titleline{align-items:start;flex-wrap:wrap}}@media print{.side,.top,.actions,.footer,button,.no-print{display:none!important}.shell{display:block}.main{padding:0}.hero{background:white;color:#172b44;border:1px solid #aaa}.hero p,.hero .eyebrow{color:#172b44}.metric.target{background:white;color:#172b44;border-color:#aaa}.target .label,.target .sub,.target .value{color:#172b44}.panel{break-inside:avoid}.grid{grid-template-columns:repeat(3,1fr)}}
+[hidden]{display:none!important}
+@media print{.side,.topbar,.actions,button{display:none!important}.shell{display:block!important}.section:not(.active){display:none!important}.panel,.hero{break-inside:avoid;box-shadow:none!important;color:#111!important;background:#fff!important}.hero h1{color:#111!important}body{background:#fff!important;color:#111!important}.textout{white-space:pre-wrap}}
+#cmpResult{white-space:pre-wrap}
+</style></head><body><div class="shell"><aside class="side"><div class="brand"><div class="logo"><svg fill="none" height="27" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 28 28" width="27"><path d="M4 23V5M4 23h20M8 18l5-6 4 3 7-9M19 6h5v5"></path></svg></div><div><b>ΜΙΣΘΟΣ ΑΞΙΑΣ</b><small>MISTHOSAXIAS</small></div></div><div class="eyebrow" style="color:#88a6bc;margin:0 10px 9px">Η πλατφόρμα σου</div><nav class="nav" id="nav"></nav><div class="sidefoot">Έκδοση 4.0 · Public Beta<br/>Επεξεργασία στη συσκευή σου.<br/><br/>Ελλάδα · 2026</div></aside><main class="main"><div class="top"><div><div class="eyebrow">Η επαγγελματική σου αξία, με αριθμούς</div><span class="small" id="topProfile"></span></div><span class="tag">Λειτουργική beta · 2026</span></div>
+<section class="section active" id="home"><div class="hero"><div class="eyebrow">Μισθός Αξίας / Dashboard</div><h1>Μάθε τι αξίζεις.<br/>Διεκδίκησε αυτό που αξίζεις.</h1><p>Νόμιμες αποδοχές, στοιχεία αγοράς και ενδεικτικός στόχος διαπραγμάτευσης. Τρεις διαφορετικές απαντήσεις, όχι ένας αυθαίρετος αριθμός.</p><div class="actions"><button class="btn primary" onclick="go('profile')">Επεξεργασία προφίλ →</button><button class="btn" onclick="example()">Φόρτωση παραδείγματος</button></div><p class="small">PUBLIC BETA · Νομοθεσία 2026 · Οι εκτιμήσεις δεν αποτελούν επίσημη μισθοδοσία ή εγγυημένη αποτίμηση αγοράς.</p><div class="actions"><button class="btn" onclick="window.print()">Εκτύπωση / PDF αναφοράς</button></div></div><div id="dashboard"></div></section>
+<section class="section" id="profile"><div class="titleline"><h2>Επαγγελματικό προφίλ</h2><button class="btn mini" onclick="resetProfile()">Νέο κενό προφίλ</button></div><div class="panel"><p class="small">Συμπλήρωσε τα πραγματικά στοιχεία. Η ηλικία και τα τέκνα επηρεάζουν μόνο τα καθαρά ποσά, όχι τον επαγγελματικό στόχο.</p><form id="profileForm"><div class="form" id="profileFields"></div><div class="divider"></div><h3>Δεξιότητες</h3><div class="checks" id="skillFields"></div><div class="field spaced"><label for="customSkills">Πρόσθετες δεξιότητες (μία ανά γραμμή)</label><textarea id="customSkills"></textarea></div><div class="actions spaced"><button class="btn primary" type="submit">Αποθήκευση και αξιολόγηση →</button></div></form></div></section>
+<section class="section" id="payroll"><div class="titleline"><h2>Μισθοδοσία &amp; εργοδοτικό κόστος</h2><span class="tag">Εκτίμηση 14 αποδοχών</span></div><div class="split"><div class="panel"><h3>Παράμετροι υπολογισμού</h3><form class="form" id="payForm"><div class="field full"><label>Κατεύθυνση</label><select id="payDirection"><option value="gross">Μικτά → καθαρά</option><option value="net">Καθαρά → μικτά</option></select></div><div class="field"><label>Ποσό ανά καταβολή (€)</label><input id="payAmount" max="100000" min="0" required="" step=".01" type="number" value="1500"/></div><div class="field"><label>Βάση ποσού</label><select id="payPeriod"><option value="14">14 αποδοχές</option><option value="12">12 ισοδύναμες αποδοχές</option></select></div><div class="field"><label>Ηλικιακή ομάδα</label><select id="payAge"><option value="over_30">Άνω των 30</option><option value="26_to_30">26–30</option><option value="under_25">Έως 25</option></select></div><div class="field"><label>Εξαρτώμενα τέκνα</label><select id="payKids"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option></select></div><div class="field"><label>Εισφορές εργαζομένου (%)</label><input id="payEfka" max="30" min="0" required="" step=".01" type="number" value="13.37"/></div><div class="field"><label>Εισφορές εργοδότη (%) · δική σου παραδοχή</label><input id="payEmployer" max="60" min="0" required="" step=".01" type="number" value="21.79"/></div><div class="field full"><button class="btn primary" type="submit">Υπολογισμός</button></div></form><p class="small">Εκτίμηση από τον υπάρχοντα φορολογικό μηχανισμό. Ο εργοδοτικός συντελεστής είναι επεξεργάσιμη παραδοχή, όχι εξακριβωμένο ΚΠΚ. Δεν καλύπτονται όλα τα ειδικά καθεστώτα .</p></div><div class="stack" id="payResult"></div></div><div class="panel" style="margin-top:16px"><h3>Σύγκριση μισθών και προσφορών</h3><p class="small">Σύγκρινε δύο μηνιαίους μισθούς με 14 καταβολές και τις ίδιες παραμέτρους ηλικίας, τέκνων και εισφορών που έχεις ορίσει παραπάνω.</p><div class="form"><div class="field"><label for="cmpA">Σήμερα</label><input id="cmpA" max="100000" min="0" step="0.01" type="number" value="1100"/></div><div class="field"><label for="cmpB">Νέα προσφορά</label><input id="cmpB" max="100000" min="0" step="0.01" type="number" value="1400"/></div><div class="field"><label for="cmpBasis">Βάση ποσών</label><select id="cmpBasis"><option value="net">Καθαρά</option><option value="gross">Μικτά</option></select></div></div><div class="actions"><button class="btn primary" onclick="compare4()">Σύγκριση</button></div><div class="textout spaced" id="cmpResult" role="status"></div></div></section>
+<section class="section" id="rights"><div class="titleline"><h2>Εργατικά δικαιώματα</h2><span class="tag">Πηγή: Υπουργείο Εργασίας</span></div><div id="rightsBase"></div><div class="grid two"><div class="panel"><h3>Τριετίες · έλεγχος σεναρίου</h3><p class="small">Δήλωσε την ήδη αναγνωρισμένη προϋπηρεσία, χωρίς το διάστημα αναστολής 14/02/2012–31/12/2023. Δεν αρκεί η συνολική εμπειρία.</p><div class="form"><div class="field"><label>Αναγνωρισμένες τριετίες</label><input id="triCount" max="6" min="0" step="1" type="number" value="1"/></div><div class="field"><label>Κατηγορία</label><select id="triKind"><option value="employee">Υπάλληλος</option><option value="manual">Εργατοτεχνίτης</option></select></div><div class="field full"><label>Συμβατικές ώρες εβδομάδας (υπάλληλος)</label><input id="triHours" max="40" min="1" type="number" value="40"/></div></div><div class="notice" id="triResult"></div></div><div class="panel"><h3>Προσαυξήσεις · αριθμητικό σενάριο</h3><p class="small">Εισάγεις το κατάλληλο ωρομίσθιο και ποσοστό βάσει της περίπτωσής σου. Δεν γίνεται αυτόματος νομικός χαρακτηρισμός υπερεργασίας, υπερωρίας ή αργίας.</p><div class="form"><div class="field"><label>Βασικό ωρομίσθιο (€)</label><input id="hourRate" min="0" step=".01" type="number" value="7"/></div><div class="field"><label>Ώρες</label><input id="extraHours" min="0" step=".5" type="number" value="5"/></div><div class="field full"><label>Προσαύξηση (%)</label><input id="premium" min="0" type="number" value="20"/></div></div><div class="notice" id="extraResult"></div></div></div><div class="panel"><h3>Συλλογικές συμβάσεις και επίσημες πηγές</h3><p>Το γενικό κατώτατο δεν υποκαθιστά κλαδική ή επιχειρησιακή ΣΣΕ. Για ειδικότητα, επιδόματα, ωράριο και αναγνωρίσιμη προϋπηρεσία απαιτείται ξεχωριστός έλεγχος.</p><div class="actions"><a class="btn" href="https://ypergasias.gov.gr/ergasiakes-scheseis/syllogikes-ergasiakes-sxeseis/katotatos-misthos/" rel="noopener" target="_blank">Κατώτατος &amp; τριετίες ↗</a><a class="btn" href="https://www.omed.gr/" rel="noopener" target="_blank">ΟΜΕΔ · Συλλογικές ρυθμίσεις ↗</a><a class="btn" href="https://www.hli.gov.gr/" rel="noopener" target="_blank">Επιθεώρηση Εργασίας ↗</a></div></div></section>
+<section class="section" id="jobs"><div class="titleline"><h2>Θέσεις εργασίας &amp; αγορά</h2><span class="tag">Χωρίς κατασκευασμένες αγγελίες</span></div><div class="grid two"><div class="panel"><h3>Αναζήτηση πραγματικών θέσεων</h3><p class="small">Άνοιγμα στοχευμένης αναζήτησης στις εξωτερικές πλατφόρμες. Δεν γίνεται συλλογή ή αναδημοσίευση αγγελιών.</p><div id="jobLinks"></div></div><div class="panel"><h3>Ανάλυση αγγελίας</h3><p class="small">Επικόλλησε το κείμενο μιας πραγματικής αγγελίας. Η βασική αντιστοίχιση χρησιμοποιεί λέξεις-κλειδιά. Η ανάλυση είναι τοπική, χωρίς εξωτερικό AI.</p><textarea id="adText" placeholder="Επικόλλησε εδώ την αγγελία…"></textarea><button class="btn primary spaced" onclick="analyze()">Ανάλυση απαιτήσεων</button><div id="adResult"></div></div></div><div class="panel"><h3>Καταχώριση συγκρίσιμων αποδοχών</h3><p class="small">Μόνο θέσεις αντίστοιχης ειδικότητας, περιοχής και ωραρίου. Τα στοιχεία δηλώνονται από τον χρήστη και δεν πιστοποιούνται αυτόματα. Η διάμεσος παραμένει ξεχωριστή από τον στόχο.</p><form class="form" id="marketForm"><div class="field"><label>Τίτλος θέσης</label><input id="mTitle" required=""/></div><div class="field"><label>URL πηγής</label><input id="mUrl" placeholder="https://…" required="" type="url"/></div><div class="field"><label>Μικτά / ελάχιστο (€ ανά μήνα)</label><input id="mMin" min="1" required="" step=".01" type="number"/></div><div class="field"><label>Μικτά / μέγιστο (προαιρετικό)</label><input id="mMax" min="1" step=".01" type="number"/></div><div class="field"><label>Καταβολές</label><select id="mPeriod"><option value="14">14</option><option value="12">12</option></select></div><div class="field"><label>Ημερομηνία παρατήρησης</label><input id="mDate" required="" type="date"/></div><div class="field full"><button class="btn primary" type="submit">Προσθήκη δείγματος</button></div></form><div class="spaced" id="marketList"></div></div></section>
+<section class="section" id="career"><div class="titleline"><h2>Καριέρα &amp; βιογραφικό</h2><span class="tag">Τοπική ανάλυση κειμένου</span></div><div class="grid two"><div class="panel"><h3>Ανίχνευση δεξιοτήτων στο βιογραφικό</h3><p class="small">Επικόλλησε μόνο τις επαγγελματικές ενότητες χωρίς ονόματα, διευθύνσεις ή άλλα προσωπικά στοιχεία. Το κείμενο δεν αποθηκεύεται.</p><textarea id="cvText" placeholder="Εμπειρία, προσόντα, λογισμικά, πιστοποιήσεις…"></textarea><div class="actions spaced"><button class="btn primary" onclick="cvScan()">Εντοπισμός δεξιοτήτων</button><button class="btn" onclick="document.getElementById('cvText').value='';document.getElementById('cvResult').innerHTML=''">Καθαρισμός</button></div><div id="cvResult"></div></div><div class="panel"><h3>Σύμβουλος διαπραγμάτευσης</h3><p class="small">Επιχείρημα με βάση τα πραγματικά προσόντα σου, χωρίς εγγυημένες αυξήσεις.</p><select id="negMode" onchange="renderNegotiation()"><option value="current_employer">Στον σημερινό εργοδότη</option><option value="new_offer">Σε νέα προσφορά</option></select><div class="textout spaced" id="negText"></div><button class="btn spaced" onclick="downloadText('MisthosAxias_Diapragmatefsi.txt',document.getElementById('negText').textContent)">Λήψη κειμένου</button></div></div><div class="panel"><h3>Συναφείς ρόλοι &amp; επόμενο επαγγελματικό βήμα</h3><p class="small">Ενδεικτική αντιστοίχιση με τον κατάλογο ρόλων του αρχικού ZIP, όχι αγγελίες ή εγγυημένες θέσεις.</p><div id="roles"></div></div></section>
+<section class="section" id="data"><div class="titleline"><h2>Δεδομένα &amp; ιδιωτικότητα</h2></div><div class="panel"><h3>Τοπική βάση μισθολογικών δεδομένων</h3><p>Οι καταχωρίσεις αγγελιών παραμένουν στη συγκεκριμένη συσκευή. Δεν υπάρχει κοινόχρηστη βάση σε αυτή την έκδοση.</p><div class="actions"><button class="btn primary" onclick="exportMarket()">Εξαγωγή μόνο συγκρίσιμων μισθών (CSV)</button><button class="btn" onclick="go('jobs')">Διαχείριση δειγμάτων</button></div><div class="divider"></div><h3>Διαχείριση τοπικών δεδομένων</h3><button class="btn danger" onclick="clearAll()">Διαγραφή αποθηκευμένου προφίλ και δειγμάτων</button><p class="small">Η εφαρμογή δεν ζητά ΑΦΜ, ΑΜΚΑ, ονοματεπώνυμο ή κωδικούς. Δεν αποστέλλει προφίλ ή κείμενο σε διακομιστή. Οι εξωτερικοί σύνδεσμοι μεταφέρουν τον χρήστη σε ανεξάρτητες ιστοσελίδες.</p></div><div class="panel"><h3>Αποθήκευση και απόρρητο</h3><p>Οι υπολογισμοί εκτελούνται στη συσκευή. Από προεπιλογή, το προφίλ και τα δείγματα διατηρούνται μόνο για την τρέχουσα συνεδρία. Προαιρετικά μπορείς να τα αποθηκεύσεις στον συγκεκριμένο browser. Σε κοινόχρηστη συσκευή άφησε αυτή την επιλογή απενεργοποιημένη.</p><label><input id="keepLocal" style="width:auto" type="checkbox"/> Αποθήκευση προφίλ και δειγμάτων στη συσκευή</label><p class="small">Η απενεργοποίηση διαγράφει το αποθηκευμένο αντίγραφο. Δεν χρησιμοποιούνται cookies λογαριασμού, analytics ή πληρωμές από τον κώδικα της beta. Ο πάροχος φιλοξενίας ενδέχεται να καταγράφει τεχνικά στοιχεία πρόσβασης. Εξωτερικές πλατφόρμες έχουν δικούς τους όρους και πολιτικές.</p><button class="btn" onclick="exportProfile4()">Εξαγωγή τοπικού προφίλ (JSON)</button></div></section>
+<section class="section" id="method"><div class="titleline"><h2>Μεθοδολογία &amp; διαφάνεια</h2></div><div class="panel"><h3>Τρεις διαφορετικές έννοιες</h3><div class="listrow"><div><b>1 · Νομοθετημένο όριο</b><p class="small">Γενικός κατώτατος + δηλωμένες αναγνωρισμένες τριετίες + αναλογία ωραρίου. Δεν περιλαμβάνονται αυτόματα ΣΣΕ.</p></div></div><div class="listrow"><div><b>2 · Παρατηρούμενη αγορά</b><p class="small">Διάμεσος μόνο καταχωρισμένων συγκρίσιμων μικτών αποδοχών. Δείγματα κάτω των 3 δεν εμφανίζονται ως αξιόπιστη αγορά. Ακόμη και περισσότερα δεν είναι αντιπροσωπευτική έρευνα.</p></div></div><div class="listrow"><div><b>3 · Στόχος διαπραγμάτευσης</b><p class="small">Ο ευρετικός αλγόριθμος του ZIP, χωρίς αυτόματη ανάμειξη με λίγα δείγματα αγοράς και χωρίς αύξηση στόχου για υπέρβαση ωραρίου. Το εύρος ±14% είναι σενάριο, όχι στατιστικό διάστημα εμπιστοσύνης.</p></div></div><div class="divider"></div><h3>Πηγές και όρια έκδοσης</h3><p>Έλεγχος παραμέτρων 28/11/2026: <a href="https://minfin.gov.gr/forologiki-politiki/forologikos-odigos/forologia-eisodimatos/" rel="noopener" target="_blank">ΥΠΕΘΟΟ · κλίμακα και μείωση φόρου</a> · <a href="https://www.e-efka.gov.gr/el/sychnes-eroteseis/asphalisi-eisphores/asphalismenoi/misthotoi-0/genikes-eroteseis" rel="noopener" target="_blank">e-ΕΦΚΑ · πλαφόν 7.761,94 €</a>. Οι κανόνες υπολογισμού αφορούν το 2026, όχι το 2027.</p><p>Κατώτατος μισθός 920 € και ημερομίσθιο 41,09 € από 01/04/2026, όπως δημοσιεύθηκαν από το Υπουργείο Εργασίας. <a href="https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/" rel="noopener" target="_blank">Επίσημη ανακοίνωση</a>.</p><p>Οι υπολογισμοί καθαρών βασίζονται στο αρχικό TypeScript της εφαρμογής και είναι ενδεικτικοί. Δεν έχει ολοκληρωθεί πλήρης λογιστικός ή νομικός έλεγχος της φορολογικής κλίμακας, του πλαφόν, των ειδικών εισφορών και λοιπών περιπτώσεων. Δεν εκτελείται ζωντανός έλεγχος νομοθεσίας.</p><p>Η δημόσια beta εκτελεί τους υπολογισμούς στον browser. Λογαριασμοί, συγκεντρωτικά δεδομένα, AI μέσω server και πληρωμές δεν είναι ενεργά στη δημόσια beta.</p></div><div class="panel"><h3>Πηγές &amp; ενημέρωση</h3><p>Έτος αναφοράς: 2026. Τελευταίος έλεγχος βασικών παραμέτρων: 28/11/2026. <a href="https://minfin.gov.gr/forologiki-politiki/forologikos-odigos/forologia-eisodimatos/" rel="noopener noreferrer" target="_blank">Φορολογία εισοδήματος</a> · <a href="https://ypergasias.gov.gr/ergasiakes-scheseis/syllogikes-ergasiakes-sxeseis/katotatos-misthos/" rel="noopener noreferrer" target="_blank">Κατώτατος μισθός</a> · <a href="https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-52026" rel="noopener noreferrer" target="_blank">e-ΕΦΚΑ 5/2026</a>.</p><p>Η ενημέρωση κανόνων απαιτεί νέα έκδοση και ανθρώπινο έλεγχο. Η εφαρμογή δεν υπολογίζει 2027. Το εύρος στόχου είναι ευρετική εκτίμηση, όχι αντιπροσωπευτική έρευνα. Χρησιμοποίησε πραγματικές αγγελίες για σύγκριση.</p><button class="btn" onclick="reportIssue4()">Δημιουργία αναφοράς προβλήματος (TXT)</button><p class="small">Το αρχείο δεν αποστέλλεται αυτόματα. Περιγράφεις το πρόβλημα χωρίς προσωπικά στοιχεία και το προωθείς στον διαχειριστή.</p></div></section><footer class="footer">Μισθός Αξίας · Μάθε τι αξίζεις. Διεκδίκησε αυτό που αξίζεις. · 3.0 Beta · Ενδεικτικοί υπολογισμοί, όχι εκκαθάριση μισθοδοσίας.</footer></main></div>
+<script>const modules={"data/greekLaborData":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.ROLE_CATALOG = exports.ILLUSTRATIVE_ACCOUNTING_PROFILE = exports.EMPTY_PROFILE = exports.GENERAL_SKILLS_BY_INDUSTRY = exports.ACCOUNTING_SKILLS = exports.AUTONOMY_OPTIONS = exports.RESPONSIBILITY_OPTIONS = exports.EDUCATION_OPTIONS = exports.REGION_OPTIONS = exports.INDUSTRY_OPTIONS = exports.VERIFIED_STATUTORY_SOURCE = void 0;
+exports.createDefaultLegislationSnapshot = createDefaultLegislationSnapshot;
+exports.isAccountingRelatedTitle = isAccountingRelatedTitle;
+exports.normalizeGreekText = normalizeGreekText;
+exports.getSkillsCatalogForProfile = getSkillsCatalogForProfile;
+exports.buildExternalJobSearchLinks = buildExternalJobSearchLinks;
+const salary_1 = require("../types/salary");
+exports.VERIFIED_STATUTORY_SOURCE = {
+    verified: true,
+    sourceTitle: 'Υπουργείο Εργασίας και Κοινωνικής Ασφάλισης',
+    sourceRef: 'ΚΥΑ 8934 / ΦΕΚ Β΄ 1759 (27.03.2026)',
+    effectiveDate: '01/04/2026',
+    sourceUrl: 'https://ypergasias.gov.gr',
+    monthlyEmployeeGross14: 920.0,
+    dailyManualGross: 41.09,
+    workingDaysPerMonthFactor: 22,
+    caveat: 'Αφορά νόμιμο κατώτατο όριο πλήρους απασχόλησης (14 μισθοί/έτος). Οι προσαυξήσεις τριετιών ισχύουν μόνο για αναγνωρισμένη προϋπηρεσία προ 14/02/2012 και μετά την 01/01/2024 βάσει του ν. 5053/2023. Κλαδικές ΣΣΕ ενδέχεται να ορίζουν υψηλότερα όρια.',
+};
+function createDefaultLegislationSnapshot(periodDate = new Date().toISOString().slice(0, 10)) {
+    return {
+        periodDate,
+        checkedAt: new Date().toISOString(),
+        syncStatus: 'verified_archive',
+        statusMessage: `Επαληθευμένη βάση νομοθεσίας (${exports.VERIFIED_STATUTORY_SOURCE.sourceRef})`,
+        verified: true,
+        sourceTitle: exports.VERIFIED_STATUTORY_SOURCE.sourceTitle,
+        sourceRef: exports.VERIFIED_STATUTORY_SOURCE.sourceRef,
+        effectiveDate: exports.VERIFIED_STATUTORY_SOURCE.effectiveDate,
+        sourceUrl: exports.VERIFIED_STATUTORY_SOURCE.sourceUrl,
+        monthlyEmployeeGross14: exports.VERIFIED_STATUTORY_SOURCE.monthlyEmployeeGross14,
+        dailyManualGross: exports.VERIFIED_STATUTORY_SOURCE.dailyManualGross,
+        workingDaysPerMonthFactor: exports.VERIFIED_STATUTORY_SOURCE.workingDaysPerMonthFactor,
+        trietiaEmployeePercentPerStep: 10,
+        trietiaEmployeeMaxSteps: 3,
+        trietiaManualPercentPerStep: 5,
+        trietiaManualMaxSteps: 6,
+        caveat: exports.VERIFIED_STATUTORY_SOURCE.caveat,
+        activeUpdates: [
+            'Κατώτατος μισθός υπαλλήλων πλήρους απασχόλησης: 920,00 € μικτά/μήνα (14 μισθοί/έτος).',
+            'Κατώτατο ημερομίσθιο εργατοτεχνιτών: 41,09 € μικτά/ημέρα.',
+            'Τριετίες εν ισχύ (ν. 5053/2023): +10% ανά τριετία (έως 3) για υπαλλήλους, +5% ανά τριετία (έως 6) για εργατοτεχνίτες.',
+        ],
+        groundingSources: [
+            {
+                title: 'Υπουργείο Εργασίας — Κατώτατος Μισθός',
+                url: 'https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-scheseis/amoivi/katotatos-misthos-katotato-imeromisthio/',
+            },
+        ],
+    };
+}
+exports.INDUSTRY_OPTIONS = [
+    { id: salary_1.IndustryCategory.Accounting, label: 'Λογιστικά, Φοροτεχνικά & Οικονομικά' },
+    { id: salary_1.IndustryCategory.Technology, label: 'Πληροφορική, Λογισμικό & Δεδομένα' },
+    { id: salary_1.IndustryCategory.Administration, label: 'Διοίκηση, Γραμματεία & HR' },
+    { id: salary_1.IndustryCategory.Sales, label: 'Πωλήσεις, Μάρκετινγκ & Εμπόριο' },
+    { id: salary_1.IndustryCategory.Technical, label: 'Μηχανική, Τεχνικά & Παραγωγή' },
+    { id: salary_1.IndustryCategory.HealthcareEducation, label: 'Υγεία, Εκπαίδευση & Υπηρεσίες' },
+    { id: salary_1.IndustryCategory.Other, label: 'Άλλος Κλάδος (Ελεύθερος Τίτλος)' },
+];
+exports.REGION_OPTIONS = [
+    {
+        id: salary_1.RegionId.Attica,
+        label: 'Αττική (Αθήνα / Πειραιάς)',
+        shortLabel: 'Αθήνα',
+        costFactorPercent: 12,
+        note: 'Αυξημένο κόστος στέγασης/μετακίνησης και μεγαλύτερη συγκέντρωση εταιρικών ρόλων.',
+    },
+    {
+        id: salary_1.RegionId.Thessaloniki,
+        label: 'Θεσσαλονίκη',
+        shortLabel: 'Θεσσαλονίκη',
+        costFactorPercent: 7,
+        note: 'Δεύτερο μεγαλύτερο αστικό κέντρο με ανταγωνιστική αγορά υπηρεσιών και τεχνολογίας.',
+    },
+    {
+        id: salary_1.RegionId.MajorUrban,
+        label: 'Μεγάλα Αστικά Κέντρα (Πάτρα, Ηράκλειο, Λάρισα, Βόλος)',
+        shortLabel: 'Πάτρα / Ηράκλειο',
+        costFactorPercent: 4,
+        note: 'Περιφερειακά αστικά κέντρα με σταθερή ζήτηση εξειδικευμένων στελεχών.',
+    },
+    {
+        id: salary_1.RegionId.IslandsTourism,
+        label: 'Νησιωτική Ελλάδα & Τουριστικοί Προορισμοί',
+        shortLabel: 'Νησιά',
+        costFactorPercent: 8,
+        note: 'Υψηλό εποχικό κόστος διαβίωσης/στέγασης και αυξημένη πίεση στελέχωσης.',
+    },
+    {
+        id: salary_1.RegionId.MainlandRegional,
+        label: 'Υπόλοιπη Ηπειρωτική Ελλάδα',
+        shortLabel: 'Επαρχία',
+        costFactorPercent: 0,
+        note: 'Βασική περιφερειακή αναφορά χωρίς προσαύξηση κόστους μητρόπολης.',
+    },
+    {
+        id: salary_1.RegionId.RemoteGreece,
+        label: 'Απομακρυσμένη Εργασία (Remote εντός Ελλάδας)',
+        shortLabel: 'Remote',
+        costFactorPercent: 8,
+        note: 'Πρόσβαση σε εθνική αγορά εργοδοτών ανεξαρτήτως τόπου κατοικίας.',
+    },
+];
+exports.EDUCATION_OPTIONS = [
+    {
+        id: salary_1.EducationLevel.SecondaryIek,
+        label: 'Δευτεροβάθμια Εκπαίδευση / ΙΕΚ / ΣΑΕΚ',
+        percentDelta: 0,
+    },
+    {
+        id: salary_1.EducationLevel.Bachelor,
+        label: 'Πτυχίο ΑΕΙ / ΤΕΙ',
+        percentDelta: 8,
+    },
+    {
+        id: salary_1.EducationLevel.MasterPhd,
+        label: 'Μεταπτυχιακό (MSc / MBA) ή Διδακτορικό',
+        percentDelta: 15,
+    },
+    {
+        id: salary_1.EducationLevel.ProfessionalLicense,
+        label: 'Άδεια Άσκησης Επαγγέλματος / Ανώτερη Πιστοποίηση (π.χ. Λογιστή Α΄/Β΄, ΤΕΕ)',
+        percentDelta: 13,
+    },
+];
+exports.RESPONSIBILITY_OPTIONS = [
+    {
+        id: salary_1.ResponsibilityLevel.Execution,
+        label: 'Εκτέλεση καθορισμένων εργασιών',
+        description: 'Εργασία βάσει συγκεκριμένων οδηγιών με τακτικό έλεγχο.',
+        percentDelta: 0,
+    },
+    {
+        id: salary_1.ResponsibilityLevel.Independent,
+        label: 'Ανεξάρτητη διαχείριση χαρτοφυλακίου / έργων',
+        description: 'Αυτόνομη διεκπεραίωση πελατών, φακέλων ή παραδοτέων.',
+        percentDelta: 14,
+    },
+    {
+        id: salary_1.ResponsibilityLevel.SignOffLegal,
+        label: 'Υπογραφή, συμμόρφωση ή κανονιστική ευθύνη',
+        description: 'Τελικός έλεγχος δηλώσεων, υπογραφή πράξεων ή ευθύνη προθεσμιών.',
+        percentDelta: 22,
+    },
+    {
+        id: salary_1.ResponsibilityLevel.TeamLead,
+        label: 'Διοίκηση ομάδας & εποπτεία προσωπικού',
+        description: 'Κατανομή εργασιών, εκπαίδευση και αξιολόγηση συνεργατών.',
+        percentDelta: 28,
+    },
+];
+exports.AUTONOMY_OPTIONS = [
+    {
+        id: salary_1.AutonomyLevel.Supervised,
+        label: 'Χαμηλή — Συνεχής καθοδήγηση',
+        percentDelta: 0,
+    },
+    {
+        id: salary_1.AutonomyLevel.Moderate,
+        label: 'Μέτρια — Εργασία εντός πλαισίου με περιοδικό έλεγχο',
+        percentDelta: 6,
+    },
+    {
+        id: salary_1.AutonomyLevel.High,
+        label: 'Υψηλή — Αυτόνομος προγραμματισμός & επικοινωνία με πελάτες/διοίκηση',
+        percentDelta: 12,
+    },
+];
+exports.ACCOUNTING_SKILLS = [
+    {
+        id: 'acc_books_b',
+        label: 'Τήρηση Απλογραφικών Βιβλίων (Β΄ Κατηγορίας)',
+        group: 'Λογιστικά & Βιβλία',
+        weightMultiplier: 4,
+        keywords: ['απλογραφικ', 'β κατηγορ', 'β\' κατηγορ', 'βιβλια β', 'εσόδων εξόδων', 'εσοδων εξοδων'],
+    },
+    {
+        id: 'acc_books_c',
+        label: 'Τήρηση Διπλογραφικών Βιβλίων (Γ΄ Κατηγορίας)',
+        group: 'Λογιστικά & Βιβλία',
+        weightMultiplier: 7,
+        keywords: ['διπλογραφικ', 'γ κατηγορ', 'γ\' κατηγορ', 'βιβλια γ', 'γενικη λογιστικη', 'ισοζυγ'],
+    },
+    {
+        id: 'acc_e1_e2_e3',
+        label: 'Δηλώσεις Εισοδήματος Ε1, Ε2, Ε3 & Φορολογία Φυσικών/Νομικών Προσώπων',
+        group: 'Φοροτεχνικά',
+        weightMultiplier: 6,
+        keywords: ['ε1', 'ε2', 'ε3', 'φορολογικες δηλωσεις', 'δηλωσεις εισοδηματος', 'έντυπο ν', 'εντυπο ν'],
+    },
+    {
+        id: 'acc_e9',
+        label: 'Δηλώσεις Ακινήτων Ε9, ΕΝΦΙΑ & Μεταβιβάσεις',
+        group: 'Φοροτεχνικά',
+        weightMultiplier: 3,
+        keywords: ['ε9', 'ενφια', 'περιουσιολογ'],
+    },
+    {
+        id: 'acc_vat_mydata',
+        label: 'ΦΠΑ, Ανακεφαλαιωτικοί Πίνακες, myDATA & Διαβιβάσεις ΑΑΔΕ',
+        group: 'Φοροτεχνικά',
+        weightMultiplier: 6,
+        keywords: ['φπα', 'mydata', 'my data', 'ααδε', 'ανακεφαλαιωτικ', 'vies', 'intrastat'],
+    },
+    {
+        id: 'acc_payroll',
+        label: 'Μισθοδοσία, ΕΡΓΑΝΗ ΙΙ, ΑΠΔ & Εργατική Νομοθεσία',
+        group: 'Μισθοδοσία & Εργατικά',
+        weightMultiplier: 7,
+        keywords: ['μισθοδοσ', 'εργανη', 'απδ', 'εφκα', 'εργατικα', 'ψηφιακη καρτα', 'payroll'],
+    },
+    {
+        id: 'acc_financial_statements',
+        label: 'Ισολογισμοί, Κλείσιμο Χρήσης & ΕΛΠ / ΔΠΧΑ',
+        group: 'Ανώτερη Λογιστική',
+        weightMultiplier: 8,
+        keywords: ['ισολογισμ', 'κλεισιμο χρησης', 'ελπ', 'δπχα', 'ifrs', 'οικονομικες καταστασεις'],
+    },
+    {
+        id: 'acc_erp',
+        label: 'Λογιστικά ERP (SoftOne, Epsilon Net, Entersoft, Atlantis)',
+        group: 'Συστήματα & Λογισμικό',
+        weightMultiplier: 4,
+        keywords: ['softone', 'epsilon', 'entersoft', 'atlantis', 'erp', 'capital', 'extra', 'pylon'],
+    },
+];
+exports.GENERAL_SKILLS_BY_INDUSTRY = {
+    [salary_1.IndustryCategory.Accounting]: exports.ACCOUNTING_SKILLS,
+    [salary_1.IndustryCategory.Technology]: [
+        {
+            id: 'tech_frontend',
+            label: 'Frontend Ανάπτυξη (TypeScript, React, Next.js)',
+            group: 'Ανάπτυξη Λογισμικού',
+            weightMultiplier: 7,
+            keywords: ['react', 'typescript', 'javascript', 'next.js', 'frontend', 'vue', 'angular'],
+        },
+        {
+            id: 'tech_backend',
+            label: 'Backend & APIs (Node.js, Python, Java, C#)',
+            group: 'Ανάπτυξη Λογισμικού',
+            weightMultiplier: 7,
+            keywords: ['backend', 'node', 'python', 'java', '.net', 'c#', 'api', 'rest', 'graphql'],
+        },
+        {
+            id: 'tech_db',
+            label: 'Βάσεις Δεδομένων (PostgreSQL, SQL Server, MySQL)',
+            group: 'Δεδομένα & Υποδομή',
+            weightMultiplier: 5,
+            keywords: ['sql', 'postgres', 'mysql', 'mongodb', 'βασεις δεδομενων'],
+        },
+        {
+            id: 'tech_cloud',
+            label: 'Cloud, Docker & CI/CD (AWS, Azure, GCP)',
+            group: 'Δεδομένα & Υποδομή',
+            weightMultiplier: 7,
+            keywords: ['docker', 'kubernetes', 'aws', 'azure', 'gcp', 'ci/cd', 'devops', 'linux'],
+        },
+        {
+            id: 'tech_qa_sec',
+            label: 'Αυτοματοποιημένες Δοκιμές (QA) & Ασφάλεια',
+            group: 'Ποιότητα & Ασφάλεια',
+            weightMultiplier: 5,
+            keywords: ['testing', 'qa', 'jest', 'playwright', 'cypress', 'security'],
+        },
+        {
+            id: 'tech_english',
+            label: 'Τεχνικά Αγγλικά (C1/C2) & Συνεργασία με Διεθνείς Ομάδες',
+            group: 'Επικοινωνία',
+            weightMultiplier: 4,
+            keywords: ['αγγλικα', 'english', 'c1', 'c2', 'fluent'],
+        },
+    ],
+    [salary_1.IndustryCategory.Administration]: [
+        {
+            id: 'adm_office',
+            label: 'Προηγμένο Excel (Pivot Tables, VLOOKUP/XLOOKUP) & Office',
+            group: 'Εργαλεία Γραφείου',
+            weightMultiplier: 5,
+            keywords: ['excel', 'pivot', 'office', 'word', 'powerpoint', 'google workspace'],
+        },
+        {
+            id: 'adm_erp_crm',
+            label: 'Τιμολόγηση, Αποθήκη & Διαχείριση CRM/ERP',
+            group: 'Επιχειρησιακά Συστήματα',
+            weightMultiplier: 5,
+            keywords: ['τιμολογησ', 'crm', 'erp', 'αποθηκ', 'παραγγελ'],
+        },
+        {
+            id: 'adm_hr',
+            label: 'Διαχείριση Προσωπικού, Προσλήψεις & ΕΡΓΑΝΗ',
+            group: 'Ανθρώπινο Δυναμικό',
+            weightMultiplier: 6,
+            keywords: ['hr', 'προσληψ', 'εργανη', 'ανθρωπινο δυναμικο', 'αδειες'],
+        },
+        {
+            id: 'adm_english',
+            label: 'Επαγγελματικά Αγγλικά (Β2–C2) & Αλληλογραφία',
+            group: 'Επικοινωνία',
+            weightMultiplier: 4,
+            keywords: ['αγγλικα', 'english', 'αλληλογραφια'],
+        },
+        {
+            id: 'adm_public_tenders',
+            label: 'Δημόσιοι Διαγωνισμοί, ΕΣΗΔΗΣ & Φάκελοι Χρηματοδότησης',
+            group: 'Διαδικασίες',
+            weightMultiplier: 6,
+            keywords: ['εσηδης', 'διαγωνισμ', 'εσπα', 'δημοσιου'],
+        },
+    ],
+    [salary_1.IndustryCategory.Sales]: [
+        {
+            id: 'sal_b2b',
+            label: 'B2B Πωλήσεις, Διαπραγμάτευση Συμβολαίων & Key Accounts',
+            group: 'Εμπορική Διαχείριση',
+            weightMultiplier: 7,
+            keywords: ['b2b', 'key account', 'διαπραγματευ', 'συμβολαι', 'πωλησ'],
+        },
+        {
+            id: 'sal_crm',
+            label: 'Διαχείριση CRM (Salesforce, HubSpot, SoftOne CRM) & Pipeline',
+            group: 'Συστήματα Πωλήσεων',
+            weightMultiplier: 4,
+            keywords: ['crm', 'hubspot', 'salesforce', 'pipeline', 'kpi'],
+        },
+        {
+            id: 'sal_digital',
+            label: 'Ψηφιακό Μάρκετινγκ (Google Ads, Meta Ads, SEO, Analytics)',
+            group: 'Μάρκετινγκ',
+            weightMultiplier: 6,
+            keywords: ['google ads', 'meta', 'seo', 'analytics', 'marketing', 'social media'],
+        },
+        {
+            id: 'sal_export',
+            label: 'Εξαγωγές, Διεθνείς Πελάτες & Πολύ Καλά Αγγλικά',
+            group: 'Διεθνής Ανάπτυξη',
+            weightMultiplier: 6,
+            keywords: ['εξαγωγ', 'export', 'διεθν', 'αγγλικα', 'english'],
+        },
+    ],
+    [salary_1.IndustryCategory.Technical]: [
+        {
+            id: 'eng_cad',
+            label: 'Τεχνικό Σχέδιο & Μελέτες (AutoCAD, Revit, BIM, SolidWorks)',
+            group: 'Σχεδιασμός & Μελέτη',
+            weightMultiplier: 7,
+            keywords: ['autocad', 'cad', 'revit', 'bim', 'solidworks', 'μελετ'],
+        },
+        {
+            id: 'eng_site',
+            label: 'Επίβλεψη Έργου / Εργοταξίου & Προϋπολογισμοί',
+            group: 'Επίβλεψη & Έργα',
+            weightMultiplier: 7,
+            keywords: ['επιβλεψ', 'εργοταξ', 'προυπολογισμ', 'εργου', 'χρονοδιαγραμμα'],
+        },
+        {
+            id: 'eng_maintenance',
+            label: 'Συντήρηση Εγκαταστάσεων, Η/Μ Συστήματα & Ασφάλεια',
+            group: 'Τεχνική Υποστήριξη',
+            weightMultiplier: 6,
+            keywords: ['συντηρησ', 'η/μ', 'ηλεκτρολογ', 'μηχανολογ', 'hvac', 'plc'],
+        },
+        {
+            id: 'eng_iso',
+            label: 'Ποιότητα ISO 9001/14001/45001 & Υγεία/Ασφάλεια',
+            group: 'Πρότυπα',
+            weightMultiplier: 5,
+            keywords: ['iso', 'ποιοτητ', 'ασφαλεια', 'επιθεωρησ'],
+        },
+    ],
+    [salary_1.IndustryCategory.HealthcareEducation]: [
+        {
+            id: 'he_license',
+            label: 'Ενεργή Άδεια Άσκησης Επαγγέλματος / Πιστοποίηση Φορέα',
+            group: 'Θεσμικά Προσόντα',
+            weightMultiplier: 7,
+            keywords: ['αδεια ασκησεως', 'πιστοποιησ', 'μητρωο', 'συλλογος'],
+        },
+        {
+            id: 'he_specialized',
+            label: 'Εξειδικευμένα Πρωτόκολλα / Διδακτική ή Κλινική Εμπειρία',
+            group: 'Εξειδίκευση',
+            weightMultiplier: 6,
+            keywords: ['κλινικ', 'διδακτικ', 'πρωτοκολλ', 'εξειδικευ'],
+        },
+        {
+            id: 'he_languages',
+            label: 'Ξένες Γλώσσες (Αγγλικά / Γερμανικά / Γαλλικά)',
+            group: 'Επικοινωνία',
+            weightMultiplier: 4,
+            keywords: ['αγγλικα', 'γερμανικα', 'γαλλικα', 'english'],
+        },
+    ],
+    [salary_1.IndustryCategory.Other]: [
+        {
+            id: 'oth_digital',
+            label: 'Ψηφιακά Εργαλεία & Εξειδικευμένο Λογισμικό Κλάδου',
+            group: 'Τεχνική Επάρκεια',
+            weightMultiplier: 5,
+            keywords: ['λογισμικο', 'excel', 'erp', 'συστηματα'],
+        },
+        {
+            id: 'oth_english',
+            label: 'Επαγγελματική Γνώση Αγγλικών (Β2–C2)',
+            group: 'Επικοινωνία',
+            weightMultiplier: 4,
+            keywords: ['αγγλικα', 'english', 'c1', 'b2'],
+        },
+        {
+            id: 'oth_client',
+            label: 'Εξυπηρέτηση & Διαχείριση Απαιτητικών Πελατών',
+            group: 'Επαγγελματική Σχέση',
+            weightMultiplier: 5,
+            keywords: ['πελατ', 'εξυπηρετησ', 'διαχειρισ'],
+        },
+        {
+            id: 'oth_license',
+            label: 'Ειδική Πιστοποίηση / Άδεια / Δίπλωμα Οδήγησης',
+            group: 'Προσόντα',
+            weightMultiplier: 4,
+            keywords: ['πιστοποιησ', 'αδεια', 'διπλωμα'],
+        },
+    ],
+};
+function isAccountingRelatedTitle(title) {
+    const normalized = normalizeGreekText(title);
+    return [
+        'λογιστ',
+        'φοροτεχν',
+        'οικονομ',
+        'μισθοδοσ',
+        'ελεγκτ',
+        'account',
+        'payroll',
+        'bookkeep',
+        'tax',
+        'audit',
+    ].some((token) => normalized.includes(token));
+}
+function normalizeGreekText(value) {
+    return value
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .trim();
+}
+function getSkillsCatalogForProfile(occupationTitle, industryCategory) {
+    if (industryCategory === salary_1.IndustryCategory.Accounting ||
+        isAccountingRelatedTitle(occupationTitle)) {
+        return exports.ACCOUNTING_SKILLS;
+    }
+    return exports.GENERAL_SKILLS_BY_INDUSTRY[industryCategory] ?? exports.GENERAL_SKILLS_BY_INDUSTRY[salary_1.IndustryCategory.Other];
+}
+exports.EMPTY_PROFILE = {
+    occupationTitle: '',
+    industryCategory: salary_1.IndustryCategory.Accounting,
+    region: salary_1.RegionId.Attica,
+    employmentType: salary_1.EmploymentType.FullTime,
+    workerCategory: salary_1.WorkerCategory.Employee,
+    contractHoursPerWeek: 40,
+    actualHoursPerWeek: 40,
+    yearsOverall: 2,
+    yearsEmployer: 1,
+    recognizedTrietiaCount: 0,
+    education: salary_1.EducationLevel.Bachelor,
+    selectedSkills: [],
+    customSkills: [],
+    responsibility: salary_1.ResponsibilityLevel.Independent,
+    autonomy: salary_1.AutonomyLevel.Moderate,
+    currentSalaryAmount: null,
+    currentSalaryBasis: salary_1.SalaryBasis.Gross,
+    currentSalaryPeriod: salary_1.SalaryPeriod.Fourteen,
+    taxOptions: {
+        ageGroup: 'over_30',
+        childrenCount: 0,
+        efkaRatePercent: 13.37,
+    },
+    isIllustrativeExample: false,
+    updatedAt: new Date().toISOString(),
+};
+exports.ILLUSTRATIVE_ACCOUNTING_PROFILE = {
+    occupationTitle: 'Λογιστής Β΄ Τάξης / Φοροτεχνικός',
+    industryCategory: salary_1.IndustryCategory.Accounting,
+    region: salary_1.RegionId.Attica,
+    employmentType: salary_1.EmploymentType.FullTime,
+    workerCategory: salary_1.WorkerCategory.Employee,
+    contractHoursPerWeek: 40,
+    actualHoursPerWeek: 43,
+    yearsOverall: 6,
+    yearsEmployer: 3,
+    recognizedTrietiaCount: 1,
+    education: salary_1.EducationLevel.ProfessionalLicense,
+    selectedSkills: [
+        'acc_books_b',
+        'acc_books_c',
+        'acc_e1_e2_e3',
+        'acc_e9',
+        'acc_vat_mydata',
+        'acc_payroll',
+    ],
+    customSkills: ['Επιστροφή ΦΠΑ & Ρυθμίσεις Οφειλών'],
+    responsibility: salary_1.ResponsibilityLevel.Independent,
+    autonomy: salary_1.AutonomyLevel.High,
+    currentSalaryAmount: 1150,
+    currentSalaryBasis: salary_1.SalaryBasis.Gross,
+    currentSalaryPeriod: salary_1.SalaryPeriod.Fourteen,
+    taxOptions: {
+        ageGroup: 'over_30',
+        childrenCount: 0,
+        efkaRatePercent: 13.37,
+    },
+    isIllustrativeExample: true,
+    updatedAt: new Date().toISOString(),
+};
+function buildExternalJobSearchLinks(occupationTitle, regionId) {
+    const cleanTitle = occupationTitle.trim() || 'Λογιστής';
+    const regionMeta = exports.REGION_OPTIONS.find((r) => r.id === regionId);
+    const locationQuery = regionId === salary_1.RegionId.RemoteGreece
+        ? 'Ελλάδα Remote'
+        : regionMeta?.shortLabel || 'Ελλάδα';
+    const qTitle = encodeURIComponent(cleanTitle);
+    const qLocation = encodeURIComponent(locationQuery);
+    const qCombined = encodeURIComponent(`${cleanTitle} ${locationQuery}`);
+    return [
+        {
+            id: 'kariera',
+            name: 'Kariera.gr',
+            description: 'Εξωτερική αναζήτηση αγγελιών στην ελληνική αγορά εργασίας.',
+            url: `https://www.kariera.gr/jobs?q=${qTitle}&loc=${qLocation}`,
+        },
+        {
+            id: 'jobfind',
+            name: 'Jobfind.gr',
+            description: 'Αναζήτηση θέσεων εργασίας ανά ειδικότητα και περιοχή.',
+            url: `https://www.jobfind.gr/JobAds/all?keyword=${qTitle}&location=${qLocation}`,
+        },
+        {
+            id: 'indeed',
+            name: 'Indeed Ελλάδα',
+            description: 'Ευρετήριο αγγελιών gr.indeed.com με φίλτρο τίτλου και τοποθεσίας.',
+            url: `https://gr.indeed.com/jobs?q=${qTitle}&l=${qLocation}`,
+        },
+        {
+            id: 'linkedin',
+            name: 'LinkedIn Jobs',
+            description: 'Εξωτερική αναζήτηση θέσεων στο LinkedIn για την Ελλάδα.',
+            url: `https://www.linkedin.com/jobs/search/?keywords=${qTitle}&location=${encodeURIComponent(regionId === salary_1.RegionId.RemoteGreece ? 'Greece' : `${locationQuery}, Greece`)}`,
+        },
+        {
+            id: 'dypa',
+            name: 'ΔΥΠΑ (Ψηφιακή Πύλη Εργασίας)',
+            description: 'Επίσημη δημόσια υπηρεσία απασχόλησης (αναζήτηση διαθέσιμων θέσεων).',
+            url: `https://www.dypa.gov.gr/anazitisi-ergasias?search=${qCombined}`,
+        },
+        {
+            id: 'xe',
+            name: 'Χρυσή Ευκαιρία (xe.gr)',
+            description: 'Αγγελίες εργασίας από όλη την Ελλάδα ανά ειδικότητα και περιοχή.',
+            url: `https://www.xe.gr/jobs?q=${qCombined}`,
+        },
+    ];
+}
+exports.ROLE_CATALOG = [
+    // Accounting & Finance
+    {
+        id: 'role_acc_assistant',
+        title: 'Βοηθός Λογιστή (Βιβλία Β΄ & Καθημερινή Τιμολόγηση)',
+        sector: salary_1.IndustryCategory.Accounting,
+        summary: 'Καταχώριση παραστατικών, απλογραφικά βιβλία Β΄ κατηγορίας, διαβιβάσεις myDATA και υποστήριξη ΦΠΑ.',
+        minYearsRecommended: 0,
+        requiredSkillIds: ['acc_books_b', 'acc_vat_mydata', 'acc_erp'],
+        preferredEducation: [salary_1.EducationLevel.SecondaryIek, salary_1.EducationLevel.Bachelor],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Execution, salary_1.ResponsibilityLevel.Independent],
+    },
+    {
+        id: 'role_acc_b',
+        title: 'Λογιστής Β΄ Τάξης / Φοροτεχνικός',
+        sector: salary_1.IndustryCategory.Accounting,
+        summary: 'Ανεξάρτητη διαχείριση χαρτοφυλακίου Β΄ & Γ΄ βιβλίων, δηλώσεις Ε1/Ε2/Ε3/Ε9, ΦΠΑ και συμφωνίες myDATA.',
+        minYearsRecommended: 3,
+        requiredSkillIds: ['acc_books_b', 'acc_books_c', 'acc_e1_e2_e3', 'acc_e9', 'acc_vat_mydata'],
+        preferredEducation: [salary_1.EducationLevel.Bachelor, salary_1.EducationLevel.ProfessionalLicense],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Independent, salary_1.ResponsibilityLevel.SignOffLegal],
+    },
+    {
+        id: 'role_acc_payroll',
+        title: 'Υπεύθυνος Μισθοδοσίας & Εργατικών (Payroll Specialist)',
+        sector: salary_1.IndustryCategory.Accounting,
+        summary: 'Εκκαθάριση μισθοδοσίας, υποβολές ΕΡΓΑΝΗ ΙΙ, ΑΠΔ/ΕΦΚΑ, ψηφιακή κάρτα εργασίας και εργατική νομοθεσία.',
+        minYearsRecommended: 2,
+        requiredSkillIds: ['acc_payroll', 'acc_erp', 'adm_hr'],
+        preferredEducation: [salary_1.EducationLevel.Bachelor, salary_1.EducationLevel.ProfessionalLicense, salary_1.EducationLevel.SecondaryIek],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Independent, salary_1.ResponsibilityLevel.SignOffLegal],
+    },
+    {
+        id: 'role_acc_a_chief',
+        title: 'Λογιστής Α΄ Τάξης / Προϊστάμενος Λογιστηρίου',
+        sector: salary_1.IndustryCategory.Accounting,
+        summary: 'Κλείσιμο χρήσης, ισολογισμοί ΕΛΠ/ΔΠΧΑ, υπογραφή οικονομικών καταστάσεων και εποπτεία λογιστικής ομάδας.',
+        minYearsRecommended: 6,
+        requiredSkillIds: ['acc_books_c', 'acc_financial_statements', 'acc_vat_mydata', 'acc_e1_e2_e3'],
+        preferredEducation: [salary_1.EducationLevel.ProfessionalLicense, salary_1.EducationLevel.MasterPhd, salary_1.EducationLevel.Bachelor],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.SignOffLegal, salary_1.ResponsibilityLevel.TeamLead],
+    },
+    {
+        id: 'role_acc_controller',
+        title: 'Financial Controller / Οικονομικός Αναλυτής Επιχειρήσεων',
+        sector: salary_1.IndustryCategory.Accounting,
+        summary: 'Προϋπολογισμός, reporting διοίκησης, έλεγχος κόστους, ταμειακές ροές και συνεργασία με ελεγκτές.',
+        minYearsRecommended: 4,
+        requiredSkillIds: ['acc_books_c', 'acc_financial_statements', 'acc_erp'],
+        preferredEducation: [salary_1.EducationLevel.MasterPhd, salary_1.EducationLevel.Bachelor],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Independent, salary_1.ResponsibilityLevel.TeamLead],
+    },
+    // Technology
+    {
+        id: 'role_tech_frontend',
+        title: 'Frontend Developer (React / TypeScript)',
+        sector: salary_1.IndustryCategory.Technology,
+        summary: 'Σχεδιασμός και ανάπτυξη σύγχρονων web εφαρμογών, προσβασιμότητα UI και συνεργασία με APIs.',
+        minYearsRecommended: 1,
+        requiredSkillIds: ['tech_frontend', 'tech_qa_sec', 'tech_english'],
+        preferredEducation: [salary_1.EducationLevel.Bachelor, salary_1.EducationLevel.MasterPhd, salary_1.EducationLevel.SecondaryIek],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Execution, salary_1.ResponsibilityLevel.Independent],
+    },
+    {
+        id: 'role_tech_fullstack',
+        title: 'Full-Stack Software Engineer',
+        sector: salary_1.IndustryCategory.Technology,
+        summary: 'Ολοκληρωμένη ανάπτυξη frontend & backend υπηρεσιών, σχεδιασμός βάσεων δεδομένων και deployments.',
+        minYearsRecommended: 3,
+        requiredSkillIds: ['tech_frontend', 'tech_backend', 'tech_db', 'tech_english'],
+        preferredEducation: [salary_1.EducationLevel.Bachelor, salary_1.EducationLevel.MasterPhd],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Independent, salary_1.ResponsibilityLevel.TeamLead],
+    },
+    {
+        id: 'role_tech_backend_cloud',
+        title: 'Backend / Cloud Engineer',
+        sector: salary_1.IndustryCategory.Technology,
+        summary: 'Αρχιτεκτονική APIs, βάσεις δεδομένων υψηλής διαθεσιμότητας, Docker/Cloud και αυτοματοποίηση CI/CD.',
+        minYearsRecommended: 3,
+        requiredSkillIds: ['tech_backend', 'tech_db', 'tech_cloud', 'tech_qa_sec'],
+        preferredEducation: [salary_1.EducationLevel.Bachelor, salary_1.EducationLevel.MasterPhd],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Independent, salary_1.ResponsibilityLevel.TeamLead],
+    },
+    // Administration & HR
+    {
+        id: 'role_adm_office',
+        title: 'Υπάλληλος Γραφείου & Τιμολόγησης',
+        sector: salary_1.IndustryCategory.Administration,
+        summary: 'Καθημερινή εμπορική διαχείριση, τιμολόγηση σε ERP, επικοινωνία πελατών και οργάνωση γραφείου.',
+        minYearsRecommended: 0,
+        requiredSkillIds: ['adm_office', 'adm_erp_crm', 'adm_english'],
+        preferredEducation: [salary_1.EducationLevel.SecondaryIek, salary_1.EducationLevel.Bachelor],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Execution, salary_1.ResponsibilityLevel.Independent],
+    },
+    {
+        id: 'role_adm_hr_ops',
+        title: 'Στέλεχος Διοίκησης & HR Operations (ΕΡΓΑΝΗ)',
+        sector: salary_1.IndustryCategory.Administration,
+        summary: 'Διαχείριση προσλήψεων/αποχωρήσεων, προγραμμάτων εργασίας στο ΕΡΓΑΝΗ, αδειών και υποστήριξη ομάδων.',
+        minYearsRecommended: 2,
+        requiredSkillIds: ['adm_hr', 'adm_office', 'acc_payroll', 'adm_english'],
+        preferredEducation: [salary_1.EducationLevel.Bachelor, salary_1.EducationLevel.MasterPhd],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Independent, salary_1.ResponsibilityLevel.SignOffLegal],
+    },
+    {
+        id: 'role_adm_tenders',
+        title: 'Υπεύθυνος Διαγωνισμών Δημοσίου (ΕΣΗΔΗΣ) & ΕΣΠΑ',
+        sector: salary_1.IndustryCategory.Administration,
+        summary: 'Προετοιμασία φακέλων συμμετοχής σε δημόσιους διαγωνισμούς, παρακολούθηση προγραμμάτων και συμβάσεων.',
+        minYearsRecommended: 3,
+        requiredSkillIds: ['adm_public_tenders', 'adm_office', 'adm_english'],
+        preferredEducation: [salary_1.EducationLevel.Bachelor, salary_1.EducationLevel.MasterPhd],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Independent, salary_1.ResponsibilityLevel.SignOffLegal],
+    },
+    // Sales & Marketing
+    {
+        id: 'role_sal_b2b',
+        title: 'Σύμβουλος Πωλήσεων B2B / Account Manager',
+        sector: salary_1.IndustryCategory.Sales,
+        summary: 'Ανάπτυξη εταιρικού πελατολογίου, διαπραγμάτευση εμπορικών συμφωνιών και διαχείριση pipeline σε CRM.',
+        minYearsRecommended: 2,
+        requiredSkillIds: ['sal_b2b', 'sal_crm', 'sal_export'],
+        preferredEducation: [salary_1.EducationLevel.Bachelor, salary_1.EducationLevel.SecondaryIek],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Independent, salary_1.ResponsibilityLevel.TeamLead],
+    },
+    {
+        id: 'role_sal_digital',
+        title: 'Digital Marketing & E-Commerce Specialist',
+        sector: salary_1.IndustryCategory.Sales,
+        summary: 'Διαχείριση διαφημιστικών καμπανιών Google/Meta Ads, SEO, ανάλυση KPIs και βελτιστοποίηση πωλήσεων.',
+        minYearsRecommended: 1,
+        requiredSkillIds: ['sal_digital', 'sal_crm'],
+        preferredEducation: [salary_1.EducationLevel.Bachelor, salary_1.EducationLevel.MasterPhd, salary_1.EducationLevel.SecondaryIek],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Execution, salary_1.ResponsibilityLevel.Independent],
+    },
+    // Technical & Engineering
+    {
+        id: 'role_eng_design',
+        title: 'Μηχανικός Μελετών & CAD/BIM',
+        sector: salary_1.IndustryCategory.Technical,
+        summary: 'Εκπόνηση τεχνικών σχεδίων και μελετών με AutoCAD/Revit/BIM και τεχνική τεκμηρίωση έργων.',
+        minYearsRecommended: 1,
+        requiredSkillIds: ['eng_cad', 'eng_iso'],
+        preferredEducation: [salary_1.EducationLevel.Bachelor, salary_1.EducationLevel.MasterPhd, salary_1.EducationLevel.ProfessionalLicense],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Independent, salary_1.ResponsibilityLevel.SignOffLegal],
+    },
+    {
+        id: 'role_eng_project',
+        title: 'Μηχανικός Επίβλεψης Έργου / Συντήρησης Εγκαταστάσεων',
+        sector: salary_1.IndustryCategory.Technical,
+        summary: 'Επίβλεψη εργοταξίου ή Η/Μ εγκαταστάσεων, συντονισμός συνεργείων, προϋπολογισμοί και πρότυπα ασφαλείας.',
+        minYearsRecommended: 3,
+        requiredSkillIds: ['eng_site', 'eng_maintenance', 'eng_iso'],
+        preferredEducation: [salary_1.EducationLevel.Bachelor, salary_1.EducationLevel.ProfessionalLicense],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Independent, salary_1.ResponsibilityLevel.TeamLead],
+    },
+    // Healthcare & Education
+    {
+        id: 'role_he_specialist',
+        title: 'Πιστοποιημένος Ειδικός Υγείας / Εκπαίδευσης',
+        sector: salary_1.IndustryCategory.HealthcareEducation,
+        summary: 'Αυτόνομη παροχή εξειδικευμένων υπηρεσιών ή διδασκαλίας με ενεργή άδεια άσκησης επαγγέλματος.',
+        minYearsRecommended: 1,
+        requiredSkillIds: ['he_license', 'he_specialized', 'he_languages'],
+        preferredEducation: [salary_1.EducationLevel.Bachelor, salary_1.EducationLevel.MasterPhd, salary_1.EducationLevel.ProfessionalLicense],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Independent, salary_1.ResponsibilityLevel.SignOffLegal],
+    },
+    // Other / Cross-sector
+    {
+        id: 'role_oth_coordinator',
+        title: 'Συντονιστής Λειτουργιών & Εξυπηρέτησης Πελατών',
+        sector: salary_1.IndustryCategory.Other,
+        summary: 'Οργάνωση ροής εργασιών, εξυπηρέτηση απαιτητικών πελατών και χρήση επιχειρησιακών εργαλείων.',
+        minYearsRecommended: 2,
+        requiredSkillIds: ['oth_digital', 'oth_client', 'oth_english'],
+        preferredEducation: [salary_1.EducationLevel.SecondaryIek, salary_1.EducationLevel.Bachelor],
+        preferredResponsibilities: [salary_1.ResponsibilityLevel.Independent, salary_1.ResponsibilityLevel.TeamLead],
+    },
+];
+
+},"types/salary":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.SalaryPeriod = exports.SalaryBasis = exports.AutonomyLevel = exports.ResponsibilityLevel = exports.EducationLevel = exports.WorkerCategory = exports.EmploymentType = exports.RegionId = exports.IndustryCategory = void 0;
+var IndustryCategory;
+(function (IndustryCategory) {
+    IndustryCategory["Accounting"] = "accounting";
+    IndustryCategory["Technology"] = "technology";
+    IndustryCategory["Administration"] = "administration";
+    IndustryCategory["Sales"] = "sales";
+    IndustryCategory["Technical"] = "technical";
+    IndustryCategory["HealthcareEducation"] = "healthcare_education";
+    IndustryCategory["Other"] = "other";
+})(IndustryCategory || (exports.IndustryCategory = IndustryCategory = {}));
+var RegionId;
+(function (RegionId) {
+    RegionId["Attica"] = "attica";
+    RegionId["Thessaloniki"] = "thessaloniki";
+    RegionId["MajorUrban"] = "major_urban";
+    RegionId["IslandsTourism"] = "islands_tourism";
+    RegionId["MainlandRegional"] = "mainland_regional";
+    RegionId["RemoteGreece"] = "remote_greece";
+})(RegionId || (exports.RegionId = RegionId = {}));
+var EmploymentType;
+(function (EmploymentType) {
+    EmploymentType["FullTime"] = "full_time";
+    EmploymentType["PartTime"] = "part_time";
+})(EmploymentType || (exports.EmploymentType = EmploymentType = {}));
+var WorkerCategory;
+(function (WorkerCategory) {
+    WorkerCategory["Employee"] = "employee";
+    WorkerCategory["Manual"] = "manual";
+})(WorkerCategory || (exports.WorkerCategory = WorkerCategory = {}));
+var EducationLevel;
+(function (EducationLevel) {
+    EducationLevel["SecondaryIek"] = "secondary_iek";
+    EducationLevel["Bachelor"] = "bachelor";
+    EducationLevel["MasterPhd"] = "master_phd";
+    EducationLevel["ProfessionalLicense"] = "professional_license";
+})(EducationLevel || (exports.EducationLevel = EducationLevel = {}));
+var ResponsibilityLevel;
+(function (ResponsibilityLevel) {
+    ResponsibilityLevel["Execution"] = "execution";
+    ResponsibilityLevel["Independent"] = "independent";
+    ResponsibilityLevel["SignOffLegal"] = "signoff_legal";
+    ResponsibilityLevel["TeamLead"] = "team_lead";
+})(ResponsibilityLevel || (exports.ResponsibilityLevel = ResponsibilityLevel = {}));
+var AutonomyLevel;
+(function (AutonomyLevel) {
+    AutonomyLevel["Supervised"] = "supervised";
+    AutonomyLevel["Moderate"] = "moderate";
+    AutonomyLevel["High"] = "high";
+})(AutonomyLevel || (exports.AutonomyLevel = AutonomyLevel = {}));
+var SalaryBasis;
+(function (SalaryBasis) {
+    SalaryBasis["Gross"] = "gross";
+    SalaryBasis["Net"] = "net";
+})(SalaryBasis || (exports.SalaryBasis = SalaryBasis = {}));
+var SalaryPeriod;
+(function (SalaryPeriod) {
+    SalaryPeriod[SalaryPeriod["Fourteen"] = 14] = "Fourteen";
+    SalaryPeriod[SalaryPeriod["Twelve"] = 12] = "Twelve";
+})(SalaryPeriod || (exports.SalaryPeriod = SalaryPeriod = {}));
+
+},"utils/greekTaxCalculator":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.EFKA_RATE_OPTIONS = exports.TAX_CHILDREN_OPTIONS = exports.TAX_AGE_OPTIONS = exports.DEFAULT_TAX_OPTIONS = exports.EFKA_MONTHLY_CEILING_2026 = exports.EFKA_ALT_RATE_2026 = exports.EFKA_STANDARD_RATE_2026 = void 0;
+exports.normalizeTaxOptions = normalizeTaxOptions;
+exports.calculateGreekNetFromGross14 = calculateGreekNetFromGross14;
+exports.describeTaxAssumptions = describeTaxAssumptions;
+/**
+ * Επαληθευμένες παράμετροι ασφαλιστικών εισφορών & φορολογικής κλίμακας μισθωτών 2026
+ * Πηγές:
+ * - Υπ. Εθνικής Οικονομίας & Οικονομικών (Φορολογική Κλίμακα 2026, Άρθρα 15-16 ΚΦΕ)
+ * - e-ΕΦΚΑ Εγκύκλιος 4/2026 (Πλαφόν ασφαλιστέων αποδοχών 7.761,94 €/μήνα από 01/01/2026)
+ * - Τυπικές ασφαλιστικές εισφορές εργαζομένου ΙΚΑ/e-ΕΦΚΑ ιδιωτικού τομέα: 13,37%
+ */
+exports.EFKA_STANDARD_RATE_2026 = 13.37;
+exports.EFKA_ALT_RATE_2026 = 13.87;
+exports.EFKA_MONTHLY_CEILING_2026 = 7761.94;
+exports.DEFAULT_TAX_OPTIONS = {
+    ageGroup: 'over_30',
+    childrenCount: 0,
+    efkaRatePercent: exports.EFKA_STANDARD_RATE_2026,
+};
+exports.TAX_AGE_OPTIONS = [
+    { id: 'over_30', label: 'Άνω των 30 ετών' },
+    { id: '26_to_30', label: '26 – 30 ετών' },
+    { id: 'under_25', label: 'Έως 25 ετών' },
+];
+exports.TAX_CHILDREN_OPTIONS = [
+    { id: 0, label: '0 τέκνα' },
+    { id: 1, label: '1 τέκνο' },
+    { id: 2, label: '2 τέκνα' },
+    { id: 3, label: '3 τέκνα' },
+    { id: 4, label: '4 τέκνα' },
+];
+exports.EFKA_RATE_OPTIONS = [
+    { rate: 13.37, label: '13,37% · Τυπικό πακέτο Ιδιωτ. Τομέα (e-ΕΦΚΑ)' },
+    { rate: 13.87, label: '13,87% · Αυξημένη επικουρική / ειδικό ταμείο' },
+];
+const TAX_CREDIT_BY_CHILDREN_2026 = {
+    0: 777,
+    1: 900,
+    2: 1120,
+    3: 1340,
+    4: 1580,
+};
+function getBracketRates2026(ageGroup, childrenCount) {
+    // 0–10.000 €
+    let r1 = 0.09;
+    if (ageGroup === 'under_25' || childrenCount >= 4) {
+        r1 = 0;
+    }
+    // 10.000,01–20.000 €
+    let r2 = 0.2; // base 0 children > 30
+    if (childrenCount === 1)
+        r2 = 0.18;
+    else if (childrenCount === 2)
+        r2 = 0.16;
+    else if (childrenCount === 3)
+        r2 = 0.09;
+    else if (childrenCount >= 4)
+        r2 = 0;
+    if (ageGroup === 'under_25') {
+        r2 = 0;
+    }
+    else if (ageGroup === '26_to_30') {
+        r2 = Math.min(r2, 0.09);
+    }
+    // 20.000,01–30.000 €: 26% reduced by 2% per dependent child
+    const r3 = Math.max(0, 0.26 - childrenCount * 0.02);
+    // 30.000,01–40.000 €
+    const r4 = 0.34;
+    // 40.000,01–60.000 €
+    const r5 = 0.39;
+    // > 60.000 €
+    const r6 = 0.44;
+    return [r1, r2, r3, r4, r5, r6];
+}
+function computeGrossAnnualIncomeTax2026(taxableIncome, ageGroup, childrenCount) {
+    if (taxableIncome <= 0)
+        return 0;
+    const [r1, r2, r3, r4, r5, r6] = getBracketRates2026(ageGroup, childrenCount);
+    const brackets = [
+        { limit: 10000, rate: r1 },
+        { limit: 20000, rate: r2 },
+        { limit: 30000, rate: r3 },
+        { limit: 40000, rate: r4 },
+        { limit: 60000, rate: r5 },
+        { limit: Infinity, rate: r6 },
+    ];
+    let remaining = taxableIncome;
+    let prevLimit = 0;
+    let totalTax = 0;
+    for (const b of brackets) {
+        if (remaining <= 0)
+            break;
+        const width = b.limit === Infinity ? remaining : b.limit - prevLimit;
+        const slice = Math.min(remaining, width);
+        totalTax += slice * b.rate;
+        remaining -= slice;
+        prevLimit = b.limit;
+    }
+    return totalTax;
+}
+function computeTaxCredit2026(taxableIncome, childrenCount) {
+    const baseCredit = childrenCount>=5 ? 1780+220*(childrenCount-5) : (TAX_CREDIT_BY_CHILDREN_2026[childrenCount] ?? 777);
+    if (taxableIncome <= 12000 || childrenCount>=5) {
+        return baseCredit;
+    }
+    const reduction = ((taxableIncome - 12000) / 1000) * 20;
+    return Math.max(0, baseCredit - reduction);
+}
+function normalizeTaxOptions(options) {
+    return {
+        ageGroup: options?.ageGroup ?? exports.DEFAULT_TAX_OPTIONS.ageGroup,
+        childrenCount: Math.max(0,Math.min(20,Math.floor(Number(options?.childrenCount)||0))),
+        efkaRatePercent: typeof options?.efkaRatePercent === 'number' &&
+            Number.isFinite(options.efkaRatePercent) &&
+            options.efkaRatePercent >= 0 &&
+            options.efkaRatePercent <= 30
+            ? options.efkaRatePercent
+            : exports.DEFAULT_TAX_OPTIONS.efkaRatePercent,
+    };
+}
+function calculateGreekNetFromGross14(monthlyGross14, options) {
+    const cleanGrossMonthly = Math.max(0, monthlyGross14);
+    const resolved = normalizeTaxOptions(options);
+    const annualGross14 = cleanGrossMonthly * 14;
+    // Monthly EFKA capped at 2026 statutory ceiling (7,761.94 €/month across 14 months)
+    const monthlyInsurable = Math.min(cleanGrossMonthly, exports.EFKA_MONTHLY_CEILING_2026);
+    const annualEfka = monthlyInsurable * 14 * (resolved.efkaRatePercent / 100);
+    const annualTaxableIncome = Math.max(0, annualGross14 - annualEfka);
+    const taxBeforeCredit = computeGrossAnnualIncomeTax2026(annualTaxableIncome, resolved.ageGroup, resolved.childrenCount);
+    const maxPossibleCredit = computeTaxCredit2026(annualTaxableIncome, resolved.childrenCount);
+    const appliedTaxCredit = Math.min(taxBeforeCredit, maxPossibleCredit);
+    const annualIncomeTax = Math.max(0, taxBeforeCredit - appliedTaxCredit);
+    const annualNet14 = Math.max(0, annualGross14 - annualEfka - annualIncomeTax);
+    const monthlyNet14 = annualNet14 / 14;
+    const monthlyNetEquivalent12 = annualNet14 / 12;
+    const effectiveDeductionPercent = annualGross14 > 0
+        ? Number((((annualGross14 - annualNet14) / annualGross14) * 100).toFixed(1))
+        : 0;
+    return {
+        monthlyGross14: Number(cleanGrossMonthly.toFixed(2)),
+        annualGross14: Number(annualGross14.toFixed(2)),
+        monthlyNet14: Number(monthlyNet14.toFixed(2)),
+        annualNet14: Number(annualNet14.toFixed(2)),
+        monthlyNetEquivalent12: Number(monthlyNetEquivalent12.toFixed(2)),
+        annualEfka: Number(annualEfka.toFixed(2)),
+        monthlyEfka14: Number((annualEfka / 14).toFixed(2)),
+        annualTaxableIncome: Number(annualTaxableIncome.toFixed(2)),
+        annualIncomeTax: Number(annualIncomeTax.toFixed(2)),
+        monthlyIncomeTax14: Number((annualIncomeTax / 14).toFixed(2)),
+        appliedTaxCredit: Number(appliedTaxCredit.toFixed(2)),
+        effectiveDeductionPercent,
+    };
+}
+function describeTaxAssumptions(options) {
+    const ageLabel = exports.TAX_AGE_OPTIONS.find((a) => a.id === options.ageGroup)?.label ??
+        'Άνω των 30 ετών';
+    const childLabel = String(options.childrenCount)+' τέκνα';
+    return `Κλίμακα 2026 (${ageLabel} · ${childLabel} · ΕΦΚΑ ${options.efkaRatePercent.toLocaleString('el-GR')}%)`;
+}
+
+},"utils/salaryEngine":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.normalizeToMonthly14 = normalizeToMonthly14;
+exports.computeStatutoryFloor = computeStatutoryFloor;
+exports.computeObservedMarket = computeObservedMarket;
+exports.estimateSalary = estimateSalary;
+exports.analyzeJobAdText = analyzeJobAdText;
+exports.generateNegotiationScript = generateNegotiationScript;
+exports.generateTextReport = generateTextReport;
+exports.recommendMatchingRoles = recommendMatchingRoles;
+const greekLaborData_1 = require("../data/greekLaborData");
+const salary_1 = require("../types/salary");
+const greekTaxCalculator_1 = require("./greekTaxCalculator");
+function roundToNearestFive(value) {
+    return Math.round(value / 5) * 5;
+}
+function normalizeToMonthly14(amount, period) {
+    if (period === salary_1.SalaryPeriod.Twelve) {
+        return (amount * 12) / 14;
+    }
+    return amount;
+}
+function computeStatutoryFloor(profile, legislation = (0, greekLaborData_1.createDefaultLegislationSnapshot)()) {
+    const fullTimeBase = profile.workerCategory === salary_1.WorkerCategory.Manual
+        ? legislation.dailyManualGross * legislation.workingDaysPerMonthFactor
+        : legislation.monthlyEmployeeGross14;
+    const hoursRatio = profile.employmentType === salary_1.EmploymentType.PartTime
+        ? Math.min(1, Math.max(0.2, profile.contractHoursPerWeek / 40))
+        : 1;
+    const partTimeAdjusted = Number((fullTimeBase * hoursRatio).toFixed(2));
+    const maxSteps = profile.workerCategory === salary_1.WorkerCategory.Manual
+        ? legislation.trietiaManualMaxSteps
+        : legislation.trietiaEmployeeMaxSteps;
+    const percentPerStep = profile.workerCategory === salary_1.WorkerCategory.Manual
+        ? legislation.trietiaManualPercentPerStep
+        : legislation.trietiaEmployeePercentPerStep;
+    const effectiveSteps = Math.min(maxSteps, profile.recognizedTrietiaCount);
+    const trietiaPercent = effectiveSteps * percentPerStep;
+    const withTrietia = Number((partTimeAdjusted * (1 + trietiaPercent / 100)).toFixed(2));
+    const taxOptions = (0, greekTaxCalculator_1.normalizeTaxOptions)(profile.taxOptions);
+    return {
+        verified: legislation.verified,
+        sourceTitle: legislation.sourceTitle,
+        sourceRef: legislation.sourceRef,
+        effectiveDate: legislation.effectiveDate,
+        sourceUrl: legislation.sourceUrl,
+        baseMonthlyGross14: fullTimeBase,
+        baseDailyWage: profile.workerCategory === salary_1.WorkerCategory.Manual
+            ? legislation.dailyManualGross
+            : null,
+        partTimeAdjustedMonthlyGross14: partTimeAdjusted,
+        trietiaBonusPercent: trietiaPercent,
+        withTrietiaMonthlyGross14: withTrietia,
+        annualGross14: Number((withTrietia * 14).toFixed(2)),
+        netBreakdown: (0, greekTaxCalculator_1.calculateGreekNetFromGross14)(withTrietia, taxOptions),
+        caveat: legislation.caveat,
+    };
+}
+function computeObservedMarket(benchmarks, taxOptions) {
+    const grossEntries = benchmarks.filter((b) => b.basis === salary_1.SalaryBasis.Gross);
+    const netEntries = benchmarks.filter((b) => b.basis === salary_1.SalaryBasis.Net);
+    if (grossEntries.length === 0) {
+        return {
+            hasSufficientData: false,
+            totalEntries: benchmarks.length,
+            grossComparableEntries: 0,
+            netOnlyEntries: netEntries.length,
+            medianMonthlyGross14: null,
+            minMonthlyGross14: null,
+            maxMonthlyGross14: null,
+            meanMonthlyGross14: null,
+            medianNetBreakdown: null,
+            minMonthlyNet14: null,
+            maxMonthlyNet14: null,
+            uncertaintyLabel: netEntries.length > 0
+                ? 'Μόνο καθαρές αναφορές (μη συγκρίσιμες με μικτά)'
+                : 'Ανεπαρκή δεδομένα αγοράς (0 επαληθευμένες πηγές)',
+            uncertaintyExplanation: netEntries.length > 0
+                ? 'Έχετε καταχωρίσει μόνο καθαρά ποσά. Επειδή οι επίσημες συγκρίσεις γίνονται επί μικτών βάσεων, προτιμήστε αγγελίες με δηλωμένο μικτό ποσό.'
+                : 'Δεν υπάρχουν ακόμη καταχωρημένες αγγελίες με δηλωμένο μικτό μισθό και URL πηγής. Προσθέστε τουλάχιστον 1–3 πραγματικά δείγματα για να υπολογιστεί παρατηρούμενη αγορά.',
+        };
+    }
+    const normalizedMidpoints = grossEntries
+        .map((entry) => {
+        const midpoint = entry.amountMax && entry.amountMax >= entry.amountMin
+            ? (entry.amountMin + entry.amountMax) / 2
+            : entry.amountMin;
+        return normalizeToMonthly14(midpoint, entry.period);
+    })
+        .sort((a, b) => a - b);
+    const count = normalizedMidpoints.length;
+    const median = count % 2 === 1
+        ? normalizedMidpoints[Math.floor(count / 2)]
+        : (normalizedMidpoints[count / 2 - 1] + normalizedMidpoints[count / 2]) / 2;
+    const min = Math.min(...grossEntries.map((e) => normalizeToMonthly14(e.amountMin, e.period)));
+    const max = Math.max(...grossEntries.map((e) => normalizeToMonthly14(e.amountMax && e.amountMax > e.amountMin ? e.amountMax : e.amountMin, e.period)));
+    const mean = normalizedMidpoints.reduce((sum, val) => sum + val, 0) / normalizedMidpoints.length;
+    const isSufficient = count >= 3;
+    const uncertaintyLabel = isSufficient
+        ? `Ενδεικτικό δείγμα αγοράς (${count} πηγές μικτών)`
+        : `Περιορισμένο δείγμα (${count} ${count === 1 ? 'πηγή' : 'πηγές'} — προτείνονται ≥ 3)`;
+    const uncertaintyExplanation = isSufficient
+        ? 'Οι υπολογισμοί προκύπτουν αποκλειστικά από τις πραγματικές αγγελίες που καταχωρίσατε (αναγωγή σε 14 μικτούς μισθούς).'
+        : 'Με λιγότερες από 3 καταχωρημένες αγγελίες, η διάμεσος αγοράς έχει αυξημένη αβεβαιότητα. Προσθέστε επιπλέον πηγές με URL για σταθερότερο εύρος.';
+    const medianRounded = Math.round(median);
+    const minRounded = Math.round(min);
+    const maxRounded = Math.round(max);
+    return {
+        hasSufficientData: isSufficient,
+        totalEntries: benchmarks.length,
+        grossComparableEntries: count,
+        netOnlyEntries: netEntries.length,
+        medianMonthlyGross14: medianRounded,
+        minMonthlyGross14: minRounded,
+        maxMonthlyGross14: maxRounded,
+        meanMonthlyGross14: Math.round(mean),
+        medianNetBreakdown: (0, greekTaxCalculator_1.calculateGreekNetFromGross14)(medianRounded, taxOptions),
+        minMonthlyNet14: Math.round((0, greekTaxCalculator_1.calculateGreekNetFromGross14)(minRounded, taxOptions).monthlyNet14),
+        maxMonthlyNet14: Math.round((0, greekTaxCalculator_1.calculateGreekNetFromGross14)(maxRounded, taxOptions).monthlyNet14),
+        uncertaintyLabel,
+        uncertaintyExplanation,
+    };
+}
+function estimateSalary(profile, benchmarks, legislation = (0, greekLaborData_1.createDefaultLegislationSnapshot)()) {
+    const taxOptions = (0, greekTaxCalculator_1.normalizeTaxOptions)(profile.taxOptions);
+    const statutory = computeStatutoryFloor(profile, legislation);
+    const observed = computeObservedMarket(benchmarks, taxOptions);
+    const baseFloor = statutory.withTrietiaMonthlyGross14;
+    const factors = [];
+    // 1. Experience factor (diminishing returns beyond statutory trieties, clearly separated)
+    const expYears = Math.max(0, Math.min(35, profile.yearsOverall));
+    const extraExpPercent = expYears <= 1
+        ? 0
+        : expYears <= 5
+            ? Math.round(expYears * 5.5)
+            : Math.round(27.5 + (expYears - 5) * 3.2);
+    const cappedExpPercent = Math.min(60, extraExpPercent);
+    factors.push({
+        id: 'experience',
+        label: `Συνολική Εμπειρία (${profile.yearsOverall} έτη · ${profile.yearsEmployer} έτη στον εργοδότη)`,
+        rationale: 'Αποτίμηση καμπύλης παραγωγικότητας και γνώσης διαδικασιών πέραν της τυπικής νομοθετημένης τριετίας.',
+        percentageDelta: cappedExpPercent,
+        euroImpactMonthly: 0,
+    });
+    // 2. Employer tenure stability
+    const loyaltyPercent = profile.yearsEmployer >= 5 ? 6 : profile.yearsEmployer >= 2 ? 3 : 0;
+    if (loyaltyPercent > 0) {
+        factors.push({
+            id: 'tenure',
+            label: `Εμπειρία στον Παρόντα Εργοδότη (${profile.yearsEmployer} έτη)`,
+            rationale: 'Θεσμική μνήμη, χαμηλό κόστος αντικατάστασης και σταθερότητα ρόλου.',
+            percentageDelta: loyaltyPercent,
+            euroImpactMonthly: 0,
+        });
+    }
+    // 3. Region
+    const regionMeta = greekLaborData_1.REGION_OPTIONS.find((r) => r.id === profile.region);
+    const regionPercent = regionMeta?.costFactorPercent ?? 0;
+    factors.push({
+        id: 'region',
+        label: `Περιοχή (${regionMeta?.shortLabel ?? 'Ελλάδα'})`,
+        rationale: regionMeta?.note ?? 'Γεωγραφική προσαρμογή κόστους διαβίωσης και αγοράς.',
+        percentageDelta: regionPercent,
+        euroImpactMonthly: 0,
+    });
+    // 4. Education
+    const eduMeta = greekLaborData_1.EDUCATION_OPTIONS.find((e) => e.id === profile.education);
+    const eduPercent = eduMeta?.percentDelta ?? 0;
+    factors.push({
+        id: 'education',
+        label: `Εκπαίδευση / Άδεια (${eduMeta?.label ?? ''})`,
+        rationale: 'Τυπικά προσόντα και δικαίωμα υπογραφής/πιστοποίησης όπου απαιτείται.',
+        percentageDelta: eduPercent,
+        euroImpactMonthly: 0,
+    });
+    // 5. Specialized skills
+    const catalog = (0, greekLaborData_1.getSkillsCatalogForProfile)(profile.occupationTitle, profile.industryCategory);
+    const selectedSkillItems = catalog.filter((s) => profile.selectedSkills.includes(s.id));
+    const rawSkillsPercent = selectedSkillItems.reduce((sum, item) => sum + item.weightMultiplier, 0) +
+        Math.min(12, profile.customSkills.length * 3);
+    const cappedSkillsPercent = Math.min(34, rawSkillsPercent);
+    factors.push({
+        id: 'skills',
+        label: `Εξειδικευμένες Δεξιότητες (${selectedSkillItems.length + profile.customSkills.length} επιλεγμένες)`,
+        rationale: selectedSkillItems.length > 0
+            ? `Περιλαμβάνει: ${selectedSkillItems
+                .slice(0, 3)
+                .map((s) => s.label)
+                .join(', ')}${selectedSkillItems.length > 3 ? ' κ.ά.' : ''}.`
+            : 'Δεν έχουν επιλεγεί εξειδικευμένες δεξιότητες.',
+        percentageDelta: cappedSkillsPercent,
+        euroImpactMonthly: 0,
+    });
+    // 6. Responsibility & Autonomy
+    const respMeta = greekLaborData_1.RESPONSIBILITY_OPTIONS.find((r) => r.id === profile.responsibility);
+    const autoMeta = greekLaborData_1.AUTONOMY_OPTIONS.find((a) => a.id === profile.autonomy);
+    const respPercent = respMeta?.percentDelta ?? 0;
+    const autoPercent = autoMeta?.percentDelta ?? 0;
+    factors.push({
+        id: 'responsibility',
+        label: `Επίπεδο Ευθύνης (${respMeta?.label ?? ''})`,
+        rationale: respMeta?.description ?? '',
+        percentageDelta: respPercent,
+        euroImpactMonthly: 0,
+    });
+    factors.push({
+        id: 'autonomy',
+        label: `Αυτονομία (${autoMeta?.label ?? ''})`,
+        rationale: 'Βαθμός ανεξάρτητης λήψης αποφάσεων χωρίς καθημερινή εποπτεία.',
+        percentageDelta: autoPercent,
+        euroImpactMonthly: 0,
+    });
+    // 7. Extra unpaid/extended hours ratio
+    const contractHours = Math.max(10, profile.contractHoursPerWeek);
+    const actualHours = Math.max(contractHours, profile.actualHoursPerWeek);
+    const extraHoursRatio = (actualHours - contractHours) / contractHours;
+    const hoursAdjustPercent = extraHoursRatio > 0 ? Math.min(25, Math.round(extraHoursRatio * 100)) : 0;
+    if (hoursAdjustPercent > 0) {
+        factors.push({
+            id: 'hours',
+            label: `Πραγματικό Ωράριο (${actualHours} ώρες έναντι ${contractHours} συμβατικών)`,
+            rationale: 'Αντιστάθμιση τακτικής υπέρβασης ωραρίου ώστε ο στόχος να αντανακλά τις πραγματικές ώρες εργασίας.',
+            percentageDelta: hoursAdjustPercent,
+            euroImpactMonthly: 0,
+        });
+    }
+    // Calculate additive/compounded euro impact transparently from baseFloor
+    let runningTotal = baseFloor;
+    for (const f of factors) {
+        const impact = (baseFloor * f.percentageDelta) / 100;
+        f.euroImpactMonthly = Math.round(impact);
+        runningTotal += impact;
+    }
+    const pureHeuristicMonthly = roundToNearestFive(runningTotal);
+    let anchorType = 'statutory_plus_factors';
+    let finalTarget = pureHeuristicMonthly;
+    let uncertaintyPercent = 14;
+    const uncertaintyNotes = [
+        'Ο ευρετικός στόχος δεν αποτελεί επίσημη στατιστική έρευνα αγοράς, αλλά διαφανές μοντέλο βαρύτητας προσόντων πάνω στο νόμιμο κατώτατο όριο.',
+    ];
+    if (observed.medianMonthlyGross14 !== null && observed.grossComparableEntries >= 2) {
+        anchorType = 'blended_with_observed';
+        // Blend 55% observed median + 45% heuristic model when >= 2 sourced benchmarks exist
+        finalTarget = roundToNearestFive(observed.medianMonthlyGross14 * 0.55 + pureHeuristicMonthly * 0.45);
+        uncertaintyPercent = observed.grossComparableEntries >= 3 ? 8 : 11;
+        uncertaintyNotes.push(`Ενσωματώθηκε στάθμιση 55% από τη διάμεσο των ${observed.grossComparableEntries} επαληθευμένων πηγών σας (${observed.medianMonthlyGross14.toLocaleString('el-GR')} €) και 45% από τους συντελεστές ρόλου.`);
+    }
+    else {
+        uncertaintyNotes.push('Χωρίς τουλάχιστον 2 καταχωρημένες αγγελίες με δηλωμένο μικτό μισθό, το εύρος αβεβαιότητας παραμένει ±14%.');
+    }
+    const targetLow = roundToNearestFive(finalTarget * (1 - uncertaintyPercent / 100));
+    const targetHigh = roundToNearestFive(finalTarget * (1 + uncertaintyPercent / 100));
+    const targetAnnualGross14 = Math.round(finalTarget * 14);
+    const targetMonthlyEquivalent12 = Math.round(targetAnnualGross14 / 12);
+    // Indicative 2026 Greek Net calculations
+    const targetNetBreakdown = (0, greekTaxCalculator_1.calculateGreekNetFromGross14)(finalTarget, taxOptions);
+    const targetLowNetBreakdown = (0, greekTaxCalculator_1.calculateGreekNetFromGross14)(targetLow, taxOptions);
+    const targetHighNetBreakdown = (0, greekTaxCalculator_1.calculateGreekNetFromGross14)(targetHigh, taxOptions);
+    const targetLowMonthlyNet14 = Math.round(targetLowNetBreakdown.monthlyNet14);
+    const targetHighMonthlyNet14 = Math.round(targetHighNetBreakdown.monthlyNet14);
+    // Effective hourly gross & net based on 14 salaries / 52 weeks / actualHoursPerWeek
+    const effectiveHourlyGross = Number((targetAnnualGross14 / (52 * Math.max(1, actualHours))).toFixed(2));
+    const effectiveHourlyNet = Number((targetNetBreakdown.annualNet14 / (52 * Math.max(1, actualHours))).toFixed(2));
+    // Current salary comparison (supports Gross-to-Gross and indicative Net-to-Net)
+    let currentSalaryMonthly14 = null;
+    let currentSalaryComparisonStatus = 'not_provided';
+    let monthlyGrossGap = null;
+    let annualGrossGap14 = null;
+    let monthlyNetGap = null;
+    let annualNetGap14 = null;
+    if (profile.currentSalaryAmount && profile.currentSalaryAmount > 0) {
+        currentSalaryMonthly14 = Math.round(normalizeToMonthly14(profile.currentSalaryAmount, profile.currentSalaryPeriod));
+        if (profile.currentSalaryBasis === salary_1.SalaryBasis.Gross) {
+            currentSalaryComparisonStatus = 'gross_comparable';
+            monthlyGrossGap = finalTarget - currentSalaryMonthly14;
+            annualGrossGap14 = monthlyGrossGap * 14;
+            const currentNetEst = (0, greekTaxCalculator_1.calculateGreekNetFromGross14)(currentSalaryMonthly14, taxOptions);
+            monthlyNetGap = Math.round(targetNetBreakdown.monthlyNet14 - currentNetEst.monthlyNet14);
+            annualNetGap14 = Math.round(targetNetBreakdown.annualNet14 - currentNetEst.annualNet14);
+        }
+        else {
+            currentSalaryComparisonStatus = 'net_comparable';
+            monthlyNetGap = Math.round(targetNetBreakdown.monthlyNet14 - currentSalaryMonthly14);
+            annualNetGap14 = Math.round(targetNetBreakdown.annualNet14 - currentSalaryMonthly14 * 14);
+            uncertaintyNotes.push(`Δηλώσατε τρέχοντα καθαρό μισθό (${currentSalaryMonthly14.toLocaleString('el-GR')} € καθαρά/14μ.). Η σύγκριση γίνεται με τον ενδεικτικό καθαρό στόχο βάσει ${(0, greekTaxCalculator_1.describeTaxAssumptions)(taxOptions)}.`);
+        }
+    }
+    return {
+        statutory,
+        observed,
+        heuristic: {
+            anchorType,
+            anchorMonthlyGross14: baseFloor,
+            factors,
+            targetMonthlyGross14: finalTarget,
+            targetLowMonthlyGross14: targetLow,
+            targetHighMonthlyGross14: targetHigh,
+            targetAnnualGross14,
+            targetMonthlyEquivalent12,
+            effectiveHourlyGross,
+            targetNetBreakdown,
+            targetLowMonthlyNet14,
+            targetHighMonthlyNet14,
+            effectiveHourlyNet,
+            taxOptionsUsed: taxOptions,
+            uncertaintyPercent,
+            uncertaintyNotes,
+            currentSalaryMonthly14,
+            currentSalaryComparisonStatus,
+            monthlyGrossGap,
+            annualGrossGap14,
+            monthlyNetGap,
+            annualNetGap14,
+        },
+    };
+}
+function analyzeJobAdText(adText, profile) {
+    const normalizedAd = (0, greekLaborData_1.normalizeGreekText)(adText);
+    const catalog = (0, greekLaborData_1.getSkillsCatalogForProfile)(profile.occupationTitle, profile.industryCategory);
+    const detectedSkillsPresent = [];
+    const userSkillsMatched = [];
+    const userSkillsMissingInAd = [];
+    const adSkillsMissingFromUser = [];
+    for (const item of catalog) {
+        const foundInAd = item.keywords.some((kw) => normalizedAd.includes((0, greekLaborData_1.normalizeGreekText)(kw)));
+        const userHasIt = profile.selectedSkills.includes(item.id);
+        if (foundInAd) {
+            detectedSkillsPresent.push(item.label);
+            if (userHasIt) {
+                userSkillsMatched.push(item.label);
+            }
+            else {
+                adSkillsMissingFromUser.push(item.label);
+            }
+        }
+        else if (userHasIt) {
+            userSkillsMissingInAd.push(item.label);
+        }
+    }
+    // Also check user's custom skills directly in ad text
+    for (const custom of profile.customSkills) {
+        const clean = (0, greekLaborData_1.normalizeGreekText)(custom);
+        if (!clean)
+            continue;
+        const tokens = clean.split(/\s+/).filter((t) => t.length >= 3);
+        const matches = normalizedAd.includes(clean) ||
+            (tokens.length > 0 && tokens.every((t) => normalizedAd.includes(t)));
+        if (matches) {
+            detectedSkillsPresent.push(custom);
+            userSkillsMatched.push(custom);
+        }
+        else {
+            userSkillsMissingInAd.push(custom);
+        }
+    }
+    const totalAdRequirements = detectedSkillsPresent.length;
+    const matchPercentage = totalAdRequirements > 0
+        ? Math.round((userSkillsMatched.length / totalAdRequirements) * 100)
+        : null;
+    // Strict explicit salary extraction (only if declared with euro/EUR near salary terms or clear € amount)
+    let declaredSalaryDetected = false;
+    let declaredSalaryText = null;
+    let declaredMonthlyValue = null;
+    let declaredBasisHint = 'unknown';
+    const numToken = '(?:\\d{1,3}(?:\\.\\d{3})+(?:,\\d{1,2})?|\\d{3,6}(?:[.,]\\d{1,2})?)';
+    const salaryRegex = new RegExp(`(?:αποδοχ|μισθ|αμοιβ|salary|gross|net|μικτ|καθαρ)[^.\\n]{0,45}?(${numToken}(?:\\s*[-–]\\s*${numToken})?)\\s*(?:€|eur|ευρω)|(${numToken}(?:\\s*[-–]\\s*${numToken})?)\\s*(?:€|eur|ευρω)`, 'gi');
+    const match = salaryRegex.exec(adText);
+    if (match) {
+        const rawNumBlock = (match[1] || match[2] || '').trim();
+        const firstNumberMatch = rawNumBlock.match(new RegExp(numToken));
+        if (firstNumberMatch) {
+            const rawNum = firstNumberMatch[0];
+            let normalizedNum = rawNum;
+            if (/^\d{1,3}(\.\d{3})+(,\d{1,2})?$/.test(rawNum)) {
+                normalizedNum = rawNum.replace(/\./g, '').replace(',', '.');
+            }
+            else {
+                normalizedNum = rawNum.replace(',', '.');
+            }
+            const numeric = parseFloat(normalizedNum);
+            // Filter out false positives like years (2025/2026) unless accompanied by €
+            if (!Number.isNaN(numeric) && numeric >= 400 && numeric <= 150000) {
+                declaredSalaryDetected = true;
+                declaredSalaryText = match[0].trim();
+                declaredMonthlyValue = numeric > 6000 ? Math.round(numeric / 14) : Math.round(numeric);
+                if (normalizedAd.includes('μικτ') || normalizedAd.includes('gross')) {
+                    declaredBasisHint = salary_1.SalaryBasis.Gross;
+                }
+                else if (normalizedAd.includes('καθαρ') || normalizedAd.includes('net')) {
+                    declaredBasisHint = salary_1.SalaryBasis.Net;
+                }
+            }
+        }
+    }
+    let workModeDetected = null;
+    if (normalizedAd.includes('remote') || normalizedAd.includes('τηλεργασ') || normalizedAd.includes('απομακρυσμ')) {
+        workModeDetected = 'Αναφέρεται τηλεργασία / Remote';
+    }
+    else if (normalizedAd.includes('hybrid') || normalizedAd.includes('υβριδικ')) {
+        workModeDetected = 'Αναφέρεται υβριδικό μοντέλο';
+    }
+    else if (normalizedAd.includes('δια ζωσης') || normalizedAd.includes('γραμματο') || normalizedAd.includes('γραφει')) {
+        workModeDetected = 'Αναφέρεται παρουσία στο γραφείο';
+    }
+    return {
+        detectedSkillsPresent,
+        userSkillsMatched,
+        userSkillsMissingInAd,
+        adSkillsMissingFromUser,
+        matchPercentage,
+        declaredSalaryDetected,
+        declaredSalaryText,
+        declaredMonthlyValue,
+        declaredBasisHint,
+        workModeDetected,
+    };
+}
+function generateNegotiationScript(profile, estimation, mode) {
+    const title = profile.occupationTitle.trim() || 'τη θέση μου';
+    const catalog = (0, greekLaborData_1.getSkillsCatalogForProfile)(profile.occupationTitle, profile.industryCategory);
+    const topSkills = [
+        ...catalog
+            .filter((s) => profile.selectedSkills.includes(s.id))
+            .map((s) => s.label),
+        ...profile.customSkills,
+    ].slice(0, 4);
+    const skillsPhrase = topSkills.length > 0
+        ? topSkills.join(', ')
+        : 'τις βασικές ευθύνες και αρμοδιότητες του ρόλου';
+    const targetRangeText = `${estimation.heuristic.targetLowMonthlyGross14.toLocaleString('el-GR')} € – ${estimation.heuristic.targetHighMonthlyGross14.toLocaleString('el-GR')} € μικτά/μήνα (δηλαδή περίπου ${estimation.heuristic.targetLowMonthlyNet14.toLocaleString('el-GR')} € – ${estimation.heuristic.targetHighMonthlyNet14.toLocaleString('el-GR')} € καθαρά/μήνα σε βάση 14 μισθών, ή ${(estimation.heuristic.targetLowMonthlyGross14 * 14).toLocaleString('el-GR')} € – ${(estimation.heuristic.targetHighMonthlyGross14 * 14).toLocaleString('el-GR')} € μικτά ετησίως)`;
+    const observedNote = estimation.observed.medianMonthlyGross14 !== null
+        ? `βάσει και των στοιχείων αγγελιών αγοράς που έχω συγκεντρώσει (διάμεσος ${estimation.observed.medianMonthlyGross14.toLocaleString('el-GR')} € μικτά/14μ.)`
+        : 'λαμβάνοντας υπόψη τη συνολική εμπειρία, την αυτονομία και το εύρος αρμοδιοτήτων μου';
+    if (mode === 'current_employer') {
+        return `Θέμα: Αίτημα συνάντησης για αναθεώρηση αποδοχών — ${title}
+
+Αγαπητέ/ή [Όνομα Προϊσταμένου/Διοίκησης],
+
+Θα ήθελα να προγραμματίσουμε μια σύντομη συζήτηση μέσα στην εβδομάδα σχετικά με την εξέλιξη του ρόλου μου και την αναπροσαρμογή των αποδοχών μου.
+
+Συμπληρώνοντας ${profile.yearsEmployer} ${profile.yearsEmployer === 1 ? 'έτος' : 'έτη'} στην εταιρεία (και ${profile.yearsOverall} ${profile.yearsOverall === 1 ? 'έτος' : 'έτη'} συνολικής εμπειρίας), έχω αναλάβει σταθερά αυξημένο όγκο ευθυνών, μεταξύ των οποίων: ${skillsPhrase}. Παράλληλα, το πραγματικό εβδομαδιαίο ωράριο διαμορφώνεται περίπου στις ${profile.actualHoursPerWeek} ώρες.
+
+Με βάση την ευθύνη που καλύπτω και την αξία που προσφέρω στην ομάδα — ${observedNote} — εκτιμώ ότι ένα δίκαιο πλαίσιο αμοιβής για τον ρόλο μου αντιστοιχεί στα ${targetRangeText}.
+
+Θα χαρώ να συζητήσουμε πώς μπορούμε να ευθυγραμμίσουμε τις αποδοχές μου με τη συμβολή μου και τους στόχους μας για το επόμενο διάστημα.
+
+Με εκτίμηση,
+[Το Όνομά σας]`;
+    }
+    return `Αγαπητέ/ή [Όνομα Υπευθύνου Προσλήψεων],
+
+Σας ευχαριστώ θερμά για την πρόταση συνεργασίας για τη θέση «${title}». Ο ρόλος και οι προκλήσεις της ομάδας ταιριάζουν απόλυτα με το υπόβαθρό μου.
+
+Με ${profile.yearsOverall} ${profile.yearsOverall === 1 ? 'έτος' : 'έτη'} εμπειρίας και πρακτική εξειδίκευση σε: ${skillsPhrase}, μπορώ να αναλάβω άμεσα και αυτόνομα τις απαιτήσεις της θέσης.
+
+Σε ό,τι αφορά το οικονομικό σκέλος (${observedNote}), οι προσδοκίες μου για πλήρη απασχόληση (σε βάση 14 μισθών) κινούνται στο εύρος ${targetRangeText}. Εφόσον εσείς εκφράζετε προσφορά σε καθαρές αποδοχές, θα ήθελα να επιβεβαιώσουμε από κοινού το αντίστοιχο μικτό ποσό της σύμβασης (14 μισθοί/έτος).
+
+Είμαι στη διάθεσή σας για να συζητήσουμε τις λεπτομέρειες ώστε να προχωρήσουμε.
+
+Με εκτίμηση,
+[Το Όνομά σας]`;
+}
+function generateTextReport(profile, estimation, benchmarks) {
+    const lines = [];
+    const taxNote = (0, greekTaxCalculator_1.describeTaxAssumptions)(estimation.heuristic.taxOptionsUsed);
+    lines.push('====================================================================');
+    lines.push('ΜΙΣΘΟΣ ΑΞΙΑΣ (MisthosAxias) — ΑΝΑΦΟΡΑ ΕΚΤΙΜΗΣΗΣ ΑΜΟΙΒΗΣ');
+    lines.push('====================================================================');
+    lines.push(`Ημερομηνία έκδοσης: ${new Date().toLocaleDateString('el-GR')}`);
+    if (profile.isIllustrativeExample) {
+        lines.push('ΣΗΜΕΙΩΣΗ: ΕΝΔΕΙΚΤΙΚΟ ΣΕΝΑΡΙΟ ΠΑΡΑΔΕΙΓΜΑΤΟΣ (ΜΗ ΠΡΑΓΜΑΤΙΚΑ ΣΤΟΙΧΕΙΑ)');
+    }
+    lines.push('');
+    lines.push('1. ΠΡΟΦΙΛ ΘΕΣΗΣ');
+    lines.push(`- Επάγγελμα / Τίτλος: ${profile.occupationTitle || 'Δεν ορίστηκε'}`);
+    lines.push(`- Συνολική εμπειρία: ${profile.yearsOverall} έτη | Στον εργοδότη: ${profile.yearsEmployer} έτη`);
+    lines.push(`- Ωράριο: ${profile.actualHoursPerWeek} ώρες/εβδ. (συμβατικό: ${profile.contractHoursPerWeek} ώρες)`);
+    lines.push(`- Φορολογικές παράμετροι καθαρών: ${taxNote}`);
+    lines.push('');
+    lines.push('2. ΝΟΜΟΘΕΤΗΜΕΝΟ ΚΑΤΩΤΑΤΟ ΟΡΙΟ (ΕΠΑΛΗΘΕΥΜΕΝΗ ΠΗΓΗ)');
+    lines.push(`- Πηγή: ${estimation.statutory.sourceTitle} (${estimation.statutory.sourceRef}, ισχύς ${estimation.statutory.effectiveDate})`);
+    lines.push(`- Βάση 14 μισθών (μικτά/μήνα): ${estimation.statutory.partTimeAdjustedMonthlyGross14.toFixed(2)} €`);
+    lines.push(`- Με δηλωμένες τριετίες (${estimation.statutory.trietiaBonusPercent}%): ${estimation.statutory.withTrietiaMonthlyGross14.toFixed(2)} € μικτά/μήνα (~${estimation.statutory.netBreakdown.monthlyNet14.toFixed(2)} € καθαρά/μήνα)`);
+    lines.push(`- Ετήσια σύνολα (14μ.): ${estimation.statutory.annualGross14.toFixed(2)} € μικτά | ~${estimation.statutory.netBreakdown.annualNet14.toFixed(2)} € καθαρά`);
+    lines.push('');
+    lines.push('3. ΠΑΡΑΤΗΡΟΥΜΕΝΟΣ ΜΙΣΘΟΣ ΑΓΟΡΑΣ (ΑΠΟ ΚΑΤΑΧΩΡΗΜΕΝΕΣ ΠΗΓΕΣ)');
+    if (estimation.observed.grossComparableEntries === 0) {
+        lines.push('- Κατάσταση: Ανεπαρκή δεδομένα (0 καταχωρημένες αγγελίες με μικτό μισθό & URL).');
+    }
+    else {
+        lines.push(`- Πλήθος πηγών μικτών: ${estimation.observed.grossComparableEntries}`);
+        lines.push(`- Διάμεσος 14μ.: ${estimation.observed.medianMonthlyGross14} € μικτά/μήνα (~${Math.round(estimation.observed.medianNetBreakdown?.monthlyNet14 ?? 0)} € καθαρά/μήνα)`);
+        lines.push(`- Εύρος μικτών: ${estimation.observed.minMonthlyGross14} € – ${estimation.observed.maxMonthlyGross14} €`);
+        benchmarks.forEach((b, idx) => {
+            lines.push(`  [${idx + 1}] ${b.jobTitle} | ${b.amountMin}${b.amountMax ? `–${b.amountMax}` : ''} € (${b.basis === 'gross' ? 'Μικτά' : 'Καθαρά'}, ${b.period}μ.) | ${b.sourcePlatform} | ${b.sourceUrl}`);
+        });
+    }
+    lines.push('');
+    lines.push('4. ΕΥΡΕΤΙΚΟΣ ΣΤΟΧΟΣ ΔΙΑΠΡΑΓΜΑΤΕΥΣΗΣ (ΜΙΚΤΑ & ΕΝΔΕΙΚΤΙΚΑ ΚΑΘΑΡΑ)');
+    lines.push(`- Στόχος (14 μισθοί μικτά): ${estimation.heuristic.targetMonthlyGross14} € / μήνα (${estimation.heuristic.targetAnnualGross14} € / έτος)`);
+    lines.push(`- Ενδεικτικός στόχος (14 μισθοί καθαρά): ${Math.round(estimation.heuristic.targetNetBreakdown.monthlyNet14)} € / μήνα (${Math.round(estimation.heuristic.targetNetBreakdown.annualNet14)} € / έτος · ισοδύναμο 12μ.: ${Math.round(estimation.heuristic.targetNetBreakdown.monthlyNetEquivalent12)} € / μήνα)`);
+    lines.push(`- Εύρος αβεβαιότητας (±${estimation.heuristic.uncertaintyPercent}%): ${estimation.heuristic.targetLowMonthlyGross14}–${estimation.heuristic.targetHighMonthlyGross14} € μικτά (~${estimation.heuristic.targetLowMonthlyNet14}–${estimation.heuristic.targetHighMonthlyNet14} € καθαρά)`);
+    lines.push(`- Πραγματικό ωρομίσθιο: ${estimation.heuristic.effectiveHourlyGross} €/ώρα μικτά (~${estimation.heuristic.effectiveHourlyNet} €/ώρα καθαρά)`);
+    lines.push(`- Ενδεικτικές ετήσιες κρατήσεις στόχου: ΕΦΚΑ ${estimation.heuristic.targetNetBreakdown.annualEfka.toFixed(2)} € | Φόρος Εισοδήματος ${estimation.heuristic.targetNetBreakdown.annualIncomeTax.toFixed(2)} €`);
+    lines.push('  Ανάλυση συντελεστών (μικτά):');
+    estimation.heuristic.factors.forEach((f) => {
+        lines.push(`  * ${f.label}: +${f.percentageDelta}% (+${f.euroImpactMonthly} €/μήνα)`);
+    });
+    lines.push('');
+    lines.push('5. ΔΗΛΩΣΗ ΜΕΘΟΔΟΛΟΓΙΑΣ');
+    lines.push('Τα καθαρά ποσά είναι ενδεικτικά βάσει της επίσημης φορολογικής κλίμακας 2026 (Υπ. Οικονομικών) και εισφορών e-ΕΦΚΑ για τις επιλεγμένες παραμέτρους και δεν υποκαθιστούν επίσημη μισθοδοτική εκκαθάριση.');
+    return lines.join('\n');
+}
+function recommendMatchingRoles(profile, includeCrossSector = false) {
+    const effectiveSector = (0, greekLaborData_1.isAccountingRelatedTitle)(profile.occupationTitle)
+        ? salary_1.IndustryCategory.Accounting
+        : profile.industryCategory;
+    const allSkillsMap = new Map();
+    greekLaborData_1.ACCOUNTING_SKILLS.forEach((s) => allSkillsMap.set(s.id, s.label));
+    Object.values(greekLaborData_1.GENERAL_SKILLS_BY_INDUSTRY).forEach((list) => list.forEach((s) => allSkillsMap.set(s.id, s.label)));
+    const sectorLabelMap = new Map(greekLaborData_1.INDUSTRY_OPTIONS.map((o) => [o.id, o.label]));
+    const candidates = includeCrossSector
+        ? greekLaborData_1.ROLE_CATALOG
+        : greekLaborData_1.ROLE_CATALOG.filter((role) => role.sector === effectiveSector);
+    const pool = candidates.length > 0 ? candidates : greekLaborData_1.ROLE_CATALOG;
+    const scored = pool.map((role) => {
+        const isCurrentSector = role.sector === effectiveSector;
+        const matchedSkillLabels = [];
+        const missingSkillLabels = [];
+        for (const reqId of role.requiredSkillIds) {
+            const label = allSkillsMap.get(reqId) ?? reqId;
+            if (profile.selectedSkills.includes(reqId)) {
+                matchedSkillLabels.push(label);
+            }
+            else {
+                missingSkillLabels.push(label);
+            }
+        }
+        // Score breakdown (max 100):
+        // 55 pts skills overlap, 20 pts experience fit, 15 pts responsibility/education fit, 10 pts sector alignment
+        const skillRatio = role.requiredSkillIds.length > 0
+            ? matchedSkillLabels.length / role.requiredSkillIds.length
+            : 0.5;
+        let skillPts = Math.round(skillRatio * 55);
+        // Bonus up to +8 if user added custom skills relevant to the role title/summary
+        const roleText = (0, greekLaborData_1.normalizeGreekText)(`${role.title} ${role.summary}`);
+        for (const custom of profile.customSkills) {
+            const normCustom = (0, greekLaborData_1.normalizeGreekText)(custom);
+            if (normCustom.length >= 3 && roleText.includes(normCustom)) {
+                skillPts = Math.min(55, skillPts + 8);
+                matchedSkillLabels.push(custom);
+            }
+        }
+        let expPts = 0;
+        if (profile.yearsOverall >= role.minYearsRecommended) {
+            expPts = 20;
+        }
+        else if (role.minYearsRecommended - profile.yearsOverall <= 2) {
+            expPts = 12;
+        }
+        else {
+            expPts = 5;
+        }
+        let profileFitPts = 0;
+        if (role.preferredEducation.includes(profile.education)) {
+            profileFitPts += 8;
+        }
+        else {
+            profileFitPts += 3;
+        }
+        if (role.preferredResponsibilities.includes(profile.responsibility)) {
+            profileFitPts += 7;
+        }
+        else {
+            profileFitPts += 2;
+        }
+        const sectorPts = isCurrentSector ? 10 : 0;
+        const matchScore = Math.min(98, Math.max(25, skillPts + expPts + profileFitPts + sectorPts));
+        const matchedQualifications = [...matchedSkillLabels];
+        if (profile.yearsOverall >= role.minYearsRecommended) {
+            matchedQualifications.push(`Εμπειρία ${profile.yearsOverall} ετών (καλύπτει το ενδεικτικό όριο ${role.minYearsRecommended}+ ετών)`);
+        }
+        if (role.preferredEducation.includes(profile.education)) {
+            const eduLabel = greekLaborData_1.EDUCATION_OPTIONS.find((e) => e.id === profile.education)?.label ?? '';
+            if (eduLabel)
+                matchedQualifications.push(eduLabel);
+        }
+        const growthQualifications = [...missingSkillLabels];
+        if (profile.yearsOverall < role.minYearsRecommended) {
+            growthQualifications.push(`Συνήθης προϋπηρεσία ~${role.minYearsRecommended} έτη (έχετε ${profile.yearsOverall})`);
+        }
+        let fitCategory = 'Συναφής Εναλλακτική';
+        if (isCurrentSector && skillRatio >= 0.5 && profile.yearsOverall >= role.minYearsRecommended) {
+            fitCategory = 'Άμεση Ταύτιση Προσόντων';
+        }
+        else if (isCurrentSector &&
+            (profile.yearsOverall + 2 >= role.minYearsRecommended || skillRatio >= 0.35)) {
+            fitCategory = 'Επόμενο Επαγγελματικό Βήμα';
+        }
+        return {
+            id: role.id,
+            title: role.title,
+            sector: role.sector,
+            sectorLabel: sectorLabelMap.get(role.sector) ?? '',
+            summary: role.summary,
+            matchScore,
+            fitCategory,
+            matchedQualifications,
+            growthQualifications,
+            isCurrentSector,
+        };
+    });
+    return scored.sort((a, b) => b.matchScore - a.matchScore);
+}
+
+}};const cache={};function load(id){if(cache[id])return cache[id].exports;const m={exports:{}};cache[id]=m;modules[id](m,m.exports,p=>{const parts=id.split("/");parts.pop();for(const x of p.split("/")){if(x==="..")parts.pop();else if(x!==".")parts.push(x)}return load(parts.join("/"))});return m.exports;}const D=load("data/greekLaborData"),E=load("utils/salaryEngine"),T=load("utils/greekTaxCalculator");
+const $=id=>document.getElementById(id), clone=x=>JSON.parse(JSON.stringify(x)), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), money=(v,d=0)=>v==null?'—':new Intl.NumberFormat('el-GR',{style:'currency',currency:'EUR',minimumFractionDigits:d,maximumFractionDigits:d}).format(v), number=(v)=>Number(v)||0, clamp=(v,a,b)=>Math.max(a,Math.min(b,number(v))), today=()=>new Date().toISOString().slice(0,10);const key='misthosaxias_v4_local';let keep=false;try{keep=localStorage.getItem(key+'_consent')==='yes'}catch{}let P=clone(D.EMPTY_PROFILE), B=[];try{const x=keep?JSON.parse(localStorage.getItem(key)):null;if(x?.profile){P={...P,...x.profile,taxOptions:{...P.taxOptions,...x.profile.taxOptions}};B=Array.isArray(x.benchmarks)?x.benchmarks:[]}}catch{}let section='home', R; const L=D.createDefaultLegislationSnapshot('2026-11-28'); L.sourceUrl='https://ypergasias.gov.gr/ergasiakes-scheseis/syllogikes-ergasiakes-sxeseis/katotatos-misthos/';const sections=[['home','Επισκόπηση'],['profile','Το προφίλ μου'],['payroll','Μισθοδοσία'],['rights','Εργατικά δικαιώματα'],['jobs','Αγγελίες & αγορά'],['career','Καριέρα & βιογραφικό'],['data','Δεδομένα & ιδιωτικότητα'],['method','Μεθοδολογία']];
+function persist(){try{if(keep)localStorage.setItem(key,JSON.stringify({profile:P,benchmarks:B}))}catch{}}function go(id){section=id;document.querySelectorAll('.section').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.section===id));window.scrollTo({top:0,behavior:'instant'});if(id==='profile')renderProfile();if(id==='jobs')renderJobs();if(id==='career')renderCareer();if(id==='rights')renderRights();if(id==='payroll')payCalc();if(id==='home')renderDashboard()};$('nav').innerHTML=sections.map(([id,n],i)=>`<button data-section="${id}" onclick="go('${id}')"><span class="num">0${i+1}</span>${n}</button>`).join('');
+function estimate(){let q=clone(P);q.contractHoursPerWeek=clamp(q.contractHoursPerWeek,1,40);q.actualHoursPerWeek=q.contractHoursPerWeek;let r=E.estimateSalary(q,[],L);let floor=P.workerCategory==='employee'?L.monthlyEmployeeGross14*(P.employmentType==='part_time'?q.contractHoursPerWeek/40:1)*(1+Math.min(3,P.recognizedTrietiaCount)*.1):L.dailyManualGross*(1+Math.min(6,P.recognizedTrietiaCount)*.05);if(P.workerCategory==='employee'){let s=r.statutory;s.partTimeAdjustedMonthlyGross14=L.monthlyEmployeeGross14*(P.employmentType==='part_time'?q.contractHoursPerWeek/40:1);s.withTrietiaMonthlyGross14=+floor.toFixed(2);s.annualGross14=s.withTrietiaMonthlyGross14*14;s.netBreakdown=T.calculateGreekNetFromGross14(s.withTrietiaMonthlyGross14,P.taxOptions);if(q.employmentType==='part_time'&&q.contractHoursPerWeek<8){const ratio=q.contractHoursPerWeek/8;let h=r.heuristic;h.targetMonthlyGross14=Math.max(floor,Math.round(h.targetMonthlyGross14*ratio));h.targetLowMonthlyGross14=Math.max(floor,Math.round(h.targetLowMonthlyGross14*ratio));h.targetHighMonthlyGross14=Math.max(h.targetMonthlyGross14,Math.round(h.targetHighMonthlyGross14*ratio));h.factors.forEach(f=>f.euroImpactMonthly=Math.round(f.euroImpactMonthly*ratio));h.targetNetBreakdown=T.calculateGreekNetFromGross14(h.targetMonthlyGross14,P.taxOptions);h.targetLowMonthlyNet14=T.calculateGreekNetFromGross14(h.targetLowMonthlyGross14,P.taxOptions).monthlyNet14;h.targetHighMonthlyNet14=T.calculateGreekNetFromGross14(h.targetHighMonthlyGross14,P.taxOptions).monthlyNet14;h.targetAnnualGross14=h.targetMonthlyGross14*14;}r.heuristic.targetLowMonthlyGross14=Math.max(s.withTrietiaMonthlyGross14,r.heuristic.targetLowMonthlyGross14);r.heuristic.targetLowMonthlyNet14=T.calculateGreekNetFromGross14(r.heuristic.targetLowMonthlyGross14,P.taxOptions).monthlyNet14;}r.observed=E.computeObservedMarket(B.filter(b=>b.profileKey===profileKey()),P.taxOptions);return r}function profileKey(){return [P.occupationTitle.trim().toLowerCase(),P.region,P.employmentType,P.contractHoursPerWeek,P.workerCategory].join('|')}function recalc(){R=estimate();$('topProfile').textContent=(P.isIllustrativeExample?'Ενδεικτικό παράδειγμα · ':'')+(P.occupationTitle||'Δεν έχει οριστεί επάγγελμα');persist();renderDashboard()}
+function metric(label,val,sub,kind=''){return `<div class="panel metric ${kind}"><div class="label">${esc(label)}</div><div class="value">${esc(val)}</div><div class="sub">${esc(sub)}</div></div>`}function bar(label,value,max,kind=''){return `<div class="barrow"><div class="barlabel"><span>${esc(label)}</span><b>${money(value)}</b></div><div class="bar ${kind}"><i style="width:${Math.max(0,Math.min(100,value/(max||1)*100))}%"></i></div></div>`}
+function renderDashboard(){if(!R)R=estimate();const {statutory:s,observed:o,heuristic:h}=R;const manual=P.workerCategory==='manual', valid=!!P.occupationTitle.trim(), showMarket=o.grossComparableEntries>=3;const current=P.currentSalaryAmount==null?null:E.normalizeToMonthly14(P.currentSalaryAmount,P.currentSalaryPeriod), currentGross=P.currentSalaryBasis==='gross'?current:null, currentNet=P.currentSalaryBasis==='net'?current:currentGross==null?null:T.calculateGreekNetFromGross14(currentGross,P.taxOptions).monthlyNet14;const gap=currentGross==null?null:h.targetMonthlyGross14-currentGross;const max=Math.max(s.withTrietiaMonthlyGross14,h.targetHighMonthlyGross14,currentGross||0,showMarket?o.medianMonthlyGross14:0);const floor=manual?L.dailyManualGross*(1+Math.min(6,P.recognizedTrietiaCount)*.05):s.withTrietiaMonthlyGross14;const floorNote=manual?'Μικτά / ημέρα · δηλωμένες τριετίες':money(s.netBreakdown.monthlyNet14)+' ενδ. καθαρά / 14μ.';const title=P.isIllustrativeExample?'Ενδεικτικό παράδειγμα':P.occupationTitle||'Προφίλ χωρίς τίτλο';$('dashboard').innerHTML=`<div class="titleline"><div><div class="eyebrow">Τρεις ανεξάρτητοι δείκτες</div><h2>${esc(title)}</h2></div><span class="tag">${esc(P.occupationTitle||'Συμπλήρωσε επάγγελμα')}</span></div><div class="grid">${metric('01 · Νομοθετημένο όριο',money(floor),floorNote)}${metric('02 · Αγορά από δείγματα',showMarket?money(o.medianMonthlyGross14):'Ανεπαρκή στοιχεία',o.grossComparableEntries+' συγκρίσιμες μικτές καταχωρίσεις')}${metric('03 · Στόχος διαπραγμάτευσης',valid&&!manual?money(h.targetMonthlyGross14):'—',valid&&!manual?money(h.targetNetBreakdown.monthlyNet14)+' ενδ. καθαρά / 14μ.':'Διαθέσιμο για μισθωτούς υπαλλήλους','target')}</div>${manual?'<div class="warning">Για εργατοτεχνίτες εμφανίζεται το ημερομίσθιο. Δεν παρουσιάζεται μηνιαίος στόχος χωρίς εξατομικευμένο υπολογισμό ημερών.</div>':!valid?'<div class="notice">Συμπλήρωσε τον τίτλο θέσης και τα προσόντα σου.</div>':`<div class="split"><div class="panel"><h3>Σύγκριση αποδοχών</h3><div class="small">Μικτά / μήνα σε 14 καταβολές</div>${bar('Νομοθετημένο όριο',s.withTrietiaMonthlyGross14,max,'gray')}${currentGross!=null?bar('Τρέχων μισθός',currentGross,max,'dark'):''}${showMarket?bar('Διάμεσος δειγμάτων',o.medianMonthlyGross14,max):''}${bar('Στόχος διαπραγμάτευσης',h.targetMonthlyGross14,max)}<div class="divider"></div><div class="small">Ενδεικτικό εύρος στόχου</div><div class="kpi">${money(h.targetLowMonthlyGross14)} – ${money(h.targetHighMonthlyGross14)}</div><div class="small">±14% παράμετρος σεναρίου, όχι στατιστική πρόβλεψη.</div></div><div class="panel"><h3>Οι δικές σου αποδοχές</h3><div class="listrow"><div>Τρέχων μικτός</div><b>${money(currentGross)}</b></div><div class="listrow"><div>Τρέχων καθαρός${P.currentSalaryBasis==='gross'?' (ενδ.)':''}</div><b>${money(currentNet)}</b></div><div class="listrow"><div>Στόχος καθαρών (ενδ.)</div><b>${money(h.targetNetBreakdown.monthlyNet14)}</b></div><div class="listrow"><div>Διαφορά μικτών / μήνα</div><b>${gap==null?'—':(gap>0?'+':'')+money(gap)}</b></div><div class="listrow"><div>Στόχος ετησίως / μικτά</div><b>${money(h.targetMonthlyGross14*14)}</b></div><div class="listrow"><div>Στόχος ανά πραγματική ώρα</div><b>${money(h.targetMonthlyGross14*14/(52*Math.max(1,P.actualHoursPerWeek)),2)}</b></div>${currentGross!=null&&currentGross+.01<s.withTrietiaMonthlyGross14?'<div class="warning">Ο δηλωμένος μικτός μισθός είναι κάτω από το εκτιμώμενο γενικό όριο. Χρειάζεται εξατομικευμένος έλεγχος.</div>':''}</div></div><div class="panel spaced"><h3>Από πού προκύπτει ο στόχος;</h3><p class="small">Συντελεστές προσόντων από τον αρχικό μηχανισμό. Δεν τεκμηριώνουν πραγματικές τιμές αγοράς ούτε αποτελούν νόμιμες προσαυξήσεις.</p>${h.factors.map(f=>`<div class="barrow"><div class="barlabel"><span>${esc(f.label)}</span><b>+${f.percentageDelta}%</b></div><div class="bar"><i style="width:${Math.min(100,Math.max(0,f.percentageDelta/60*100))}%"></i></div></div>`).join('')}</div>`}<div class="notice">Ο κατώτατος των 920 € και το ημερομίσθιο 41,09 € επιβεβαιώνονται από την ανακοίνωση 01/04/2026. Τα καθαρά και ο στόχος είναι εκτιμήσεις. Δεν εφαρμόζονται αυτόματα ΣΣΕ.</div><div class="actions"><button class="btn primary" onclick="window.print()">Εκτύπωση / PDF αναφοράς</button><button class="btn" onclick="go('jobs')">Προσθήκη στοιχείων αγοράς</button><button class="btn" onclick="go('career')">Σχέδιο διαπραγμάτευσης</button></div>`}
+function options(a,v){return a.map(x=>`<option value="${esc(x.id)}" ${String(x.id)===String(v)?'selected':''}>${esc(x.label)}</option>`).join('')}function field(id,label,html){return `<div class="field"><label for="${id}">${esc(label)}</label>${html}</div>`}function select(id,label,a,v){return field(id,label,`<select id="${id}">${options(a,v)}</select>`)}function input(id,label,v,min,max,step=1,required=true){return field(id,label,`<input id="${id}" type="number" min="${min}" max="${max}" step="${step}" value="${esc(v)}" ${required?'required':''}>`)}const choices=(...pairs)=>pairs.map(([id,label])=>({id,label}));function renderProfile(){const p=P; $('profileFields').innerHTML=field('pTitle','Τίτλος επαγγέλματος',`<input id="pTitle" value="${esc(p.occupationTitle)}" required>`)+select('pIndustry','Κλάδος',D.INDUSTRY_OPTIONS,p.industryCategory)+select('pRegion','Περιοχή',D.REGION_OPTIONS,p.region)+select('pEmployment','Απασχόληση',choices(['full_time','Πλήρης'],['part_time','Μερική']),p.employmentType)+select('pWorker','Κατηγορία',choices(['employee','Υπάλληλος'],['manual','Εργατοτεχνίτης']),p.workerCategory)+input('pHours','Συμβατικές ώρες / εβδομάδα',p.contractHoursPerWeek,1,40)+input('pActual','Πραγματικές ώρες / εβδομάδα',p.actualHoursPerWeek,1,84)+input('pYears','Συνολική εμπειρία (έτη)',p.yearsOverall,0,60,.5)+input('pTenure','Στον εργοδότη (έτη)',p.yearsEmployer,0,60,.5)+input('pTri','Ήδη αναγνωρισμένες τριετίες',p.recognizedTrietiaCount,0,6)+select('pEducation','Εκπαίδευση',D.EDUCATION_OPTIONS,p.education)+select('pResponsibility','Επίπεδο ευθύνης',D.RESPONSIBILITY_OPTIONS,p.responsibility)+select('pAutonomy','Αυτονομία',D.AUTONOMY_OPTIONS,p.autonomy)+input('pCurrent','Τρέχων μηνιαίος μισθός (€)',p.currentSalaryAmount??'',0,100000,.01,false)+select('pBasis','Βάση μισθού',choices(['gross','Μικτά'],['net','Καθαρά']),p.currentSalaryBasis)+select('pPeriod','Καταβολές / έτος',choices([14,'14'],[12,'12 ισοδύναμες']),p.currentSalaryPeriod)+select('pAge','Ηλικία',T.TAX_AGE_OPTIONS,p.taxOptions.ageGroup)+input('pKids','Εξαρτώμενα τέκνα',p.taxOptions.childrenCount,0,20,1)+input('pEfka','Εισφορές εργαζομένου (%)',p.taxOptions.efkaRatePercent,0,30,.01);$('customSkills').value=p.customSkills.join('\n');renderSkills(p.selectedSkills);$('pIndustry').onchange=()=>renderSkills([]);$('pTitle').onchange=()=>renderSkills([...document.querySelectorAll('#skillFields input:checked')].map(x=>x.value));$('pEmployment').onchange=()=>{if($('pEmployment').value==='full_time')$('pHours').value=40;};}function renderSkills(selected){const cat=D.getSkillsCatalogForProfile($('pTitle').value,$('pIndustry').value);$('skillFields').innerHTML=cat.map(s=>`<label class="check"><input type="checkbox" value="${esc(s.id)}" ${selected.includes(s.id)?'checked':''}>${esc(s.label)}</label>`).join('')}
+$('profileForm').onsubmit=e=>{e.preventDefault();if(number($('pTenure').value)>number($('pYears').value)){alert('Η εμπειρία στον εργοδότη δεν μπορεί να είναι μεγαλύτερη από τη συνολική.');return}if(number($('pActual').value)<number($('pHours').value)){alert('Οι πραγματικές ώρες πρέπει να είναι τουλάχιστον οι συμβατικές.');return}if($('pEmployment').value==='full_time'&&number($('pHours').value)!==40){alert('Το μοντέλο πλήρους απασχόλησης χρησιμοποιεί 40 ώρες. Για μικρότερο ωράριο, επίλεξε μερική απασχόληση.');return}P={...P,occupationTitle:$('pTitle').value.trim(),industryCategory:$('pIndustry').value,region:$('pRegion').value,employmentType:$('pEmployment').value,workerCategory:$('pWorker').value,contractHoursPerWeek:number($('pHours').value),actualHoursPerWeek:number($('pActual').value),yearsOverall:number($('pYears').value),yearsEmployer:number($('pTenure').value),recognizedTrietiaCount:Math.min($('pWorker').value==='manual'?6:3,number($('pTri').value)),education:$('pEducation').value,responsibility:$('pResponsibility').value,autonomy:$('pAutonomy').value,currentSalaryAmount:$('pCurrent').value===''?null:number($('pCurrent').value),currentSalaryBasis:$('pBasis').value,currentSalaryPeriod:number($('pPeriod').value),taxOptions:{ageGroup:$('pAge').value,childrenCount:number($('pKids').value),efkaRatePercent:number($('pEfka').value)},selectedSkills:[...document.querySelectorAll('#skillFields input:checked')].map(x=>x.value),customSkills:$('customSkills').value.split('\n').map(x=>x.trim()).filter(Boolean),isIllustrativeExample:false};recalc();go('home')};function example(){P=clone(D.ILLUSTRATIVE_ACCOUNTING_PROFILE);recalc();go('home')}function resetProfile(){P=clone(D.EMPTY_PROFILE);recalc();go('profile')}
+function grossFromNet(net,tax){let lo=0,hi=Math.max(1000,net*3);while(T.calculateGreekNetFromGross14(hi,tax).monthlyNet14<net&&hi<10000000)hi*=2;for(let i=0;i<75;i++){const mid=(lo+hi)/2;if(T.calculateGreekNetFromGross14(mid,tax).monthlyNet14<net)lo=mid;else hi=mid}return Math.ceil(hi*100)/100}function payCalc(){if(!$('payForm').checkValidity())return;const tax={ageGroup:$('payAge').value,childrenCount:number($('payKids').value),efkaRatePercent:number($('payEfka').value)}, amount=number($('payAmount').value)*number($('payPeriod').value)/14, gross=$('payDirection').value==='gross'?amount:grossFromNet(amount,tax),r=T.calculateGreekNetFromGross14(gross,tax),rate=number($('payEmployer').value)/100, employerContribution=Math.min(gross,T.EFKA_MONTHLY_CEILING_2026)*rate, cost=gross+employerContribution;$('payResult').innerHTML=metric('Μηνιαίος μικτός / 14μ.',money(gross,2),'Ετήσια μικτά '+money(r.annualGross14,2))+metric('Μηνιαίος καθαρός / 14μ.',money(r.monthlyNet14,2),'12μηνο ισοδύναμο '+money(r.monthlyNetEquivalent12,2),'target')+`<div class="panel"><h3>Ανάλυση κρατήσεων</h3><div class="listrow">ΕΦΚΑ εργαζομένου<b>${money(r.monthlyEfka14,2)}</b></div><div class="listrow">Φόρος (ενδεικτικός)<b>${money(r.monthlyIncomeTax14,2)}</b></div><div class="listrow">Ετήσια καθαρά<b>${money(r.annualNet14,2)}</b></div><div class="divider"></div><h3>Εργοδοτικό κόστος</h3><div class="listrow">Εργοδοτικές εισφορές / 14μ.<b>${money(employerContribution,2)}</b></div><div class="listrow">Κόστος ανά καταβολή<b>${money(cost,2)}</b></div><div class="listrow">Ετήσιο κόστος<b>${money(cost*14,2)}</b></div><div class="listrow">Μέσο κόστος / 12 μήνες<b>${money(cost*14/12,2)}</b></div></div>`}$('payForm').onsubmit=e=>{e.preventDefault();payCalc()};
+function renderRights(){$('rightsBase').innerHTML=`<div class="grid two">${metric('Γενικός κατώτατος μισθός',money(L.monthlyEmployeeGross14),'Από 01/04/2026 · μικτά / μήνα')}${metric('Κατώτατο ημερομίσθιο',money(L.dailyManualGross,2),'Από 01/04/2026 · μικτά / ημέρα')}</div>`;const manual=$('triKind').value==='manual', tri=Math.floor(clamp($('triCount').value,0,manual?6:3)),pct=tri*(manual?5:10), val=(manual?L.dailyManualGross:L.monthlyEmployeeGross14*clamp($('triHours').value,1,40)/40)*(1+pct/100);$('triResult').textContent=tri+' τριετίες · +'+pct+'% · '+money(val,2)+(manual?' μικτά / ημέρα':' μικτά / μήνα');$('extraResult').textContent='Συνολική ενδεικτική αμοιβή: '+money(clamp($('hourRate').value,0,100000)*clamp($('extraHours').value,0,10000)*(1+clamp($('premium').value,0,1000)/100),2)}['triCount','triKind','triHours','hourRate','extraHours','premium'].forEach(id=>$(id).oninput=renderRights);
+function safeUrl(s){try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}}function renderJobs(){$('jobLinks').innerHTML=D.buildExternalJobSearchLinks(P.occupationTitle,P.region).map(x=>`<div class="listrow"><div><b>${esc(x.name)}</b><div class="small">${esc(x.description)}</div></div><a class="btn mini" href="${esc(safeUrl(x.url)||'#')}" target="_blank" rel="noopener">Αναζήτηση ↗</a></div>`).join('');$('mTitle').value=P.occupationTitle;$('mDate').value=today();renderMarket()}
+function renderMarket(){const rows=B.map((x,i)=>`<tr><td>${esc(x.jobTitle)}<div class="small">${x.profileKey===profileKey()?'Συγκρίσιμο προφίλ':'Άλλο προφίλ'}</div></td><td>${money(x.amountMin)}${x.amountMax?'–'+money(x.amountMax):''} / ${x.period}</td><td><a href="${esc(safeUrl(x.sourceUrl)||'#')}" rel="noopener" target="_blank">${esc(x.sourcePlatform)}</a><div class="small">${esc(x.observedDate)}</div></td><td><button class="btn mini danger" onclick="removeMarket(${i})">Διαγραφή</button></td></tr>`).join('');$('marketList').innerHTML=B.length?`<div class="tablewrap"><table><thead><tr><th>Θέση</th><th>Μικτά</th><th>Πηγή</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>`:'<div class="empty">Δεν υπάρχουν καταχωρίσεις. Δεν χρησιμοποιούνται εικονικά δεδομένα αγοράς.</div>'} $('marketForm').onsubmit=e=>{e.preventDefault();const u=safeUrl($('mUrl').value),min=number($('mMin').value),max=$('mMax').value===''?null:number($('mMax').value);if(!u||max!=null&&max<min){alert('Έλεγξε URL και εύρος ποσού.');return}if(B.some(b=>b.sourceUrl===u&&b.profileKey===profileKey())){alert('Η ίδια πηγή έχει ήδη καταχωριστεί.');return}B.push({id:String(Date.now()),jobTitle:$('mTitle').value.trim(),sourcePlatform:new URL(u).hostname,sourceUrl:u,observedDate:$('mDate').value,amountMin:min,amountMax:max,basis:'gross',period:number($('mPeriod').value),notes:'Καταχώριση χρήστη',profileKey:profileKey()});recalc();renderMarket();$('mUrl').value='';$('mMin').value='';$('mMax').value=''};function removeMarket(i){B.splice(i,1);recalc();renderMarket()}
+function analyze(){const text=$('adText').value.trim();if(!text){$('adResult').innerHTML='<div class="warning">Πρόσθεσε κείμενο αγγελίας.</div>';return}const a=E.analyzeJobAdText(text,P);$('adResult').innerHTML=`<div class="notice">Αντιστοίχιση: ${a.matchPercentage==null?'δεν ανιχνεύτηκαν συγκρίσιμες δεξιότητες':a.matchPercentage+'%'}<br>Αμοιβή στο κείμενο: ${esc(a.declaredSalaryText||'δεν εντοπίστηκε')}</div><div class="small">Καλύπτεις: ${esc(a.userSkillsMatched.join(', ')||'—')}</div><div class="small">Δεξιότητες προς ανάπτυξη: ${esc(a.adSkillsMissingFromUser.join(', ')||'—')}</div>`}
+function cvScan(){const text=D.normalizeGreekText($('cvText').value.trim()),cat=D.getSkillsCatalogForProfile(P.occupationTitle,P.industryCategory);const found=cat.filter(s=>s.keywords.some(k=>{const n=D.normalizeGreekText(k);return n.length>2&&text.includes(n)}));$('cvResult').innerHTML=found.length?`<div class="notice">Εντοπίστηκαν ${found.length} πιθανές δεξιότητες. Επιβεβαίωσε μόνο όσες πράγματι διαθέτεις.</div><div class="checks">${found.map(s=>`<label class="check"><input type="checkbox" value="${esc(s.id)}">${esc(s.label)}</label>`).join('')}</div><button class="btn spaced" onclick="applyCV()">Προσθήκη επιλεγμένων στο προφίλ</button>`:'<div class="notice">Δεν εντοπίστηκαν δεξιότητες του συγκεκριμένου καταλόγου. Η απουσία αντιστοίχισης δεν σημαίνει έλλειψη προσόντων.</div>'}function applyCV(){P.selectedSkills=[...new Set([...P.selectedSkills,...[...document.querySelectorAll('#cvResult input:checked')].map(x=>x.value)])];P.isIllustrativeExample=false;recalc();go('profile')}
+function renderNegotiation(){if(!R)R=estimate();$('negText').textContent=P.workerCategory==='manual'||!P.occupationTitle.trim()?'Συμπλήρωσε κατάλληλο προφίλ υπαλλήλου για να εμφανιστεί το υπόδειγμα.':E.generateNegotiationScript(P,R,$('negMode').value)+'\n\nΣημείωση: το ποσό είναι στόχος συζήτησης από ευρετικό μοντέλο, όχι επιβεβαιωμένος μισθός αγοράς.'}function renderCareer(){renderNegotiation();$('roles').innerHTML=E.recommendMatchingRoles(P,false).slice(0,6).map(r=>`<div class="listrow"><div><b>${esc(r.title)}</b><div class="small">${esc(r.summary)}</div><div class="small">Προς ανάπτυξη: ${esc(r.growthQualifications.slice(0,3).join(', ')||'—')}</div></div><span class="tag">${esc(r.fitCategory)}</span></div>`).join('')||'<div class="empty">Δεν υπάρχουν αντιστοιχίσεις.</div>'}
+function downloadText(name,text,type='text/plain;charset=utf-8'){const a=document.createElement('a'),url=URL.createObjectURL(new Blob([text],{type}));a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}function exportMarket(){const csv=[['region','employment','hours','gross_min','gross_max','payments','observed_date'],...B.map(b=>{const p=b.profileKey.split('|');return[p[1],p[2],p[3],b.amountMin,b.amountMax??'',b.period,b.observedDate]})].map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n');downloadText('MisthosAxias_Market.csv','\ufeff'+csv,'text/csv;charset=utf-8')}function clearAll(){if(!confirm('Διαγραφή τοπικού προφίλ και όλων των δειγμάτων;'))return;try{localStorage.removeItem(key);localStorage.removeItem(key+'_consent')}catch{}keep=false;$('keepLocal').checked=false;P=clone(D.EMPTY_PROFILE);B=[];recalc();go('profile')}
+function compare4(){const a=$('cmpA'),b=$('cmpB');if(!a.checkValidity()||!b.checkValidity()||a.value===''||b.value===''){ $('cmpResult').textContent='Συμπλήρωσε δύο έγκυρα ποσά.';return}const tax={ageGroup:$('payAge').value,childrenCount:number($('payKids').value),efkaRatePercent:number($('payEfka').value)};if(!$('payForm').checkValidity()){ $('cmpResult').textContent='Έλεγξε τις παραμέτρους μισθοδοσίας.';return}const net=$('cmpBasis').value==='net',A=T.calculateGreekNetFromGross14(net?grossFromNet(+a.value,tax):+a.value,tax),B=T.calculateGreekNetFromGross14(net?grossFromNet(+b.value,tax):+b.value,tax);const diff=net?(+b.value-+a.value):(B.monthlyNet14-A.monthlyNet14);$('cmpResult').textContent=`Σήμερα: ${money(A.monthlyNet14,2)} καθαρά / ${money(A.monthlyGross14,2)} μικτά · Νέα προσφορά: ${money(B.monthlyNet14,2)} καθαρά / ${money(B.monthlyGross14,2)} μικτά\nΔιαφορά ανά καταβολή: ${money(diff,2)} · Ετησίως: ${money(net?diff*14:B.annualNet14-A.annualNet14,2)} · Μεταβολή: ${A.monthlyNet14?((diff/A.monthlyNet14)*100).toFixed(1)+'%':'—'}`}
+function exportProfile4(){downloadText('MisthosAxias_profile.json',JSON.stringify({profile:P,benchmarks:B},null,2),'application/json')}
+function reportIssue4(){downloadText('MisthosAxias_issue.txt','Μισθός Αξίας 4.0 Public Beta — κανόνες 2026\nΕνότητα: '+section+'\nΠεριγραφή προβλήματος: \nΒήματα αναπαραγωγής: \nΑναμενόμενο αποτέλεσμα: \nΜην προσθέτεις προσωπικά στοιχεία.')}
+$('keepLocal').checked=keep;$('keepLocal').onchange=()=>{keep=$('keepLocal').checked;try{if(keep){localStorage.setItem(key+'_consent','yes');persist()}else{localStorage.removeItem(key);localStorage.removeItem(key+'_consent')}}catch{keep=false;$('keepLocal').checked=false;alert('Η αποθήκευση δεν είναι διαθέσιμη στον browser.')}};
+recalc();renderProfile();renderRights();payCalc();compare4();go('home');
+</script></body></html>
