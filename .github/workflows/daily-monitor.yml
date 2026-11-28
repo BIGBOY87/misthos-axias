@@ -1,0 +1,64 @@
+name: Daily legal source and service checks
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: misthos-daily-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run historical payroll and catalog regression tests
+        run: node scripts/regression.cjs
+      - name: Load previous public monitor state
+        run: |
+          git fetch origin monitor-status:refs/remotes/origin/monitor-status
+          git show origin/monitor-status:data/monitor-status.json > data/monitor-status.json
+      - name: Check official sources and public endpoints
+        run: python3 scripts/monitor.py data/monitor-status.json
+      - name: Publish state without changing salary rules
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/monitor-state" origin/monitor-status
+          mkdir -p "$RUNNER_TEMP/monitor-state/data"
+          cp data/monitor-status.json "$RUNNER_TEMP/monitor-state/data/monitor-status.json"
+          cd "$RUNNER_TEMP/monitor-state"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/monitor-status.json
+          git commit -m "Update public service/source check status"
+          git push origin HEAD:monitor-status
+      - name: Notify maintainer of changes or failures
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          s=json.loads(Path('data/monitor-status.json').read_text())
+          failed=[k for k,v in {**s['sources'],**s['health']}.items() if not v['ok']]
+          pending=s['pending_review']
+          if failed or pending:
+              lines=['Automatic detection only; review official texts before changing any payroll rule.','', 'Last check: '+s['checked_at'],'','Pending source review: '+(', '.join(pending) or 'none'),'Unavailable checks: '+(', '.join(failed) or 'none'),'']
+              for k in pending:
+                  v=s['sources'][k]
+                  lines.append('- '+v['name']+': '+v['url'])
+              lines.append('\\nPublic state: https://github.com/BIGBOY87/misthos-axias/blob/monitor-status/data/monitor-status.json')
+              Path('monitor-alert.md').write_text('\\n'.join(lines))
+          PY
+          if [ -f monitor-alert.md ]; then
+            existing=$(gh issue list --state open --search 'in:title "Automatic monitoring: review required"' --json number,title --jq '.[] | select(.title=="Automatic monitoring: review required") | .number' | head -n1)
+            if [ -n "$existing" ]; then
+              gh issue edit "$existing" --body-file monitor-alert.md
+            else
+              gh issue create --title "Automatic monitoring: review required" --body-file monitor-alert.md
+            fi
+          fi

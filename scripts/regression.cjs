@@ -1,0 +1,17 @@
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const h=fs.readFileSync('index.html','utf8'),a=h.indexOf('const modules='),b=h.indexOf('const $=id=>',a);
+assert(a>=0&&b>a,'modules not found');const {D,T}=new Function(h.slice(a,b)+';return {D,T}')();
+const tax=(g,age,childrenCount=0)=>T.calculateGreekNetFromGross14(g,{ageGroup:age,childrenCount,efkaRatePercent:13.37});
+const close=(x,y)=>assert(Math.abs(x-y)<0.02,'Expected '+y+', got '+x);
+close(tax(1650,'26_to_30').monthlyNet14,1344.66);
+close(tax(1650,'over_30').monthlyNet14,1266.09);
+close(tax(1650,'under_25').monthlyNet14,1429.40);
+assert(tax(1600,'over_30',3).annualIncomeTax>0);
+assert.equal(tax(1600,'over_30',4).annualIncomeTax,0);
+assert.equal(D.VERIFIED_STATUTORY_SOURCE.monthlyEmployeeGross14,920);
+assert.equal(D.VERIFIED_STATUTORY_SOURCE.dailyManualGross,41.09);
+const data=JSON.parse(fs.readFileSync('data/esco-occupations.json','utf8'));
+assert.equal(data.length,3039);assert.equal(new Set(data.map(x=>x.id)).size,3039);
+const xe=D.buildExternalJobSearchLinks('Βοηθός λογιστή','attica').find(x=>x.id==='xe');
+assert(xe&&new URL(xe.url).searchParams.get('specialty')==='AUDIT_ACCOUNTING');
+console.log('10 regression assertions passed; historical 2026 fixtures, not independent legal certification.');
