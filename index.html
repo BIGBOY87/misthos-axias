@@ -1634,7 +1634,8 @@ const market41=[
 ];
 function renderReference41(){
 const title=D.normalizeGreekText(P.occupationTitle||'');
-const matched=market41.filter(x=>title.includes(D.normalizeGreekText(x[0]))||title.includes(x[1]));
+const matches=market41.filter(x=>title.includes(D.normalizeGreekText(x[0]))||title.includes(x[1]));
+const matched=(title.includes('βοηθ')&&title.includes('λογισ'))||title.includes('assistant accountant')?[market41[0]]:(title.includes('προισταμεν')&&title.includes('λογισ'))||title.includes('chief accountant')?[market41[2]]:matches;
 const home=matched.length?matched.slice(0,3):[];
 const desc='<p class="small">Επιλεγμένες δημοσιευμένες ενδείξεις, Ελλάδα, 2026 · μικτά ανά μήνα / 14 καταβολές. Δεν είναι διάμεσος, αγγελίες, τοπική έρευνα ή εξατομικευμένη πρόβλεψη.</p>';
 const source='<p class="small">Πηγή: <a target="_blank" rel="noopener noreferrer" href="https://www.randstad.gr/hr-trends/">Randstad HR Trends 2026</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.moneyreview.gr/wp-content/uploads/2026/05/Randstad_Greece_HR_Trends_2026_GR_.pdf">Δημοσιευμένη έκθεση</a>. ΕΡΓΑΝΗ 2025: μέσος μισθός πλήρους απασχόλησης 1.516 € μικτά, <a target="_blank" rel="noopener noreferrer" href="https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/">Υπουργείο Εργασίας</a>.</p>';
