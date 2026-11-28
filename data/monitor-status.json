@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-28T14:53:15.590680+00:00",
+  "checked_at": "2026-11-28T14:55:47.372926+00:00",
   "sources": {
     "aade": {
       "name": "ΑΑΔΕ",
@@ -35,7 +35,8 @@
     "labour": {
       "name": "Υπουργείο Εργασίας",
       "url": "https://ypergasias.gov.gr/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "0d2d8c9bfc57ac9c53005ebc92b1fdb6381d4aaadd02f829e3f0fc9353ba29a5",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -71,7 +72,8 @@
     "finance": {
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "803aef540f382b4ed8aa0fdb42b4b4c2596cfc4cdd928748dc73467464dc84b0",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
@@ -122,7 +124,8 @@
     "tax_rules": {
       "name": "ΥΠΕΘΟΟ – φορολογικός οδηγός",
       "url": "https://minfin.gov.gr/forologiki-politiki/forologikos-odigos/forologia-eisodimatos/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "5613b4bdcd265a15eaa813a50cc622d97f722c9b1fadf95b376811cc98ce89f8",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
@@ -143,7 +146,8 @@
     "minimum": {
       "name": "Υπουργείο Εργασίας – κατώτατος μισθός",
       "url": "https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "85fe2468b76d63f8794fc0724d739240c57c93d075c9f72eab8f7170e376025b",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -218,6 +222,17 @@
     }
   },
   "pending_review": [],
-  "history": [],
+  "history": [
+    {
+      "at": "2026-11-28T14:55:47.372926+00:00",
+      "changed_sources": [],
+      "failed_checks": [
+        "labour",
+        "finance",
+        "tax_rules",
+        "minimum"
+      ]
+    }
+  ],
   "note": "Detection only; not legal interpretation or approval."
 }
