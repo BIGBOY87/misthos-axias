@@ -10,6 +10,8 @@ SOURCES={
  'lci':('Eurostat · δείκτης ωριαίων μισθών D11','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?lang=EN&geo=EL&lcstruct=D11&s_adj=SCA&unit=I20&nace_r2=B-S&lastTimePeriod=5'),
  'hotel_cba':('ΟΜΕΔ · Ξενοδοχοϋπάλληλοι','https://www.omed.gr/el/print/2324952'),
  'food_cba':('ΟΜΕΔ · Επισιτισμός','https://www.omed.gr/el/print/2485435'),
+ 'cba_registry':('Υπουργείο · μητρώο ΣΣΕ','https://ypergasias.gov.gr/syllogikes-rythmiseis-ergasias/'),
+ 'business_cba_2026':('Υπουργείο · επιχειρησιακές ΣΣΕ 2026','https://ypergasias.gov.gr/epicheirisiakes-sse-etous-2026-a-examino/'),
  'omed':('ΟΜΕΔ · συλλογικές ρυθμίσεις','https://www.omed.gr/el'),
  'elstat':('ΕΛΣΤΑΤ · ημερολόγιο δημοσιεύσεων','https://www.statistics.gr/el/web/guest/calendar'),
  'randstad':('Randstad HR Trends','https://www.randstad.gr/hr-trends/'),
