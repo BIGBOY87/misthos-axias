@@ -1,7 +1,103 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-28T14:55:47.372926+00:00",
+  "checked_at": "2026-11-28T16:14:02.537096+00:00",
   "sources": {
+    "lci": {
+      "name": "Eurostat · δείκτης ωριαίων μισθών D11",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?lang=EN&geo=EL&lcstruct=D11&s_adj=SCA&unit=I20&nace_r2=B-S&lastTimePeriod=5",
+      "ok": true,
+      "hash": "23d650f586810026b655577532944a14ed6499e59add3df2d3e57ad804b30ea4",
+      "links": {},
+      "changed": false,
+      "new_candidates": []
+    },
+    "hotel_cba": {
+      "name": "ΟΜΕΔ · Ξενοδοχοϋπάλληλοι",
+      "url": "https://www.omed.gr/el/print/2324952",
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
+      "hash": null,
+      "links": {},
+      "changed": false,
+      "new_candidates": []
+    },
+    "food_cba": {
+      "name": "ΟΜΕΔ · Επισιτισμός",
+      "url": "https://www.omed.gr/el/print/2485435",
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
+      "hash": null,
+      "links": {},
+      "changed": false,
+      "new_candidates": []
+    },
+    "omed": {
+      "name": "ΟΜΕΔ · συλλογικές ρυθμίσεις",
+      "url": "https://www.omed.gr/el",
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
+      "hash": null,
+      "links": {},
+      "changed": false,
+      "new_candidates": []
+    },
+    "elstat": {
+      "name": "ΕΛΣΤΑΤ · ημερολόγιο δημοσιεύσεων",
+      "url": "https://www.statistics.gr/el/web/guest/calendar",
+      "ok": true,
+      "hash": "32821926376710d34d2b989977254c3a61fe06c5b92968a510e7251eca12bcad",
+      "links": {
+        "https://www.statistics.gr/el/international-organizations-cooperation": "Συνεργασία με Διεθνείς Οργανισμούς",
+        "https://www.statistics.gr/documents/20181/e4ce528e-43f4-19bf-da9d-8eb7a863907d": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
+        "https://www.statistics.gr/documents/20181/535db0b1-e741-13af-4792-5c4f1195e6bb": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
+        "https://www.statistics.gr/documents/20181/0a03f0ff-6fef-9690-339b-af7e24bc4bd6": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
+        "https://www.statistics.gr/documents/20181/c9be367a-aca9-e6ba-c077-89cad3daf903": "Βραχυχρόνιοι Δείκτες Απασχόλησης",
+        "https://www.statistics.gr/documents/20181/416dda9c-b3bb-c831-3326-b3f67b0ec711": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
+        "https://www.statistics.gr/documents/20181/6735a60a-f625-20f9-fb87-f811d76c984d": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
+        "https://www.statistics.gr/documents/20181/0d4d9dad-6be3-ec54-0cae-fcfb9844fdfe": "Έρευνα εργατικού δυναμικού",
+        "https://www.statistics.gr/documents/20181/082b25e0-a31b-2bed-f123-0823c3c8d5dc": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών",
+        "https://www.statistics.gr/documents/20181/2bab5abe-7a5b-1c20-f4e0-ece7a1b8b7b8": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
+        "https://www.statistics.gr/documents/20181/4183cb05-2a0b-5800-4e76-c4b0839608ce": "Δείκτης μισθολογικού κόστους",
+        "https://www.statistics.gr/documents/20181/6bb582a3-f86e-f2a8-406b-9a0555c9fea8": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
+        "https://www.statistics.gr/documents/20181/b6a507c4-fd99-e8e3-d276-8a7e8491fade": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
+        "https://www.statistics.gr/documents/20181/d2a32ae2-9df0-7e10-624e-ad36a30b5ca3": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
+        "https://www.statistics.gr/documents/20181/b61d2195-1b0f-b6e4-a5db-61358b064940": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
+        "https://www.statistics.gr/documents/20181/1f658874-2861-884a-5a50-9c70ba5cb3e4": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
+        "https://www.statistics.gr/documents/20181/6320ed29-cec6-f13e-04d1-4ab62ea5f0f0": "Έρευνα εργατικού δυναμικού",
+        "https://www.statistics.gr/documents/20181/5413970a-b03c-8be2-7bb9-79fa189ac47a": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών",
+        "https://www.statistics.gr/documents/20181/0ef01dcf-ffaf-bbfb-54b9-13f9f5980220": "Δείκτης μισθολογικού κόστους",
+        "https://www.statistics.gr/documents/20181/89859edd-653b-934d-ac14-2ca749d5dad9": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
+        "https://www.statistics.gr/documents/20181/b5cb8395-673f-12df-ec2a-9b4dae2664cd": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
+        "https://www.statistics.gr/documents/20181/b3630b32-3eca-168e-f2f8-30d7b24e4e9f": "Έρευνα εργατικών ατυχημάτων",
+        "https://www.statistics.gr/documents/20181/f230123a-1882-2348-af88-c8d3006c2f73": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
+        "https://www.statistics.gr/documents/20181/abde8b71-2b67-7355-eed2-46b871dbf535": "Κίνηση καταλυμάτων βραχυχρόνιας μίσθωσης που δραστηριοποιούνται μέσω ψηφιακών πλατφορμών (Πειραματική Στατιστική)",
+        "https://www.statistics.gr/documents/20181/d894e610-b504-e23f-8654-fc3cebac2fea": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
+        "https://www.statistics.gr/documents/20181/a42715ca-86bc-c708-84b7-e013e89f6f02": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
+        "https://www.statistics.gr/documents/20181/c74980f5-58a4-b4e1-b689-2aa5cf610b70": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
+        "https://www.statistics.gr/documents/20181/5ed934cf-41ba-169e-4f33-b1c6dbd5eb3c": "Έρευνα εργατικού δυναμικού",
+        "https://www.statistics.gr/documents/20181/1ea180a6-545e-bea8-3e7e-bd82ba111418": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
+        "https://www.statistics.gr/documents/20181/f1fb51bd-9a33-ae74-cfd4-15074d16ed12": "Δείκτης μισθολογικού κόστους",
+        "https://www.statistics.gr/documents/20181/eefe968d-77ae-2e9b-1f43-5f2f0bcbc3bf": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών",
+        "https://www.statistics.gr/documents/20181/fd2b82d4-6a85-ebd3-02c1-c124ef18e23e": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
+        "https://www.statistics.gr/documents/20181/eaa66ced-cef9-0f2e-8236-f134ba102955": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
+        "https://www.statistics.gr/documents/20181/a3bf4ee2-8354-5a10-31ad-eb38c2ba2c5c": "Ad hoc έρευνα για το συνδυασμό οικογενειακής ζωής και εργασίας",
+        "https://www.statistics.gr/documents/20181/1a5a143b-bf68-04c6-3899-f0733be0e4ae": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
+        "https://www.statistics.gr/documents/20181/853c6e10-3a68-bfea-2ee7-7beacf652b53": "Χορήγηση αδειών κυκλοφορίας οχημάτων"
+      },
+      "changed": false,
+      "new_candidates": []
+    },
+    "randstad": {
+      "name": "Randstad HR Trends",
+      "url": "https://www.randstad.gr/hr-trends/",
+      "ok": true,
+      "hash": "b695f06aea96d03be8b939a8cafdb8c709d061b4a1db7ec075ba0ff3307f67d0",
+      "links": {
+        "https://www.randstad.gr/theseis-ergasias/ergasteite-sth-randstad/": "ευκαιρίες εργασίας στη randstad"
+      },
+      "changed": false,
+      "new_candidates": []
+    },
     "aade": {
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
@@ -35,8 +131,7 @@
     "labour": {
       "name": "Υπουργείο Εργασίας",
       "url": "https://ypergasias.gov.gr/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
+      "ok": true,
       "hash": "0d2d8c9bfc57ac9c53005ebc92b1fdb6381d4aaadd02f829e3f0fc9353ba29a5",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -72,15 +167,14 @@
     "finance": {
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
+      "ok": true,
       "hash": "803aef540f382b4ed8aa0fdb42b4b4c2596cfc4cdd928748dc73467464dc84b0",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
         "https://minfin.gov.gr/imeres-kai-orario-leitourgias/": "Ημέρες και Ωράριο Λειτουργίας",
         "https://minfin.gov.gr/oikonomiki-politiki/katapolemisi-nomimopoiisis-esodon-apo-egklimatikes-drastiriotites/ethnikos-michanismos-gia-ton-syntonismo-kai-ti-synergasia-ton-synarmodion-archon/": "Εθνικός μηχανισμός για τον συντονισμό και τη συνεργασία των συναρμόδιων αρχών",
-        "https://minfin.gov.gr/": "Εισοδηματική Πολιτική – Ειδικές Συντάξεις",
+        "https://minfin.gov.gr/#": "Εισοδηματική Πολιτική – Ειδικές Συντάξεις",
         "https://minfin.gov.gr/e-ypiresies/syntaxeis-dimosiou/": "Ειδικές Συντάξεις Δημοσίου",
         "https://minfin.gov.gr/forologiki-politiki/epitropi-exodikis-epilysis-forologikon-diaforon/": "Επιτροπή Εξώδικης Επίλυσης Φορολογικών Διαφορών",
         "https://minfin.gov.gr/forologiki-politiki/triminiaia-forologika-deltia/": "Τριμηνιαία Φορολογικά Δελτία",
@@ -124,15 +218,14 @@
     "tax_rules": {
       "name": "ΥΠΕΘΟΟ – φορολογικός οδηγός",
       "url": "https://minfin.gov.gr/forologiki-politiki/forologikos-odigos/forologia-eisodimatos/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
+      "ok": true,
       "hash": "5613b4bdcd265a15eaa813a50cc622d97f722c9b1fadf95b376811cc98ce89f8",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
         "https://minfin.gov.gr/imeres-kai-orario-leitourgias/": "Ημέρες και Ωράριο Λειτουργίας",
         "https://minfin.gov.gr/oikonomiki-politiki/katapolemisi-nomimopoiisis-esodon-apo-egklimatikes-drastiriotites/ethnikos-michanismos-gia-ton-syntonismo-kai-ti-synergasia-ton-synarmodion-archon/": "Εθνικός μηχανισμός για τον συντονισμό και τη συνεργασία των συναρμόδιων αρχών",
-        "https://minfin.gov.gr/forologiki-politiki/forologikos-odigos/forologia-eisodimatos/": "Εισοδηματική Πολιτική – Ειδικές Συντάξεις",
+        "https://minfin.gov.gr/forologiki-politiki/forologikos-odigos/forologia-eisodimatos/#": "Εισοδηματική Πολιτική – Ειδικές Συντάξεις",
         "https://minfin.gov.gr/e-ypiresies/syntaxeis-dimosiou/": "Ειδικές Συντάξεις Δημοσίου",
         "https://minfin.gov.gr/forologiki-politiki/epitropi-exodikis-epilysis-forologikon-diaforon/": "Επιτροπή Εξώδικης Επίλυσης Φορολογικών Διαφορών",
         "https://minfin.gov.gr/forologiki-politiki/triminiaia-forologika-deltia/": "Τριμηνιαία Φορολογικά Δελτία",
@@ -146,8 +239,7 @@
     "minimum": {
       "name": "Υπουργείο Εργασίας – κατώτατος μισθός",
       "url": "https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
+      "ok": true,
       "hash": "85fe2468b76d63f8794fc0724d739240c57c93d075c9f72eab8f7170e376025b",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -231,6 +323,15 @@
         "finance",
         "tax_rules",
         "minimum"
+      ]
+    },
+    {
+      "at": "2026-11-28T16:14:02.537096+00:00",
+      "changed_sources": [],
+      "failed_checks": [
+        "hotel_cba",
+        "food_cba",
+        "omed"
       ]
     }
   ],
