@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-28T16:19:35.367460+00:00",
+  "checked_at": "2026-11-29T15:41:40.725977+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -14,7 +14,8 @@
     "hotel_cba": {
       "name": "ΟΜΕΔ · Ξενοδοχοϋπάλληλοι",
       "url": "https://www.omed.gr/el/print/2324952",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "51ac8eb6831c21d03a481b7af7b244ab1ca2be5f4ce8c64402690e12e16d3cde",
       "links": {},
       "changed": false,
@@ -23,7 +24,8 @@
     "food_cba": {
       "name": "ΟΜΕΔ · Επισιτισμός",
       "url": "https://www.omed.gr/el/print/2485435",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "88450dd412511e25b372fb04237ef29c4f675a595ef53c056cbebbeceb6584e2",
       "links": {},
       "changed": false,
@@ -65,7 +67,7 @@
       "name": "Υπουργείο · επιχειρησιακές ΣΣΕ 2026",
       "url": "https://ypergasias.gov.gr/epicheirisiakes-sse-etous-2026-a-examino/",
       "ok": true,
-      "hash": "4b05df12cdebe8205ea5bc317fbfc514a2d8030d1c2891c979e831f15229f75b",
+      "hash": "15d45f74c02b423cdb7f756e63f70fc1268666006e14ccb14b08132790ae653b",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -91,13 +93,14 @@
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές",
         "https://ypergasias.gov.gr/category/sillogikes_rythmiseis_ergasias/": "Συλλογικές Ρυθμίσεις Εργασίας"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "omed": {
       "name": "ΟΜΕΔ · συλλογικές ρυθμίσεις",
       "url": "https://www.omed.gr/el",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "f106c368ae1d8ae3f587ff63b71289985f4dda40cd6cdfbd6e33a16defd5e7c8",
       "links": {
         "https://www.omed.gr/el/content/%CE%B7-%CE%AD%CE%BD%CE%BD%CE%BF%CE%B9%CE%B1-%CF%84%CE%B7%CF%82-%CE%BC%CE%B5%CF%83%CE%BF%CE%BB%CE%AC%CE%B2%CE%B7%CF%83%CE%B7%CF%82-%CF%83%CF%84%CE%BF-%CF%80%CE%BB%CE%B1%CE%AF%CF%83%CE%B9%CE%BF-%CF%84%CE%BF%CF%85-%CE%BF%CE%BC%CE%B5%CE%B4": "Καθορισμός όρων αμοιβής και εργασίας",
@@ -202,7 +205,7 @@
       "name": "Υπουργείο Εργασίας",
       "url": "https://ypergasias.gov.gr/",
       "ok": true,
-      "hash": "0d2d8c9bfc57ac9c53005ebc92b1fdb6381d4aaadd02f829e3f0fc9353ba29a5",
+      "hash": "61240d5cb623dfb87c836fbd225297d68b94175732b180b84994f9cbe3a807a5",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -226,12 +229,11 @@
         "https://ypergasias.gov.gr/apascholisi/ethniki-stratigiki-gia-tis-energitikes-politikes-apascholisis/": "Εθνική Στρατηγική για τις Ενεργητικές Πολιτικές Απασχόλησης",
         "https://ypergasias.gov.gr/apascholisi/stratigiki-dexiotiton-ergatikou-dynamikou/": "Στρατηγική Δεξιοτήτων Εργατικού Δυναμικού",
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές",
-        "https://ypergasias.gov.gr/ypeka-n-kerameos-gia-ti-stasi-tis-antipolitefsis-apenanti-sto-neo-ergasiako-nomoschedio-eichate-yperpsifisei-tin-evropaiki-odigia-tora-epifylasseste/": "ΥΠΕΚΑ Ν. Κεραμέως για τη στάση της αντιπολίτευσης απέναντι στο νέο εργασιακό νομοσχέδιο: «Είχατε υπερψηφίσει την ευρωπαϊκή οδηγία, τώρα επιφυλάσσεστε»",
         "https://ypergasias.gov.gr/prosklisi-gia-symmetochi-se-prokatarktiki-diavoulefsi-gia-to-fysiko-kai-oikonomiko-antikeimeno-tis-parochis-ypiresion-gia-dekatreis-13-theseis-fylaxis-apo-01-05-2028-eos-30-04-2030-sta-ktiria-opou/": "Πρόσκληση για συμμετοχή σε προκαταρκτική διαβούλευση για το φυσικό και οικονομικό αντικείμενο της παροχής υπηρεσιών για δεκατρείς [13] θέσεις φύλαξης από 01-05-2028 έως 30-04-2030, στα κτήρια, όπου στεγάζονται οι υπηρεσίες του Υπουργείου Εργασίας και Κοινωνικής Ασφάλισης",
         "https://ypergasias.gov.gr/prokiryxi-gia-tin-plirosi-mias-1-theseos-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ananeosis-ap-2/": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΕΩΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ",
         "https://ypergasias.gov.gr/mataiosi-prokiryxis-gia-tin-plirosi-mias-1-thesis-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ana/": "ΜΑΤΑΙΩΣΗ ΠΡΟΚΗΡΥΞΗΣ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ."
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "finance": {
@@ -310,7 +312,7 @@
       "name": "Υπουργείο Εργασίας – κατώτατος μισθός",
       "url": "https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/",
       "ok": true,
-      "hash": "85fe2468b76d63f8794fc0724d739240c57c93d075c9f72eab8f7170e376025b",
+      "hash": "5f7f0ca81cf2051bc7f6ef76656314c6bc46b637ea003a41db04945f6c5aff1d",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -335,7 +337,7 @@
         "https://ypergasias.gov.gr/apascholisi/stratigiki-dexiotiton-ergatikou-dynamikou/": "Στρατηγική Δεξιοτήτων Εργατικού Δυναμικού",
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "efka_rules": {
@@ -383,7 +385,11 @@
       "url": "https://ec.europa.eu/esco/api/search?type=occupation&text=&language=el&limit=1&selectedVersion=v1.2.1"
     }
   },
-  "pending_review": [],
+  "pending_review": [
+    "business_cba_2026",
+    "labour",
+    "minimum"
+  ],
   "history": [
     {
       "at": "2026-11-28T14:55:47.372926+00:00",
@@ -398,6 +404,19 @@
     {
       "at": "2026-11-28T16:14:02.537096+00:00",
       "changed_sources": [],
+      "failed_checks": [
+        "hotel_cba",
+        "food_cba",
+        "omed"
+      ]
+    },
+    {
+      "at": "2026-11-29T15:41:40.725977+00:00",
+      "changed_sources": [
+        "business_cba_2026",
+        "labour",
+        "minimum"
+      ],
       "failed_checks": [
         "hotel_cba",
         "food_cba",
