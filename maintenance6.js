@@ -26,9 +26,9 @@ monitor();
 const target=$6('liveStatus5');if(!target)return;
 const block=document.createElement('div');block.className='panel spaced';target.parentElement.insertBefore(block,target);
 add(block,'h3','Αυτόματη ανανέωση και νέες αγγελίες');
-const cb=document.createElement('input');cb.type='checkbox';cb.style.width='auto';const l=add(block,'label');l.append(cb,document.createTextNode(' Ανανέωση ανά 10 λεπτά όσο η ενότητα αγγελιών είναι ανοιχτή'));
+const cb=document.createElement('input');cb.type='checkbox';cb.checked=true;try{cb.checked=localStorage.getItem('ma.jobs.autoRefresh')!=='off';}catch{}cb.style.width='auto';const l=add(block,'label');l.append(cb,document.createTextNode(' Ανανέωση ανά 10 λεπτά όσο η ενότητα αγγελιών είναι ανοιχτή'));
 add(block,'p','Δεν εκτελείται όταν κλείσει η εφαρμογή ή η καρτέλα. Δεν αποθηκεύονται προφίλ σε διακομιστή. Η Jobiba συμμετέχει μόνο εφόσον επιλέξεις διευρυμένη αναζήτηση.','small');
-const status=add(block,'p','Αυτόματη ανανέωση: ανενεργή.','small');status.setAttribute('role','status');
+const status=add(block,'p',cb.checked?'Αυτόματη ανανέωση ενεργή όσο η ενότητα είναι ανοιχτή.':'Αυτόματη ανανέωση: ανενεργή.','small');status.setAttribute('role','status');
 const nb=add(block,'button','Ενεργοποίηση ειδοποιήσεων συσκευής','btn mini');nb.type='button';
 let notify=false,busy=false,initialized=false,lastKey='',previous=new Set(),expanded=false,lastAt=0;
 const sig=()=>JSON.stringify([P.occupationTitle,P.region,P.selectedSkills,P.customSkills]);
@@ -43,6 +43,6 @@ fetchJobs5=async function(includeJobiba=false){
  }finally{busy=false;}
 };
 nb.onclick=async()=>{if(!('Notification'in window)){status.textContent='Ο browser δεν υποστηρίζει ειδοποιήσεις. Η ένδειξη νέων θέσεων παραμένει διαθέσιμη.';return;}try{notify=(await Notification.requestPermission())==='granted';status.textContent=notify?'Ειδοποιήσεις ενεργές όσο η εφαρμογή παραμένει ανοιχτή.':'Δεν δόθηκε άδεια ειδοποιήσεων.';if(notify){cb.checked=true;nb.textContent='Ειδοποιήσεις ενεργές';}}catch{status.textContent='Οι ειδοποιήσεις δεν είναι διαθέσιμες.';}};
-cb.onchange=()=>{status.textContent=cb.checked?'Αυτόματη ανανέωση ενεργή όσο η ενότητα είναι ανοιχτή.':'Αυτόματη ανανέωση ανενεργή.';if(cb.checked&&document.visibilityState==='visible'&&section==='jobs')fetchJobs5(expanded);};
+cb.onchange=()=>{try{localStorage.setItem('ma.jobs.autoRefresh',cb.checked?'on':'off');}catch{}status.textContent=cb.checked?'Αυτόματη ανανέωση ενεργή όσο η ενότητα είναι ανοιχτή.':'Αυτόματη ανανέωση ανενεργή.';if(cb.checked&&document.visibilityState==='visible'&&section==='jobs')fetchJobs5(expanded);};
 setInterval(()=>{if(cb.checked&&!busy&&section==='jobs'&&document.visibilityState==='visible'&&Date.now()-lastAt>=600000)fetchJobs5(expanded);},30000);
 })();
