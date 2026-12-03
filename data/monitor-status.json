@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T03:01:07.451430+00:00",
+  "checked_at": "2026-12-03T07:48:33.548091+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -91,7 +91,7 @@
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές",
         "https://ypergasias.gov.gr/category/sillogikes_rythmiseis_ergasias/": "Συλλογικές Ρυθμίσεις Εργασίας"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "omed": {
@@ -115,7 +115,7 @@
       "name": "ΕΛΣΤΑΤ · ημερολόγιο δημοσιεύσεων",
       "url": "https://www.statistics.gr/el/web/guest/calendar",
       "ok": true,
-      "hash": "32821926376710d34d2b989977254c3a61fe06c5b92968a510e7251eca12bcad",
+      "hash": "d501046a5f555c852ef72ec2bbb5313306be7aca9cbee37924f9f59b205c783c",
       "links": {
         "https://www.statistics.gr/el/international-organizations-cooperation": "Συνεργασία με Διεθνείς Οργανισμούς",
         "https://www.statistics.gr/documents/20181/e4ce528e-43f4-19bf-da9d-8eb7a863907d": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
@@ -155,13 +155,8 @@
         "https://www.statistics.gr/documents/20181/853c6e10-3a68-bfea-2ee7-7beacf652b53": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
         "https://www.statistics.gr/documents/20181/6e38dcc9-bd0e-f126-7e74-c8efdaa9ecd7": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)"
       },
-      "changed": false,
-      "new_candidates": [
-        {
-          "url": "https://www.statistics.gr/documents/20181/6e38dcc9-bd0e-f126-7e74-c8efdaa9ecd7",
-          "title": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)"
-        }
-      ]
+      "changed": true,
+      "new_candidates": []
     },
     "randstad": {
       "name": "Randstad HR Trends",
@@ -178,7 +173,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "f72da77d0e667150bf4eac6548d16fbecfcc99369a75611f31c0b7c72fd2be30",
+      "hash": "42e22075cc5b3262e291ea174724dc984c83ef7a2e26a7f10636cd86be02dd6e",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -203,12 +198,7 @@
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-26112026": "Δελτίο Τύπου 26/11/2026 Γ. Πιτσιλής: Αντιπρόεδρος του Φόρουμ Φορολογικών Διοικήσεων του ΟΟΣΑ (FTA Bureau) – Διεθνής αναγνώριση της ελληνικής εμπειρίας στη μείωση του κενού ΦΠΑ"
       },
       "changed": true,
-      "new_candidates": [
-        {
-          "url": "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-01122026",
-          "title": "Δελτίο Τύπου 01/12/2026 Συνάντηση Γ. Στουρνάρα - Γ. Πιτσιλή: Ενίσχυση της συνεργασίας ΑΑΔΕ και Τράπεζας της Ελλάδος στην ανταλλαγή τεχνογνωσίας"
-        }
-      ]
+      "new_candidates": []
     },
     "labour": {
       "name": "Υπουργείο Εργασίας",
@@ -242,14 +232,14 @@
         "https://ypergasias.gov.gr/prokiryxi-gia-tin-plirosi-mias-1-theseos-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ananeosis-ap-2/": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΕΩΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ",
         "https://ypergasias.gov.gr/mataiosi-prokiryxis-gia-tin-plirosi-mias-1-thesis-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ana/": "ΜΑΤΑΙΩΣΗ ΠΡΟΚΗΡΥΞΗΣ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ."
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "finance": {
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
       "ok": true,
-      "hash": "6600192619b4cba12cc94b2f8472bc03396ed20e97e5c3b7d6881416802d20cb",
+      "hash": "37421c8550c2a492937e7e4f53ad2b920791ac689d30469b91a83f6e6335c461",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
@@ -262,23 +252,18 @@
         "https://minfin.gov.gr/kodikopoiisi-forologikis-nomothesias/": "Κωδικοποίηση Φορολογικής – Τελωνειακής Νομοθεσίας",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/programma-stegasi-kai-ergasia/": "Πρόγραμμα «Στέγαση και Εργασία»",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/pagies-rythmiseis-24-doseon-se-eforia-kai-asfalistika-tameia/": "Πάγιες ρυθμίσεις 24 δόσεων σε εφορία και ασφαλιστικά ταμεία",
-        "https://minfin.gov.gr/diakiryxi-v-epanaliptikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-dioikisis-pyrosvestikon-ypiresion-di-p-y-anatolikis-attikis/": "Διακήρυξη Β’ Επαναληπτικής Δημοπρασίας Μίσθωσης Ακινήτου για τη στέγαση της Διοίκησης Πυροσβεστικών Υπηρεσιών (ΔΙ.Π.Υ.) Ανατολικής Αττικής",
-        "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tou-astynomikou-tmimatos-zacharos-tis-diefthynsis-astynomias-ileias/": "Διακήρυξη Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση του Αστυνομικού Τμήματος Ζαχάρως της Διεύθυνσης Αστυνομίας Ηλείας",
-        "https://minfin.gov.gr/diakiryxi-1is-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-dimosionomikis-ypiresias-epopteias-elegchou-d-y-e-e-edras-perifereias-amth-n-rodopis/": "Διακήρυξη 1ης επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Δημοσιονομικής Υπηρεσίας Εποπτείας & Ελέγχου (Δ.Υ.Ε.Ε.) έδρας Περιφέρειας ΑΜΘ (Ν. Ροδόπης)"
+        "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-diefthynsis-astynomias-lakonias-kai-systegazomenon-ypiresion/": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Διεύθυνσης Αστυνομίας Λακωνίας και Συστεγαζόμενων Υπηρεσιών",
+        "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-gia-ti-misthosi-akinitou-katallilou-gia-ti-stegasi-tou-a-l-t-palaias-monemvasias/": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας για τη μίσθωση ακινήτου κατάλληλου για τη στέγαση του Α’ Λ/Τ ΠΑΛΑΙΑΣ ΜΟΝΕΜΒΑΣΙΑΣ"
       },
       "changed": true,
       "new_candidates": [
         {
-          "url": "https://minfin.gov.gr/diakiryxi-v-epanaliptikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-dioikisis-pyrosvestikon-ypiresion-di-p-y-anatolikis-attikis/",
-          "title": "Διακήρυξη Β’ Επαναληπτικής Δημοπρασίας Μίσθωσης Ακινήτου για τη στέγαση της Διοίκησης Πυροσβεστικών Υπηρεσιών (ΔΙ.Π.Υ.) Ανατολικής Αττικής"
+          "url": "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-diefthynsis-astynomias-lakonias-kai-systegazomenon-ypiresion/",
+          "title": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Διεύθυνσης Αστυνομίας Λακωνίας και Συστεγαζόμενων Υπηρεσιών"
         },
         {
-          "url": "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tou-astynomikou-tmimatos-zacharos-tis-diefthynsis-astynomias-ileias/",
-          "title": "Διακήρυξη Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση του Αστυνομικού Τμήματος Ζαχάρως της Διεύθυνσης Αστυνομίας Ηλείας"
-        },
-        {
-          "url": "https://minfin.gov.gr/diakiryxi-1is-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-dimosionomikis-ypiresias-epopteias-elegchou-d-y-e-e-edras-perifereias-amth-n-rodopis/",
-          "title": "Διακήρυξη 1ης επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Δημοσιονομικής Υπηρεσίας Εποπτείας & Ελέγχου (Δ.Υ.Ε.Ε.) έδρας Περιφέρειας ΑΜΘ (Ν. Ροδόπης)"
+          "url": "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-gia-ti-misthosi-akinitou-katallilou-gia-ti-stegasi-tou-a-l-t-palaias-monemvasias/",
+          "title": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας για τη μίσθωση ακινήτου κατάλληλου για τη στέγαση του Α’ Λ/Τ ΠΑΛΑΙΑΣ ΜΟΝΕΜΒΑΣΙΑΣ"
         }
       ]
     },
@@ -286,7 +271,7 @@
       "name": "e-ΕΦΚΑ",
       "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha",
       "ok": true,
-      "hash": "53aeb66c8181678a7675e3d79c34d4b78aca7877bbdbff91c9af61f3fe263ec0",
+      "hash": "9b80a70cc5acc415d7bbf54052d1732286b9ed12c83596ac2f7b126b7e9b949c",
       "links": {
         "https://www.e-efka.gov.gr/el/kentro-eispraxes-asphalistikon-opheilon-keao": "Κέντρο Είσπραξης Ασφαλιστικών Οφειλών (K.E.A.O.)",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-2": "25 Νοε 2026 Γενικό Έγγραφο Teaser Description Αναστολή και ρύθμιση ασφαλιστικών εισφορών για πληγέντες από τις πλημμύρες που εκδηλώθηκαν την 15η Αυγούστου 2026 σε περιοχές του Δήμου Ανατολικής Μάνης της Περιφερειακής Ενότητας Λακωνίας",
@@ -297,7 +282,7 @@
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-11-26-03-2026": "15 Οκτ 2026 ΕΓΚΥΚΛΙΟΣ 21/2026 Teaser Description Ασφάλιση στον e - Ε.Φ.Κ.Α., των προσώπων που παρέχουν κοινωφελή εργασία (άρθρο 31 του ν.4596/2019), για τον κίνδυνο ατυχήματος. Τροποποίηση της 11/2026 εγκυκλίου του e - Ε.Φ.Κ.Α.",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/anagnoriseis-hronoy-asfalisis-mi-misthoton-toy-e-efka-energopoiisi": "09 Οκτ 2026 Αναγνωρίσεις Χρόνου Ασφάλισης Μη Μισθωτών του e - Ε.Φ.Κ.Α. - Ενεργοποίηση νέων ψηφιακών λειτουργιών Teaser Description Αναγνωρίσεις Χρόνου Ασφάλισης Μη Μισθωτών του e - ΕΦΚΑ - Ενεργοποίηση νέων ψηφιακών λειτουργιών"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "gazette": {
@@ -359,7 +344,7 @@
         "https://ypergasias.gov.gr/apascholisi/stratigiki-dexiotiton-ergatikou-dynamikou/": "Στρατηγική Δεξιοτήτων Εργατικού Δυναμικού",
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "efka_rules": {
@@ -411,6 +396,7 @@
     "aade",
     "business_cba_2026",
     "efka",
+    "elstat",
     "finance",
     "labour",
     "minimum"
@@ -467,6 +453,16 @@
         "labour",
         "finance",
         "minimum"
+      ],
+      "failed_checks": []
+    },
+    {
+      "at": "2026-12-03T07:48:33.548091+00:00",
+      "changed_sources": [
+        "elstat",
+        "aade",
+        "finance",
+        "efka"
       ],
       "failed_checks": []
     }
