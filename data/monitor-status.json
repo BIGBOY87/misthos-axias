@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T07:48:33.548091+00:00",
+  "checked_at": "2026-12-04T15:02:18.565088+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -32,7 +32,8 @@
     "cba_registry": {
       "name": "Υπουργείο · μητρώο ΣΣΕ",
       "url": "https://ypergasias.gov.gr/syllogikes-rythmiseis-ergasias/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "4ae01240ef669c1856dc02f99fad31c1e573ca0fa5f7a907bc3b52c7cd3a3a51",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -64,7 +65,8 @@
     "business_cba_2026": {
       "name": "Υπουργείο · επιχειρησιακές ΣΣΕ 2026",
       "url": "https://ypergasias.gov.gr/epicheirisiakes-sse-etous-2026-a-examino/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "ea91010d3e17167dc6d08f3257b88d87f322ca5cf6c882c58aa5b573c0fd3f6d",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -98,7 +100,7 @@
       "name": "ΟΜΕΔ · συλλογικές ρυθμίσεις",
       "url": "https://www.omed.gr/el",
       "ok": true,
-      "hash": "f106c368ae1d8ae3f587ff63b71289985f4dda40cd6cdfbd6e33a16defd5e7c8",
+      "hash": "a955667807ac183e33ea6c1ae58f577d5d0c8c4521f88f13ce2bc0c748ed91e4",
       "links": {
         "https://www.omed.gr/el/content/%CE%B7-%CE%AD%CE%BD%CE%BD%CE%BF%CE%B9%CE%B1-%CF%84%CE%B7%CF%82-%CE%BC%CE%B5%CF%83%CE%BF%CE%BB%CE%AC%CE%B2%CE%B7%CF%83%CE%B7%CF%82-%CF%83%CF%84%CE%BF-%CF%80%CE%BB%CE%B1%CE%AF%CF%83%CE%B9%CE%BF-%CF%84%CE%BF%CF%85-%CE%BF%CE%BC%CE%B5%CE%B4": "Καθορισμός όρων αμοιβής και εργασίας",
         "https://www.omed.gr/el/content/%CE%B4%CE%B9%CE%B5%CF%85%CE%B8%CE%AD%CF%84%CE%B7%CF%83%CE%B7-%CF%84%CE%BF%CF%85-%CF%87%CF%81%CF%8C%CE%BD%CE%BF%CF%85-%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%CF%82": "Διευθέτηση χρόνου εργασίας",
@@ -108,14 +110,14 @@
         "https://www.omed.gr/el/taxonomy/term/15": "συλλογικές διαπραγματεύσεις",
         "https://www.omed.gr/syllogikes-rythmiseis": "Συλλογικές Ρυθμίσεις & Κωδικοποιήσεις"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "elstat": {
       "name": "ΕΛΣΤΑΤ · ημερολόγιο δημοσιεύσεων",
       "url": "https://www.statistics.gr/el/web/guest/calendar",
       "ok": true,
-      "hash": "d501046a5f555c852ef72ec2bbb5313306be7aca9cbee37924f9f59b205c783c",
+      "hash": "207555ec9b848f20385796fff086f50b2190f9656ca25ad1dcbd96531f4bfcf7",
       "links": {
         "https://www.statistics.gr/el/international-organizations-cooperation": "Συνεργασία με Διεθνείς Οργανισμούς",
         "https://www.statistics.gr/documents/20181/e4ce528e-43f4-19bf-da9d-8eb7a863907d": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
@@ -173,7 +175,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "42e22075cc5b3262e291ea174724dc984c83ef7a2e26a7f10636cd86be02dd6e",
+      "hash": "d1f5c967223516eca133a1177b3711ca1b1941622fd8c95342186653d97977b8",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -192,7 +194,6 @@
         "https://www.aade.gr/omogeneis-katoikoi-exoterikoy/kefalaio/forologia-doreon-kai-gonikon-parohon": "Φορολογία Δωρεών και Γονικών Παροχών",
         "https://www.aade.gr/omogeneis-katoikoi-exoterikoy/dikaiomata-forologoymenon": "Δικαιώματα φορολογούμενων",
         "https://www.aade.gr/omogeneis-katoikoi-exoterikoy/dikaiomata-forologoymenon/dikaioma-ypobolis-forologikis-dilosis": "Δικαίωμα υποβολής φορολογικής δήλωσης",
-        "https://www.aade.gr/omogeneis-katoikoi-exoterikoy/teloneiakes-apallages-metaforas-katoikias-stin-ellada/dasmologikes-kai-forologikes-apallages-se": "Δασμολογικές και Φορολογικές απαλλαγές σε Ιδιώτες που μεταφέρουν τη συνήθη κατοικία τους στην Ελλάδα",
         "https://www.aade.gr/fota": "Εκπαίδευση - Φορολογική & Τελωνειακή Ακαδημία",
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-01122026": "Δελτίο Τύπου 01/12/2026 Συνάντηση Γ. Στουρνάρα - Γ. Πιτσιλή: Ενίσχυση της συνεργασίας ΑΑΔΕ και Τράπεζας της Ελλάδος στην ανταλλαγή τεχνογνωσίας",
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-26112026": "Δελτίο Τύπου 26/11/2026 Γ. Πιτσιλής: Αντιπρόεδρος του Φόρουμ Φορολογικών Διοικήσεων του ΟΟΣΑ (FTA Bureau) – Διεθνής αναγνώριση της ελληνικής εμπειρίας στη μείωση του κενού ΦΠΑ"
@@ -203,7 +204,8 @@
     "labour": {
       "name": "Υπουργείο Εργασίας",
       "url": "https://ypergasias.gov.gr/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "257006522ce62c546a6968ca7e4a8c87859b8a772bbbbe3e206ede861588ca1b",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -238,7 +240,8 @@
     "finance": {
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "37421c8550c2a492937e7e4f53ad2b920791ac689d30469b91a83f6e6335c461",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
@@ -255,17 +258,8 @@
         "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-diefthynsis-astynomias-lakonias-kai-systegazomenon-ypiresion/": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Διεύθυνσης Αστυνομίας Λακωνίας και Συστεγαζόμενων Υπηρεσιών",
         "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-gia-ti-misthosi-akinitou-katallilou-gia-ti-stegasi-tou-a-l-t-palaias-monemvasias/": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας για τη μίσθωση ακινήτου κατάλληλου για τη στέγαση του Α’ Λ/Τ ΠΑΛΑΙΑΣ ΜΟΝΕΜΒΑΣΙΑΣ"
       },
-      "changed": true,
-      "new_candidates": [
-        {
-          "url": "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-diefthynsis-astynomias-lakonias-kai-systegazomenon-ypiresion/",
-          "title": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Διεύθυνσης Αστυνομίας Λακωνίας και Συστεγαζόμενων Υπηρεσιών"
-        },
-        {
-          "url": "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-gia-ti-misthosi-akinitou-katallilou-gia-ti-stegasi-tou-a-l-t-palaias-monemvasias/",
-          "title": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας για τη μίσθωση ακινήτου κατάλληλου για τη στέγαση του Α’ Λ/Τ ΠΑΛΑΙΑΣ ΜΟΝΕΜΒΑΣΙΑΣ"
-        }
-      ]
+      "changed": false,
+      "new_candidates": []
     },
     "efka": {
       "name": "e-ΕΦΚΑ",
@@ -282,7 +276,7 @@
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-11-26-03-2026": "15 Οκτ 2026 ΕΓΚΥΚΛΙΟΣ 21/2026 Teaser Description Ασφάλιση στον e - Ε.Φ.Κ.Α., των προσώπων που παρέχουν κοινωφελή εργασία (άρθρο 31 του ν.4596/2019), για τον κίνδυνο ατυχήματος. Τροποποίηση της 11/2026 εγκυκλίου του e - Ε.Φ.Κ.Α.",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/anagnoriseis-hronoy-asfalisis-mi-misthoton-toy-e-efka-energopoiisi": "09 Οκτ 2026 Αναγνωρίσεις Χρόνου Ασφάλισης Μη Μισθωτών του e - Ε.Φ.Κ.Α. - Ενεργοποίηση νέων ψηφιακών λειτουργιών Teaser Description Αναγνωρίσεις Χρόνου Ασφάλισης Μη Μισθωτών του e - ΕΦΚΑ - Ενεργοποίηση νέων ψηφιακών λειτουργιών"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "gazette": {
@@ -297,7 +291,8 @@
     "tax_rules": {
       "name": "ΥΠΕΘΟΟ – φορολογικός οδηγός",
       "url": "https://minfin.gov.gr/forologiki-politiki/forologikos-odigos/forologia-eisodimatos/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "5613b4bdcd265a15eaa813a50cc622d97f722c9b1fadf95b376811cc98ce89f8",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
@@ -318,7 +313,8 @@
     "minimum": {
       "name": "Υπουργείο Εργασίας – κατώτατος μισθός",
       "url": "https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "b289be0e4750b6636982861dd2dcc11186362bca0ca27086815b5bf1ada53f3a",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -351,15 +347,20 @@
       "name": "e-ΕΦΚΑ – εγκύκλιος 4/2026",
       "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-42026",
       "ok": true,
-      "hash": "a7b8e99a62521f86cd41c47c8e775a81d4b8e323733205f25dbaa6f39a151010",
+      "hash": "d82c2a68cd574b076144fad54fc07c3b3772b4d10406d8d72dff098f51648e58",
       "links": {
         "https://www.e-efka.gov.gr/el/kentro-eispraxes-asphalistikon-opheilon-keao": "Κέντρο Είσπραξης Ασφαλιστικών Οφειλών (K.E.A.O.)",
+        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-432": "03 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Από τις 3 Δεκεμβρίου η νέα ρύθμιση ασφαλιστικών οφειλών έως 120 δόσεις",
         "https://www.e-efka.gov.gr/el/deltia-typoy/imerominies-pliromis-ton-syntaxeon-minos-dekembrioy-2026": "10 Νοε Ημερομηνίες πληρωμής των συντάξεων μηνός Δεκεμβρίου 2026 Ημερομηνίες πληρωμής των συντάξεων μηνός Δεκεμβρίου 2026",
-        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-429": "23 Οκτ ΔΕΛΤΙΟ ΤΥΠΟΥ Καταβολή αναδρομικών προσμέτρησης χρόνου απασχόλησης μετά τη συνταξιοδότηση",
-        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-428": "23 Οκτ ΔΕΛΤΙΟ ΤΥΠΟΥ Συντάξεις Δημοσίου: Από τον Νοέμβριο του 2026 ηλεκτρονικά οι αιτήσεις για σύνταξη γήρατος και λόγω θανάτου ασφαλισμένου"
+        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-429": "23 Οκτ ΔΕΛΤΙΟ ΤΥΠΟΥ Καταβολή αναδρομικών προσμέτρησης χρόνου απασχόλησης μετά τη συνταξιοδότηση"
       },
-      "changed": false,
-      "new_candidates": []
+      "changed": true,
+      "new_candidates": [
+        {
+          "url": "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-432",
+          "title": "03 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Από τις 3 Δεκεμβρίου η νέα ρύθμιση ασφαλιστικών οφειλών έως 120 δόσεις"
+        }
+      ]
     }
   },
   "health": {
@@ -396,10 +397,12 @@
     "aade",
     "business_cba_2026",
     "efka",
+    "efka_rules",
     "elstat",
     "finance",
     "labour",
-    "minimum"
+    "minimum",
+    "omed"
   ],
   "history": [
     {
@@ -465,6 +468,23 @@
         "efka"
       ],
       "failed_checks": []
+    },
+    {
+      "at": "2026-12-04T15:02:18.565088+00:00",
+      "changed_sources": [
+        "omed",
+        "elstat",
+        "aade",
+        "efka_rules"
+      ],
+      "failed_checks": [
+        "cba_registry",
+        "business_cba_2026",
+        "labour",
+        "finance",
+        "tax_rules",
+        "minimum"
+      ]
     }
   ],
   "note": "Detection only; not legal interpretation or approval."
