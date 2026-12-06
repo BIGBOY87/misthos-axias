@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T15:46:29.723763+00:00",
+  "checked_at": "2026-12-06T15:48:37.111138+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -92,7 +92,7 @@
         "https://ypergasias.gov.gr/category/sillogikes_rythmiseis_ergasias/": "Συλλογικές Ρυθμίσεις Εργασίας",
         "https://ypergasias.gov.gr/n-kerameos-anoigei-simera-i-platforma-tou-e-efka-gia-tis-120-doseis-stis-22-kai-24-dekemvriou-oi-afximenes-syntaxeis-ianouariou/": "Ν. Κεραμέως: Ανοίγει σήμερα η πλατφόρμα του e-ΕΦΚΑ για τις 120 δόσεις – Στις 22 και 24 Δεκεμβρίου οι αυξημένες συντάξεις Ιανουαρίου"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "omed": {
@@ -116,7 +116,7 @@
       "name": "ΕΛΣΤΑΤ · ημερολόγιο δημοσιεύσεων",
       "url": "https://www.statistics.gr/el/web/guest/calendar",
       "ok": true,
-      "hash": "207555ec9b848f20385796fff086f50b2190f9656ca25ad1dcbd96531f4bfcf7",
+      "hash": "dc72df4e3e9fe0abe7f86c8574cde59cff6b35cb7609b9729892e70eabebf498",
       "links": {
         "https://www.statistics.gr/el/international-organizations-cooperation": "Συνεργασία με Διεθνείς Οργανισμούς",
         "https://www.statistics.gr/documents/20181/e4ce528e-43f4-19bf-da9d-8eb7a863907d": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
@@ -154,10 +154,16 @@
         "https://www.statistics.gr/documents/20181/a3bf4ee2-8354-5a10-31ad-eb38c2ba2c5c": "Ad hoc έρευνα για το συνδυασμό οικογενειακής ζωής και εργασίας",
         "https://www.statistics.gr/documents/20181/1a5a143b-bf68-04c6-3899-f0733be0e4ae": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
         "https://www.statistics.gr/documents/20181/853c6e10-3a68-bfea-2ee7-7beacf652b53": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/6e38dcc9-bd0e-f126-7e74-c8efdaa9ecd7": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)"
+        "https://www.statistics.gr/documents/20181/6e38dcc9-bd0e-f126-7e74-c8efdaa9ecd7": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
+        "https://www.statistics.gr/documents/20181/c924886b-fe1a-02f8-7588-da3244ecb08b": "Έρευνα εργατικού δυναμικού"
       },
-      "changed": false,
-      "new_candidates": []
+      "changed": true,
+      "new_candidates": [
+        {
+          "url": "https://www.statistics.gr/documents/20181/c924886b-fe1a-02f8-7588-da3244ecb08b",
+          "title": "Έρευνα εργατικού δυναμικού"
+        }
+      ]
     },
     "randstad": {
       "name": "Randstad HR Trends",
@@ -174,7 +180,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "d1f5c967223516eca133a1177b3711ca1b1941622fd8c95342186653d97977b8",
+      "hash": "668eaf12f3aa30007a57f165bf8a466d592ab5be8ea16c05f25be1a3d4eb19cc",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -197,7 +203,7 @@
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-01122026": "Δελτίο Τύπου 01/12/2026 Συνάντηση Γ. Στουρνάρα - Γ. Πιτσιλή: Ενίσχυση της συνεργασίας ΑΑΔΕ και Τράπεζας της Ελλάδος στην ανταλλαγή τεχνογνωσίας",
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-26112026": "Δελτίο Τύπου 26/11/2026 Γ. Πιτσιλής: Αντιπρόεδρος του Φόρουμ Φορολογικών Διοικήσεων του ΟΟΣΑ (FTA Bureau) – Διεθνής αναγνώριση της ελληνικής εμπειρίας στη μείωση του κενού ΦΠΑ"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "labour": {
@@ -233,7 +239,7 @@
         "https://ypergasias.gov.gr/prokiryxi-gia-tin-plirosi-mias-1-theseos-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ananeosis-ap-2/": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΕΩΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ",
         "https://ypergasias.gov.gr/mataiosi-prokiryxis-gia-tin-plirosi-mias-1-thesis-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ana/": "ΜΑΤΑΙΩΣΗ ΠΡΟΚΗΡΥΞΗΣ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ."
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "finance": {
@@ -257,7 +263,7 @@
         "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-diefthynsis-astynomias-lakonias-kai-systegazomenon-ypiresion/": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Διεύθυνσης Αστυνομίας Λακωνίας και Συστεγαζόμενων Υπηρεσιών",
         "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-gia-ti-misthosi-akinitou-katallilou-gia-ti-stegasi-tou-a-l-t-palaias-monemvasias/": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας για τη μίσθωση ακινήτου κατάλληλου για τη στέγαση του Α’ Λ/Τ ΠΑΛΑΙΑΣ ΜΟΝΕΜΒΑΣΙΑΣ"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "efka": {
@@ -305,7 +311,7 @@
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/programma-stegasi-kai-ergasia/": "Πρόγραμμα «Στέγαση και Εργασία»",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/pagies-rythmiseis-24-doseon-se-eforia-kai-asfalistika-tameia/": "Πάγιες ρυθμίσεις 24 δόσεων σε εφορία και ασφαλιστικά ταμεία"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "minimum": {
@@ -338,7 +344,7 @@
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές",
         "https://ypergasias.gov.gr/n-kerameos-anoigei-simera-i-platforma-tou-e-efka-gia-tis-120-doseis-stis-22-kai-24-dekemvriou-oi-afximenes-syntaxeis-ianouariou/": "Ν. Κεραμέως: Ανοίγει σήμερα η πλατφόρμα του e-ΕΦΚΑ για τις 120 δόσεις – Στις 22 και 24 Δεκεμβρίου οι αυξημένες συντάξεις Ιανουαρίου"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "efka_rules": {
@@ -488,6 +494,14 @@
         "finance",
         "tax_rules",
         "minimum"
+      ],
+      "failed_checks": []
+    },
+    {
+      "at": "2026-12-06T15:48:37.111138+00:00",
+      "changed_sources": [
+        "elstat",
+        "aade"
       ],
       "failed_checks": []
     }
