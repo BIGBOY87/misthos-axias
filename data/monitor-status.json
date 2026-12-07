@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T15:48:37.111138+00:00",
+  "checked_at": "2026-12-07T19:54:37.600017+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -99,7 +99,7 @@
       "name": "ΟΜΕΔ · συλλογικές ρυθμίσεις",
       "url": "https://www.omed.gr/el",
       "ok": true,
-      "hash": "a955667807ac183e33ea6c1ae58f577d5d0c8c4521f88f13ce2bc0c748ed91e4",
+      "hash": "475feb9471791554e011057d14e312bcfaf3fb5c758c0f33ee89d4b9277daa9e",
       "links": {
         "https://www.omed.gr/el/content/%CE%B7-%CE%AD%CE%BD%CE%BD%CE%BF%CE%B9%CE%B1-%CF%84%CE%B7%CF%82-%CE%BC%CE%B5%CF%83%CE%BF%CE%BB%CE%AC%CE%B2%CE%B7%CF%83%CE%B7%CF%82-%CF%83%CF%84%CE%BF-%CF%80%CE%BB%CE%B1%CE%AF%CF%83%CE%B9%CE%BF-%CF%84%CE%BF%CF%85-%CE%BF%CE%BC%CE%B5%CE%B4": "Καθορισμός όρων αμοιβής και εργασίας",
         "https://www.omed.gr/el/content/%CE%B4%CE%B9%CE%B5%CF%85%CE%B8%CE%AD%CF%84%CE%B7%CF%83%CE%B7-%CF%84%CE%BF%CF%85-%CF%87%CF%81%CF%8C%CE%BD%CE%BF%CF%85-%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%CF%82": "Διευθέτηση χρόνου εργασίας",
@@ -109,7 +109,7 @@
         "https://www.omed.gr/el/taxonomy/term/15": "συλλογικές διαπραγματεύσεις",
         "https://www.omed.gr/syllogikes-rythmiseis": "Συλλογικές Ρυθμίσεις & Κωδικοποιήσεις"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "elstat": {
@@ -157,13 +157,8 @@
         "https://www.statistics.gr/documents/20181/6e38dcc9-bd0e-f126-7e74-c8efdaa9ecd7": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
         "https://www.statistics.gr/documents/20181/c924886b-fe1a-02f8-7588-da3244ecb08b": "Έρευνα εργατικού δυναμικού"
       },
-      "changed": true,
-      "new_candidates": [
-        {
-          "url": "https://www.statistics.gr/documents/20181/c924886b-fe1a-02f8-7588-da3244ecb08b",
-          "title": "Έρευνα εργατικού δυναμικού"
-        }
-      ]
+      "changed": false,
+      "new_candidates": []
     },
     "randstad": {
       "name": "Randstad HR Trends",
@@ -180,7 +175,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "668eaf12f3aa30007a57f165bf8a466d592ab5be8ea16c05f25be1a3d4eb19cc",
+      "hash": "2ff6177ef2336b35809482cb8fdc2387946b1a56cb31ca1536b8103ec1be8485",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -246,7 +241,7 @@
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
       "ok": true,
-      "hash": "355648e45973bd8767bda9adf255ace18ad49c75b76b2a8bf3ac8ce88de2f6df",
+      "hash": "8ca3ad2a3b9e3c7ee24dfbbaecad3698311a55b78867fa17da817a87b99e2b38",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
@@ -263,7 +258,7 @@
         "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-diefthynsis-astynomias-lakonias-kai-systegazomenon-ypiresion/": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Διεύθυνσης Αστυνομίας Λακωνίας και Συστεγαζόμενων Υπηρεσιών",
         "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-gia-ti-misthosi-akinitou-katallilou-gia-ti-stegasi-tou-a-l-t-palaias-monemvasias/": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας για τη μίσθωση ακινήτου κατάλληλου για τη στέγαση του Α’ Λ/Τ ΠΑΛΑΙΑΣ ΜΟΝΕΜΒΑΣΙΑΣ"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "efka": {
@@ -502,6 +497,15 @@
       "changed_sources": [
         "elstat",
         "aade"
+      ],
+      "failed_checks": []
+    },
+    {
+      "at": "2026-12-07T19:54:37.600017+00:00",
+      "changed_sources": [
+        "omed",
+        "aade",
+        "finance"
       ],
       "failed_checks": []
     }
