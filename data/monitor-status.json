@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T18:45:55.583950+00:00",
+  "checked_at": "2026-12-09T21:20:45.217804+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -32,8 +32,7 @@
     "cba_registry": {
       "name": "Υπουργείο · μητρώο ΣΣΕ",
       "url": "https://ypergasias.gov.gr/syllogikes-rythmiseis-ergasias/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
+      "ok": true,
       "hash": "4ae01240ef669c1856dc02f99fad31c1e573ca0fa5f7a907bc3b52c7cd3a3a51",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -65,9 +64,8 @@
     "business_cba_2026": {
       "name": "Υπουργείο · επιχειρησιακές ΣΣΕ 2026",
       "url": "https://ypergasias.gov.gr/epicheirisiakes-sse-etous-2026-a-examino/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
-      "hash": "b927e1a171d674299e7c498ada491de58945d2befeae4b39f227908b2b6c8534",
+      "ok": true,
+      "hash": "b77fc9bc6ef732f054ad25c13aa9039cf22a6d6595f29646286b23b12cd09e99",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -92,9 +90,10 @@
         "https://ypergasias.gov.gr/apascholisi/stratigiki-dexiotiton-ergatikou-dynamikou/": "Στρατηγική Δεξιοτήτων Εργατικού Δυναμικού",
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές",
         "https://ypergasias.gov.gr/category/sillogikes_rythmiseis_ergasias/": "Συλλογικές Ρυθμίσεις Εργασίας",
+        "https://ypergasias.gov.gr/n-kerameos-dyo-opseis-tou-idiou-nomismatos-i-sybliromatiki-syntaxi-kai-i-ependysi-stin-oikonomia/": "Ν. Κεραμέως: «Δύο όψεις του ίδιου νομίσματος» η συμπληρωματική σύνταξη και η επένδυση στην οικονομία",
         "https://ypergasias.gov.gr/n-kerameos-anoigei-simera-i-platforma-tou-e-efka-gia-tis-120-doseis-stis-22-kai-24-dekemvriou-oi-afximenes-syntaxeis-ianouariou/": "Ν. Κεραμέως: Ανοίγει σήμερα η πλατφόρμα του e-ΕΦΚΑ για τις 120 δόσεις – Στις 22 και 24 Δεκεμβρίου οι αυξημένες συντάξεις Ιανουαρίου"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "omed": {
@@ -118,7 +117,7 @@
       "name": "ΕΛΣΤΑΤ · ημερολόγιο δημοσιεύσεων",
       "url": "https://www.statistics.gr/el/web/guest/calendar",
       "ok": true,
-      "hash": "dc72df4e3e9fe0abe7f86c8574cde59cff6b35cb7609b9729892e70eabebf498",
+      "hash": "de6b115ba4045169369ddeda18d08e83dae1b505501247a87bad7dfd87e5bb2a",
       "links": {
         "https://www.statistics.gr/el/international-organizations-cooperation": "Συνεργασία με Διεθνείς Οργανισμούς",
         "https://www.statistics.gr/documents/20181/e4ce528e-43f4-19bf-da9d-8eb7a863907d": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
@@ -159,7 +158,7 @@
         "https://www.statistics.gr/documents/20181/6e38dcc9-bd0e-f126-7e74-c8efdaa9ecd7": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
         "https://www.statistics.gr/documents/20181/c924886b-fe1a-02f8-7588-da3244ecb08b": "Έρευνα εργατικού δυναμικού"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "randstad": {
@@ -177,7 +176,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "a5ed198a62e3f68c1cd456070e9a77c1156adffa833e9b2f4b624f7ecdc3a003",
+      "hash": "8868e49912243f9569b3977e61d96e28c7844bd2df08803eab6ddc79067b0f10",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -201,19 +200,13 @@
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-01122026": "Δελτίο Τύπου 01/12/2026 Συνάντηση Γ. Στουρνάρα - Γ. Πιτσιλή: Ενίσχυση της συνεργασίας ΑΑΔΕ και Τράπεζας της Ελλάδος στην ανταλλαγή τεχνογνωσίας"
       },
       "changed": true,
-      "new_candidates": [
-        {
-          "url": "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-08122026",
-          "title": "Δελτίο Τύπου 08/12/2026 Φορολογία ακινήτων και διαδικασίες επαναπατρισμού στο επίκεντρο της συνάντησης της ΑΑΔΕ με την ομογένεια της Νέας Υόρκης"
-        }
-      ]
+      "new_candidates": []
     },
     "labour": {
       "name": "Υπουργείο Εργασίας",
       "url": "https://ypergasias.gov.gr/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
-      "hash": "5712b22fe20010282856f55dcf323fd678df545f2b5f39a69446892c008490aa",
+      "ok": true,
+      "hash": "cda2c27fa82307e09a5edd5f41e87e8bcab76455695aa461f70683cd9c296358",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -237,20 +230,20 @@
         "https://ypergasias.gov.gr/apascholisi/ethniki-stratigiki-gia-tis-energitikes-politikes-apascholisis/": "Εθνική Στρατηγική για τις Ενεργητικές Πολιτικές Απασχόλησης",
         "https://ypergasias.gov.gr/apascholisi/stratigiki-dexiotiton-ergatikou-dynamikou/": "Στρατηγική Δεξιοτήτων Εργατικού Δυναμικού",
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές",
+        "https://ypergasias.gov.gr/n-kerameos-dyo-opseis-tou-idiou-nomismatos-i-sybliromatiki-syntaxi-kai-i-ependysi-stin-oikonomia/": "Ν. Κεραμέως: «Δύο όψεις του ίδιου νομίσματος» η συμπληρωματική σύνταξη και η επένδυση στην οικονομία",
         "https://ypergasias.gov.gr/n-kerameos-anoigei-simera-i-platforma-tou-e-efka-gia-tis-120-doseis-stis-22-kai-24-dekemvriou-oi-afximenes-syntaxeis-ianouariou/": "Ν. Κεραμέως: Ανοίγει σήμερα η πλατφόρμα του e-ΕΦΚΑ για τις 120 δόσεις – Στις 22 και 24 Δεκεμβρίου οι αυξημένες συντάξεις Ιανουαρίου",
         "https://ypergasias.gov.gr/prosklisi-gia-symmetochi-se-prokatarktiki-diavoulefsi-gia-to-fysiko-kai-oikonomiko-antikeimeno-tis-parochis-ypiresion-gia-dekatreis-13-theseis-fylaxis-apo-01-05-2028-eos-30-04-2030-sta-ktiria-opou/": "Πρόσκληση για συμμετοχή σε προκαταρκτική διαβούλευση για το φυσικό και οικονομικό αντικείμενο της παροχής υπηρεσιών για δεκατρείς [13] θέσεις φύλαξης από 01-05-2028 έως 30-04-2030, στα κτήρια, όπου στεγάζονται οι υπηρεσίες του Υπουργείου Εργασίας και Κοινωνικής Ασφάλισης",
         "https://ypergasias.gov.gr/prokiryxi-gia-tin-plirosi-mias-1-theseos-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ananeosis-ap-2/": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΕΩΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ",
         "https://ypergasias.gov.gr/mataiosi-prokiryxis-gia-tin-plirosi-mias-1-thesis-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ana/": "ΜΑΤΑΙΩΣΗ ΠΡΟΚΗΡΥΞΗΣ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ."
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "finance": {
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
-      "hash": "8ca3ad2a3b9e3c7ee24dfbbaecad3698311a55b78867fa17da817a87b99e2b38",
+      "ok": true,
+      "hash": "78fffc8ffbc1ee4d801c9b2e3fa747216839afb687c8dd92a72320811874b6f4",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
@@ -263,11 +256,11 @@
         "https://minfin.gov.gr/kodikopoiisi-forologikis-nomothesias/": "Κωδικοποίηση Φορολογικής – Τελωνειακής Νομοθεσίας",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/programma-stegasi-kai-ergasia/": "Πρόγραμμα «Στέγαση και Εργασία»",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/pagies-rythmiseis-24-doseon-se-eforia-kai-asfalistika-tameia/": "Πάγιες ρυθμίσεις 24 δόσεων σε εφορία και ασφαλιστικά ταμεία",
-        "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-dimosionomikis-ypiresias-epopteias-kai-elegchou-d-y-e-e-nomou-magnisias/": "Διακήρυξη Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της ΔΗΜΟΣΙΟΝΟΜΙΚΗΣ ΥΠΗΡΕΣΙΑΣ ΕΠΟΠΤΕΙΑΣ ΚΑΙ ΕΛΕΓΧΟΥ (Δ.Υ.Ε.Ε.) ΝΟΜΟΥ ΜΑΓΝΗΣΙΑΣ",
-        "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-diefthynsis-astynomias-lakonias-kai-systegazomenon-ypiresion/": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Διεύθυνσης Αστυνομίας Λακωνίας και Συστεγαζόμενων Υπηρεσιών",
-        "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-gia-ti-misthosi-akinitou-katallilou-gia-ti-stegasi-tou-a-l-t-palaias-monemvasias/": "Διακήρυξη Α’ Επαναληπτικής Δημοπρασίας για τη μίσθωση ακινήτου κατάλληλου για τη στέγαση του Α’ Λ/Τ ΠΑΛΑΙΑΣ ΜΟΝΕΜΒΑΣΙΑΣ"
+        "https://minfin.gov.gr/diakiryxi-b-epanaliptikis-dimoprasias-misthosis-akinitou-gia-tin-stegasi-tis-diefthynsis-astynomias-lakonias-kai-systegazomenon-ypiresion/": "Διακήρυξη B’ Επαναληπτικής Δημοπρασίας Μίσθωσης Ακινήτου για την στέγαση της Διεύθυνσης Αστυνομίας Λακωνίας και Συστεγαζόμενων Υπηρεσιών",
+        "https://minfin.gov.gr/diakiryxis-v-epanaliptikis-dimoprasias-misthosis-akinitou-gia-tin-stegasi-tou-a-l-t-palaias-monemvasias/": "Διακήρυξης Β’ Επαναληπτικής Δημοπρασίας Μίσθωσης Ακινήτου για την στέγαση του Α’ Λ/Τ ΠΑΛΑΙΑΣ ΜΟΝΕΜΒΑΣΙΑΣ",
+        "https://minfin.gov.gr/perilipsi-diakiryxis-a%ce%84-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tou-tmimatos-ithageneias-thesprotias-tou-ypourgeiou-esoterikon/": "Περίληψη Διακήρυξης Α΄ Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου για τη στέγαση του Τμήματος Ιθαγένειας Θεσπρωτίας του Υπουργείου Εσωτερικών"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "efka": {
@@ -300,8 +293,7 @@
     "tax_rules": {
       "name": "ΥΠΕΘΟΟ – φορολογικός οδηγός",
       "url": "https://minfin.gov.gr/forologiki-politiki/forologikos-odigos/forologia-eisodimatos/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
+      "ok": true,
       "hash": "95b72c9d850156fb3b2652a5857a7bd2d4bfbcb1c9985f6cce67f75e22cb27b7",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
@@ -322,9 +314,8 @@
     "minimum": {
       "name": "Υπουργείο Εργασίας – κατώτατος μισθός",
       "url": "https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
-      "hash": "0d04655297c1cce038b8a923d70a07994e5e93e0ca32cc4873b8a8011a9b6463",
+      "ok": true,
+      "hash": "2da91e0f6a72b377b23af37ffc641ff44cde0b6474d8505308f3837427b18a8d",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -348,24 +339,29 @@
         "https://ypergasias.gov.gr/apascholisi/ethniki-stratigiki-gia-tis-energitikes-politikes-apascholisis/": "Εθνική Στρατηγική για τις Ενεργητικές Πολιτικές Απασχόλησης",
         "https://ypergasias.gov.gr/apascholisi/stratigiki-dexiotiton-ergatikou-dynamikou/": "Στρατηγική Δεξιοτήτων Εργατικού Δυναμικού",
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές",
+        "https://ypergasias.gov.gr/n-kerameos-dyo-opseis-tou-idiou-nomismatos-i-sybliromatiki-syntaxi-kai-i-ependysi-stin-oikonomia/": "Ν. Κεραμέως: «Δύο όψεις του ίδιου νομίσματος» η συμπληρωματική σύνταξη και η επένδυση στην οικονομία",
         "https://ypergasias.gov.gr/n-kerameos-anoigei-simera-i-platforma-tou-e-efka-gia-tis-120-doseis-stis-22-kai-24-dekemvriou-oi-afximenes-syntaxeis-ianouariou/": "Ν. Κεραμέως: Ανοίγει σήμερα η πλατφόρμα του e-ΕΦΚΑ για τις 120 δόσεις – Στις 22 και 24 Δεκεμβρίου οι αυξημένες συντάξεις Ιανουαρίου"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "efka_rules": {
       "name": "e-ΕΦΚΑ – εγκύκλιος 4/2026",
       "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-42026",
       "ok": true,
-      "hash": "d82c2a68cd574b076144fad54fc07c3b3772b4d10406d8d72dff098f51648e58",
+      "hash": "70892cad4e50cbb2c03648809fac8aa8649517bd45fad3ed9fb4e577a185cbfa",
       "links": {
         "https://www.e-efka.gov.gr/el/kentro-eispraxes-asphalistikon-opheilon-keao": "Κέντρο Είσπραξης Ασφαλιστικών Οφειλών (K.E.A.O.)",
-        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-432": "03 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Από τις 3 Δεκεμβρίου η νέα ρύθμιση ασφαλιστικών οφειλών έως 120 δόσεις",
-        "https://www.e-efka.gov.gr/el/deltia-typoy/imerominies-pliromis-ton-syntaxeon-minos-dekembrioy-2026": "10 Νοε Ημερομηνίες πληρωμής των συντάξεων μηνός Δεκεμβρίου 2026 Ημερομηνίες πληρωμής των συντάξεων μηνός Δεκεμβρίου 2026",
-        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-429": "23 Οκτ ΔΕΛΤΙΟ ΤΥΠΟΥ Καταβολή αναδρομικών προσμέτρησης χρόνου απασχόλησης μετά τη συνταξιοδότηση"
+        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-433": "09 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Ημερομηνίες πληρωμής των συντάξεων μηνός Ιανουαρίου 2027",
+        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-432": "03 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Από τις 3 Δεκεμβρίου η νέα ρύθμιση ασφαλιστικών οφειλών έως 120 δόσεις"
       },
-      "changed": false,
-      "new_candidates": []
+      "changed": true,
+      "new_candidates": [
+        {
+          "url": "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-433",
+          "title": "09 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Ημερομηνίες πληρωμής των συντάξεων μηνός Ιανουαρίου 2027"
+        }
+      ]
     }
   },
   "health": {
@@ -533,6 +529,19 @@
         "tax_rules",
         "minimum"
       ]
+    },
+    {
+      "at": "2026-12-09T21:20:45.217804+00:00",
+      "changed_sources": [
+        "business_cba_2026",
+        "elstat",
+        "aade",
+        "labour",
+        "finance",
+        "minimum",
+        "efka_rules"
+      ],
+      "failed_checks": []
     }
   ],
   "note": "Detection only; not legal interpretation or approval."
