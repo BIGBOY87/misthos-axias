@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T23:04:59.797230+00:00",
+  "checked_at": "2026-12-11T23:43:27.896194+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -65,7 +65,7 @@
       "name": "Υπουργείο · επιχειρησιακές ΣΣΕ 2026",
       "url": "https://ypergasias.gov.gr/epicheirisiakes-sse-etous-2026-a-examino/",
       "ok": true,
-      "hash": "b77fc9bc6ef732f054ad25c13aa9039cf22a6d6595f29646286b23b12cd09e99",
+      "hash": "ef146be6df5ed232a6c65e11e66ed0a962451082c1ffeb5ca611310bb0a63b2d",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -93,7 +93,7 @@
         "https://ypergasias.gov.gr/n-kerameos-dyo-opseis-tou-idiou-nomismatos-i-sybliromatiki-syntaxi-kai-i-ependysi-stin-oikonomia/": "Ν. Κεραμέως: «Δύο όψεις του ίδιου νομίσματος» η συμπληρωματική σύνταξη και η επένδυση στην οικονομία",
         "https://ypergasias.gov.gr/n-kerameos-anoigei-simera-i-platforma-tou-e-efka-gia-tis-120-doseis-stis-22-kai-24-dekemvriou-oi-afximenes-syntaxeis-ianouariou/": "Ν. Κεραμέως: Ανοίγει σήμερα η πλατφόρμα του e-ΕΦΚΑ για τις 120 δόσεις – Στις 22 και 24 Δεκεμβρίου οι αυξημένες συντάξεις Ιανουαρίου"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "omed": {
@@ -156,10 +156,16 @@
         "https://www.statistics.gr/documents/20181/1a5a143b-bf68-04c6-3899-f0733be0e4ae": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
         "https://www.statistics.gr/documents/20181/853c6e10-3a68-bfea-2ee7-7beacf652b53": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
         "https://www.statistics.gr/documents/20181/6e38dcc9-bd0e-f126-7e74-c8efdaa9ecd7": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/c924886b-fe1a-02f8-7588-da3244ecb08b": "Έρευνα εργατικού δυναμικού"
+        "https://www.statistics.gr/documents/20181/c924886b-fe1a-02f8-7588-da3244ecb08b": "Έρευνα εργατικού δυναμικού",
+        "https://www.statistics.gr/documents/20181/b92de907-79a9-8f5f-e163-2e1c84481813": "Χορήγηση αδειών κυκλοφορίας οχημάτων"
       },
       "changed": false,
-      "new_candidates": []
+      "new_candidates": [
+        {
+          "url": "https://www.statistics.gr/documents/20181/b92de907-79a9-8f5f-e163-2e1c84481813",
+          "title": "Χορήγηση αδειών κυκλοφορίας οχημάτων"
+        }
+      ]
     },
     "randstad": {
       "name": "Randstad HR Trends",
@@ -176,7 +182,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "9d2766dc1b9972cf56749f8e1d47704eb95ad0e414f65cdc949e46e22d6bed5b",
+      "hash": "df18f20e74152b8763e7ff8b7ca540147477e6ff648e72d21b0db5751801cd98",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -196,15 +202,15 @@
         "https://www.aade.gr/omogeneis-katoikoi-exoterikoy/dikaiomata-forologoymenon": "Δικαιώματα φορολογούμενων",
         "https://www.aade.gr/omogeneis-katoikoi-exoterikoy/dikaiomata-forologoymenon/dikaioma-ypobolis-forologikis-dilosis": "Δικαίωμα υποβολής φορολογικής δήλωσης",
         "https://www.aade.gr/fota": "Εκπαίδευση - Φορολογική & Τελωνειακή Ακαδημία",
+        "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-11122026": "Δελτίο Τύπου 11/12/2026 ΑΑΔΕ–ΔΕΟΣ: Συνταξιούχος πλαστικός χειρουργός έκανε αδήλωτες αισθητικές επεμβάσεις σε ιδιωτική κλινική – Κατασχέθηκαν πλαστά σκευάσματα botox",
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-10122026": "Δελτίο Τύπου 10/12/2026 Ενισχύεται η συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος",
-        "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-08122026": "Δελτίο Τύπου 08/12/2026 Φορολογία ακινήτων και διαδικασίες επαναπατρισμού στο επίκεντρο της συνάντησης της ΑΑΔΕ με την ομογένεια της Νέας Υόρκης",
-        "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-01122026": "Δελτίο Τύπου 01/12/2026 Συνάντηση Γ. Στουρνάρα - Γ. Πιτσιλή: Ενίσχυση της συνεργασίας ΑΑΔΕ και Τράπεζας της Ελλάδος στην ανταλλαγή τεχνογνωσίας"
+        "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-08122026": "Δελτίο Τύπου 08/12/2026 Φορολογία ακινήτων και διαδικασίες επαναπατρισμού στο επίκεντρο της συνάντησης της ΑΑΔΕ με την ομογένεια της Νέας Υόρκης"
       },
       "changed": true,
       "new_candidates": [
         {
-          "url": "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-10122026",
-          "title": "Δελτίο Τύπου 10/12/2026 Ενισχύεται η συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος"
+          "url": "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-11122026",
+          "title": "Δελτίο Τύπου 11/12/2026 ΑΑΔΕ–ΔΕΟΣ: Συνταξιούχος πλαστικός χειρουργός έκανε αδήλωτες αισθητικές επεμβάσεις σε ιδιωτική κλινική – Κατασχέθηκαν πλαστά σκευάσματα botox"
         }
       ]
     },
@@ -212,7 +218,7 @@
       "name": "Υπουργείο Εργασίας",
       "url": "https://ypergasias.gov.gr/",
       "ok": true,
-      "hash": "cda2c27fa82307e09a5edd5f41e87e8bcab76455695aa461f70683cd9c296358",
+      "hash": "c08634dcac0203b7325b1e7e1660a963c19bdfa4a676479a3ff17bc2ea3a0cad",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -242,14 +248,14 @@
         "https://ypergasias.gov.gr/prokiryxi-gia-tin-plirosi-mias-1-theseos-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ananeosis-ap-2/": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΕΩΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ",
         "https://ypergasias.gov.gr/mataiosi-prokiryxis-gia-tin-plirosi-mias-1-thesis-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ana/": "ΜΑΤΑΙΩΣΗ ΠΡΟΚΗΡΥΞΗΣ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ."
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "finance": {
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
       "ok": true,
-      "hash": "a3ef07c4bc836979b0a06d7378dfb60ee428d06fdd1cd83ae85c9f77d08f30f8",
+      "hash": "25278e3cd1c1961f2dd05e0eddb79ca5378ac7b19cd91e24333b43eb08c3edfe",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
@@ -262,23 +268,15 @@
         "https://minfin.gov.gr/kodikopoiisi-forologikis-nomothesias/": "Κωδικοποίηση Φορολογικής – Τελωνειακής Νομοθεσίας",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/programma-stegasi-kai-ergasia/": "Πρόγραμμα «Στέγαση και Εργασία»",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/pagies-rythmiseis-24-doseon-se-eforia-kai-asfalistika-tameia/": "Πάγιες ρυθμίσεις 24 δόσεων σε εφορία και ασφαλιστικά ταμεία",
+        "https://minfin.gov.gr/diakiryxi-v-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-tin-stegasi-tou-tmimatos-epitheorisis-ergasiakon-scheseon-kallitheas-tis-anexartitis-archis-epitheorisis-ergasias/": "Διακήρυξη Β’ Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για την στέγαση του Τμήματος Επιθεώρησης Εργασιακών Σχέσεων Καλλιθέας της Ανεξάρτητης Αρχής Επιθεώρησης Εργασίας",
         "https://minfin.gov.gr/diakiryxi-1is-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tou-tmimatos-epitheorisis-ergasiakon-scheseon-karditsas/": "Διακήρυξη 1ης Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση του ΤΜΗΜΑΤΟΣ ΕΠΙΘΕΩΡΗΣΗΣ ΕΡΓΑΣΙΑΚΩΝ ΣΧΕΣΕΩΝ ΚΑΡΔΙΤΣΑΣ",
-        "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tou-apothikis-archaiotiton-milou/": "Διακήρυξη Α’ Επαναληπτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του αποθήκης αρχαιοτήτων Μήλου",
-        "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tou-apothikis-archaiotiton-amorgou/": "Διακήρυξη Α’ Επαναληπτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του αποθήκης αρχαιοτήτων Αμοργού"
+        "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tou-apothikis-archaiotiton-milou/": "Διακήρυξη Α’ Επαναληπτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του αποθήκης αρχαιοτήτων Μήλου"
       },
       "changed": true,
       "new_candidates": [
         {
-          "url": "https://minfin.gov.gr/diakiryxi-1is-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tou-tmimatos-epitheorisis-ergasiakon-scheseon-karditsas/",
-          "title": "Διακήρυξη 1ης Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση του ΤΜΗΜΑΤΟΣ ΕΠΙΘΕΩΡΗΣΗΣ ΕΡΓΑΣΙΑΚΩΝ ΣΧΕΣΕΩΝ ΚΑΡΔΙΤΣΑΣ"
-        },
-        {
-          "url": "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tou-apothikis-archaiotiton-milou/",
-          "title": "Διακήρυξη Α’ Επαναληπτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του αποθήκης αρχαιοτήτων Μήλου"
-        },
-        {
-          "url": "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tou-apothikis-archaiotiton-amorgou/",
-          "title": "Διακήρυξη Α’ Επαναληπτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του αποθήκης αρχαιοτήτων Αμοργού"
+          "url": "https://minfin.gov.gr/diakiryxi-v-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-tin-stegasi-tou-tmimatos-epitheorisis-ergasiakon-scheseon-kallitheas-tis-anexartitis-archis-epitheorisis-ergasias/",
+          "title": "Διακήρυξη Β’ Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για την στέγαση του Τμήματος Επιθεώρησης Εργασιακών Σχέσεων Καλλιθέας της Ανεξάρτητης Αρχής Επιθεώρησης Εργασίας"
         }
       ]
     },
@@ -286,7 +284,7 @@
       "name": "e-ΕΦΚΑ",
       "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha",
       "ok": true,
-      "hash": "63d85cb1be39b53fbd0c40935e4d3184601a32bc1d81eaab8f880d101b682909",
+      "hash": "8f78391622e72eb8a76e1ad81c19392e8b3cc764994ee0e7985af9bb1b2a5d1f",
       "links": {
         "https://www.e-efka.gov.gr/el/kentro-eispraxes-asphalistikon-opheilon-keao": "Κέντρο Είσπραξης Ασφαλιστικών Οφειλών (K.E.A.O.)",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-3": "09 Δεκ 2026 Γενικό Έγγραφο Teaser Description Παράταση της αναπροσαρμογής των ποσών των ασφαλιστικών κατηγοριών Μη Μισθωτών (Ελ. Επαγγελματιών, Αυτοαπασχολούμενων και Αγροτών) βάσει της ετήσιας μεταβολής του Δείκτη Τιμών Καταναλωτή – Τροποποίηση άρθρου 38 του Ν.5167/2024",
@@ -294,16 +292,10 @@
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/ekdosi-apofaseon-aponomis-epikoyrikis-syntaxis-e-efka": "10 Νοε 2026 Έκδοση Αποφάσεων Απονομής Επικουρικής Σύνταξης e-EΦΚΑ Teaser Description Έκδοση Αποφάσεων Απονομής Επικουρικής Σύνταξης e-EΦΚΑ",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-1": "10 Νοε 2026 Γενικό Έγγραφο Teaser Description Ημερομηνία αναζήτησης των 600 ημερών ή δύο (2) ετών ασφάλισης για τη συνταξιοδότηση λόγω αναπηρίας από κοινή νόσο.",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/ypoboli-aitiseon-anazitisi-dikaiologitikon-gia-tin-aponomi-epikoyrikis": "30 Οκτ 2026 Υποβολή αιτήσεων - Αναζήτηση δικαιολογητικών για την απονομή επικουρικής σύνταξης γήρατος και αναπηρίας. Teaser Description Υποβολή αιτήσεων - Αναζήτηση δικαιολογητικών για την απονομή επικουρικής σύνταξης γήρατος και αναπηρίας",
-        "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/egkyklios-232026": "23 Οκτ 2026 ΕΓΚΥΚΛΙΟΣ 23/2026 Teaser Description ΕΓΚΥΚΛΙΟΣ 23/2026 : Έναρξη λειτουργίας της ηλεκτρονικής διαδικασίας υποβολής αιτήσεων συνταξιοδότησης λόγω γήρατος και λόγω θανάτου ασφαλισμένου για τους δημοσίους υπαλλήλους",
-        "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-11-26-03-2026": "15 Οκτ 2026 ΕΓΚΥΚΛΙΟΣ 21/2026 Teaser Description Ασφάλιση στον e - Ε.Φ.Κ.Α., των προσώπων που παρέχουν κοινωφελή εργασία (άρθρο 31 του ν.4596/2019), για τον κίνδυνο ατυχήματος. Τροποποίηση της 11/2026 εγκυκλίου του e - Ε.Φ.Κ.Α."
+        "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/egkyklios-232026": "23 Οκτ 2026 ΕΓΚΥΚΛΙΟΣ 23/2026 Teaser Description ΕΓΚΥΚΛΙΟΣ 23/2026 : Έναρξη λειτουργίας της ηλεκτρονικής διαδικασίας υποβολής αιτήσεων συνταξιοδότησης λόγω γήρατος και λόγω θανάτου ασφαλισμένου για τους δημοσίους υπαλλήλους"
       },
       "changed": true,
-      "new_candidates": [
-        {
-          "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-3",
-          "title": "09 Δεκ 2026 Γενικό Έγγραφο Teaser Description Παράταση της αναπροσαρμογής των ποσών των ασφαλιστικών κατηγοριών Μη Μισθωτών (Ελ. Επαγγελματιών, Αυτοαπασχολούμενων και Αγροτών) βάσει της ετήσιας μεταβολής του Δείκτη Τιμών Καταναλωτή – Τροποποίηση άρθρου 38 του Ν.5167/2024"
-        }
-      ]
+      "new_candidates": []
     },
     "gazette": {
       "name": "Εθνικό Τυπογραφείο",
@@ -339,7 +331,7 @@
       "name": "Υπουργείο Εργασίας – κατώτατος μισθός",
       "url": "https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/",
       "ok": true,
-      "hash": "2da91e0f6a72b377b23af37ffc641ff44cde0b6474d8505308f3837427b18a8d",
+      "hash": "aec5504e329f63b1654a18c3f357da6b4539c0376dfd2fe14f3d8313a7a05a41",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -366,21 +358,27 @@
         "https://ypergasias.gov.gr/n-kerameos-dyo-opseis-tou-idiou-nomismatos-i-sybliromatiki-syntaxi-kai-i-ependysi-stin-oikonomia/": "Ν. Κεραμέως: «Δύο όψεις του ίδιου νομίσματος» η συμπληρωματική σύνταξη και η επένδυση στην οικονομία",
         "https://ypergasias.gov.gr/n-kerameos-anoigei-simera-i-platforma-tou-e-efka-gia-tis-120-doseis-stis-22-kai-24-dekemvriou-oi-afximenes-syntaxeis-ianouariou/": "Ν. Κεραμέως: Ανοίγει σήμερα η πλατφόρμα του e-ΕΦΚΑ για τις 120 δόσεις – Στις 22 και 24 Δεκεμβρίου οι αυξημένες συντάξεις Ιανουαρίου"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "efka_rules": {
       "name": "e-ΕΦΚΑ – εγκύκλιος 4/2026",
       "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-42026",
       "ok": true,
-      "hash": "70892cad4e50cbb2c03648809fac8aa8649517bd45fad3ed9fb4e577a185cbfa",
+      "hash": "eb1ca5df5bacb5995020757e5626994d78f944e45cb8677fc78ada91f64911c7",
       "links": {
         "https://www.e-efka.gov.gr/el/kentro-eispraxes-asphalistikon-opheilon-keao": "Κέντρο Είσπραξης Ασφαλιστικών Οφειλών (K.E.A.O.)",
+        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-435": "11 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Ενεργοποίηση της ηλεκτρονικής υπηρεσίας επιλογής ασφαλιστικής κατηγορίας για το έτος 2027 για ελεύθερους επαγγελματίες, αυτοαπασχολούμενους, αγρότες…",
         "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-433": "09 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Ημερομηνίες πληρωμής των συντάξεων μηνός Ιανουαρίου 2027",
         "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-432": "03 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Από τις 3 Δεκεμβρίου η νέα ρύθμιση ασφαλιστικών οφειλών έως 120 δόσεις"
       },
-      "changed": false,
-      "new_candidates": []
+      "changed": true,
+      "new_candidates": [
+        {
+          "url": "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-435",
+          "title": "11 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Ενεργοποίηση της ηλεκτρονικής υπηρεσίας επιλογής ασφαλιστικής κατηγορίας για το έτος 2027 για ελεύθερους επαγγελματίες, αυτοαπασχολούμενους, αγρότες…"
+        }
+      ]
     }
   },
   "health": {
@@ -568,6 +566,19 @@
         "aade",
         "finance",
         "efka"
+      ],
+      "failed_checks": []
+    },
+    {
+      "at": "2026-12-11T23:43:27.896194+00:00",
+      "changed_sources": [
+        "business_cba_2026",
+        "aade",
+        "labour",
+        "finance",
+        "efka",
+        "minimum",
+        "efka_rules"
       ],
       "failed_checks": []
     }
