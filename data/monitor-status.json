@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T22:28:06.206312+00:00",
+  "checked_at": "2026-12-13T21:55:31.421582+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -32,7 +32,8 @@
     "cba_registry": {
       "name": "Υπουργείο · μητρώο ΣΣΕ",
       "url": "https://ypergasias.gov.gr/syllogikes-rythmiseis-ergasias/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "4ae01240ef669c1856dc02f99fad31c1e573ca0fa5f7a907bc3b52c7cd3a3a51",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -64,7 +65,8 @@
     "business_cba_2026": {
       "name": "Υπουργείο · επιχειρησιακές ΣΣΕ 2026",
       "url": "https://ypergasias.gov.gr/epicheirisiakes-sse-etous-2026-a-examino/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "ef146be6df5ed232a6c65e11e66ed0a962451082c1ffeb5ca611310bb0a63b2d",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -176,7 +178,8 @@
     "aade": {
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
-      "ok": true,
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "hash": "df18f20e74152b8763e7ff8b7ca540147477e6ff648e72d21b0db5751801cd98",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
@@ -207,7 +210,8 @@
     "labour": {
       "name": "Υπουργείο Εργασίας",
       "url": "https://ypergasias.gov.gr/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "c08634dcac0203b7325b1e7e1660a963c19bdfa4a676479a3ff17bc2ea3a0cad",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -244,7 +248,8 @@
     "finance": {
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "a57e2d3e777538ee1b463256308772f1f3dba9f9b67ee856454deb7efda76ba9",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
@@ -262,7 +267,7 @@
         "https://minfin.gov.gr/diakiryxi-1is-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tou-tmimatos-epitheorisis-ergasiakon-scheseon-karditsas/": "Διακήρυξη 1ης Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση του ΤΜΗΜΑΤΟΣ ΕΠΙΘΕΩΡΗΣΗΣ ΕΡΓΑΣΙΑΚΩΝ ΣΧΕΣΕΩΝ ΚΑΡΔΙΤΣΑΣ",
         "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tou-apothikis-archaiotiton-milou/": "Διακήρυξη Α’ Επαναληπτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του αποθήκης αρχαιοτήτων Μήλου"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "efka": {
@@ -294,7 +299,8 @@
     "tax_rules": {
       "name": "ΥΠΕΘΟΟ – φορολογικός οδηγός",
       "url": "https://minfin.gov.gr/forologiki-politiki/forologikos-odigos/forologia-eisodimatos/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "95b72c9d850156fb3b2652a5857a7bd2d4bfbcb1c9985f6cce67f75e22cb27b7",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
@@ -315,7 +321,8 @@
     "minimum": {
       "name": "Υπουργείο Εργασίας – κατώτατος μισθός",
       "url": "https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/",
-      "ok": true,
+      "ok": false,
+      "error": "ValueError: Insufficient page content",
       "hash": "aec5504e329f63b1654a18c3f357da6b4539c0376dfd2fe14f3d8313a7a05a41",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -568,6 +575,19 @@
         "finance"
       ],
       "failed_checks": []
+    },
+    {
+      "at": "2026-12-13T21:55:31.421582+00:00",
+      "changed_sources": [],
+      "failed_checks": [
+        "cba_registry",
+        "business_cba_2026",
+        "aade",
+        "labour",
+        "finance",
+        "tax_rules",
+        "minimum"
+      ]
     }
   ],
   "note": "Detection only; not legal interpretation or approval."
