@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T02:28:06.694956+00:00",
+  "checked_at": "2026-12-16T17:24:22.740849+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -118,7 +118,7 @@
       "name": "ΕΛΣΤΑΤ · ημερολόγιο δημοσιεύσεων",
       "url": "https://www.statistics.gr/el/web/guest/calendar",
       "ok": false,
-      "error": "TimeoutError: The read operation timed out",
+      "error": "URLError: <urlopen error timed out>",
       "hash": "c2bb6e28c0527f2cbe642d44b289ef597f228dc0ac44035c3d5dae837948785c",
       "links": {
         "https://www.statistics.gr/el/international-organizations-cooperation": "Συνεργασία με Διεθνείς Οργανισμούς",
@@ -179,7 +179,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "f6e84d29ecb20b929cf0376120bf695afea439d820014f73fb8acaf0aec840d1",
+      "hash": "8fb81898345d1175ad76f1e0816d921c3bbddf98e3b24abf3ecd46a5a00a5165",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -248,7 +248,7 @@
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
       "ok": true,
-      "hash": "da0184cdf2b23392bcb8e5857a28cdab90098a62088cb84669b48f3215d4a100",
+      "hash": "04140036ff0e23e82307c75bdc477e49f0225e87ab680ced1cf4239ef17134f7",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
@@ -261,11 +261,15 @@
         "https://minfin.gov.gr/kodikopoiisi-forologikis-nomothesias/": "Κωδικοποίηση Φορολογικής – Τελωνειακής Νομοθεσίας",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/programma-stegasi-kai-ergasia/": "Πρόγραμμα «Στέγαση και Εργασία»",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/pagies-rythmiseis-24-doseon-se-eforia-kai-asfalistika-tameia/": "Πάγιες ρυθμίσεις 24 δόσεων σε εφορία και ασφαλιστικά ταμεία",
-        "https://minfin.gov.gr/diakiryxi-v-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-tin-stegasi-tou-tmimatos-epitheorisis-ergasiakon-scheseon-kallitheas-tis-anexartitis-archis-epitheorisis-ergasias/": "Διακήρυξη Β’ Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για την στέγαση του Τμήματος Επιθεώρησης Εργασιακών Σχέσεων Καλλιθέας της Ανεξάρτητης Αρχής Επιθεώρησης Εργασίας",
-        "https://minfin.gov.gr/diakiryxi-1is-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tou-tmimatos-epitheorisis-ergasiakon-scheseon-karditsas/": "Διακήρυξη 1ης Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση του ΤΜΗΜΑΤΟΣ ΕΠΙΘΕΩΡΗΣΗΣ ΕΡΓΑΣΙΑΚΩΝ ΣΧΕΣΕΩΝ ΚΑΡΔΙΤΣΑΣ"
+        "https://minfin.gov.gr/kyriakos-pierrakakis-schedon-800-ekat-evro-epipleon-refstotita-stin-pragmatiki-oikonomia-to-2027-apo-ti-stadiaki-katargisi-tis-prokatavolis-forou-afta-einai-chrimata-pou-boroun-n/": "Κυριάκος Πιερρακάκης: «Σχεδόν 800 εκατ. ευρώ επιπλέον ρευστότητα στην πραγματική οικονομία το 2027 από τη σταδιακή κατάργηση της προκαταβολής φόρου» – «Αυτά είναι χρήματα που μπορούν να γίνουν νέες επενδύσεις, νέες θέσεις εργασίας, καλύτεροι μισθοί»"
       },
       "changed": true,
-      "new_candidates": []
+      "new_candidates": [
+        {
+          "url": "https://minfin.gov.gr/kyriakos-pierrakakis-schedon-800-ekat-evro-epipleon-refstotita-stin-pragmatiki-oikonomia-to-2027-apo-ti-stadiaki-katargisi-tis-prokatavolis-forou-afta-einai-chrimata-pou-boroun-n/",
+          "title": "Κυριάκος Πιερρακάκης: «Σχεδόν 800 εκατ. ευρώ επιπλέον ρευστότητα στην πραγματική οικονομία το 2027 από τη σταδιακή κατάργηση της προκαταβολής φόρου» – «Αυτά είναι χρήματα που μπορούν να γίνουν νέες επενδύσεις, νέες θέσεις εργασίας, καλύτεροι μισθοί»"
+        }
+      ]
     },
     "efka": {
       "name": "e-ΕΦΚΑ",
@@ -280,7 +284,7 @@
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-1": "10 Νοε 2026 Γενικό Έγγραφο Teaser Description Ημερομηνία αναζήτησης των 600 ημερών ή δύο (2) ετών ασφάλισης για τη συνταξιοδότηση λόγω αναπηρίας από κοινή νόσο.",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/ypoboli-aitiseon-anazitisi-dikaiologitikon-gia-tin-aponomi-epikoyrikis": "30 Οκτ 2026 Υποβολή αιτήσεων - Αναζήτηση δικαιολογητικών για την απονομή επικουρικής σύνταξης γήρατος και αναπηρίας. Teaser Description Υποβολή αιτήσεων - Αναζήτηση δικαιολογητικών για την απονομή επικουρικής σύνταξης γήρατος και αναπηρίας"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "gazette": {
@@ -604,6 +608,16 @@
         "aade",
         "finance",
         "efka"
+      ],
+      "failed_checks": [
+        "elstat"
+      ]
+    },
+    {
+      "at": "2026-12-16T17:24:22.740849+00:00",
+      "changed_sources": [
+        "aade",
+        "finance"
       ],
       "failed_checks": [
         "elstat"
