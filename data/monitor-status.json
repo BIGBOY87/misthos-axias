@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T17:24:22.740849+00:00",
+  "checked_at": "2026-12-17T13:25:55.295408+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?lang=EN&geo=EL&lcstruct=D11&s_adj=SCA&unit=I20&nace_r2=B-S&lastTimePeriod=5",
       "ok": true,
-      "hash": "23d650f586810026b655577532944a14ed6499e59add3df2d3e57ad804b30ea4",
+      "hash": "f67369c3f10c0d35920f4afb85777e1cf817741b790cf2f89c7682bd4ce0d1aa",
       "links": {},
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "hotel_cba": {
@@ -65,7 +65,7 @@
       "name": "Υπουργείο · επιχειρησιακές ΣΣΕ 2026",
       "url": "https://ypergasias.gov.gr/epicheirisiakes-sse-etous-2026-a-examino/",
       "ok": true,
-      "hash": "0e9d11a862c40f845c34c592a06c6e84f8f0d626effb13728d228d197aff29b6",
+      "hash": "ced7d975eac69e93c3e96ba38c928e558368505b1dbc76b95a768dc409d52353",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -90,12 +90,18 @@
         "https://ypergasias.gov.gr/apascholisi/stratigiki-dexiotiton-ergatikou-dynamikou/": "Στρατηγική Δεξιοτήτων Εργατικού Δυναμικού",
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές",
         "https://ypergasias.gov.gr/category/sillogikes_rythmiseis_ergasias/": "Συλλογικές Ρυθμίσεις Εργασίας",
+        "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης",
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους",
         "https://ypergasias.gov.gr/ypeka-n-kerameos-sti-vouli-afxisi-kata-924-stis-dilotheises-yperories-se-neous-kladous-tis-psifiakis-kartas-ergasias-ton-oktovrio/": "ΥΠΕΚΑ Ν. Κεραμέως στη Βουλή: Αύξηση κατά 924% στις δηλωθείσες υπερωρίες σε νέους κλάδους της ψηφιακής κάρτας εργασίας τον Οκτώβριο",
         "https://ypergasias.gov.gr/n-kerameos-dyo-opseis-tou-idiou-nomismatos-i-sybliromatiki-syntaxi-kai-i-ependysi-stin-oikonomia/": "Ν. Κεραμέως: «Δύο όψεις του ίδιου νομίσματος» η συμπληρωματική σύνταξη και η επένδυση στην οικονομία"
       },
-      "changed": false,
-      "new_candidates": []
+      "changed": true,
+      "new_candidates": [
+        {
+          "url": "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/",
+          "title": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης"
+        }
+      ]
     },
     "omed": {
       "name": "ΟΜΕΔ · συλλογικές ρυθμίσεις",
@@ -117,9 +123,8 @@
     "elstat": {
       "name": "ΕΛΣΤΑΤ · ημερολόγιο δημοσιεύσεων",
       "url": "https://www.statistics.gr/el/web/guest/calendar",
-      "ok": false,
-      "error": "URLError: <urlopen error timed out>",
-      "hash": "c2bb6e28c0527f2cbe642d44b289ef597f228dc0ac44035c3d5dae837948785c",
+      "ok": true,
+      "hash": "a6846f74461b37a21c88c8ecc1e8e4f0f8db0592f34d1077a10ddfec3c274752",
       "links": {
         "https://www.statistics.gr/el/international-organizations-cooperation": "Συνεργασία με Διεθνείς Οργανισμούς",
         "https://www.statistics.gr/documents/20181/e4ce528e-43f4-19bf-da9d-8eb7a863907d": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
@@ -159,9 +164,11 @@
         "https://www.statistics.gr/documents/20181/853c6e10-3a68-bfea-2ee7-7beacf652b53": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
         "https://www.statistics.gr/documents/20181/6e38dcc9-bd0e-f126-7e74-c8efdaa9ecd7": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
         "https://www.statistics.gr/documents/20181/c924886b-fe1a-02f8-7588-da3244ecb08b": "Έρευνα εργατικού δυναμικού",
-        "https://www.statistics.gr/documents/20181/b92de907-79a9-8f5f-e163-2e1c84481813": "Χορήγηση αδειών κυκλοφορίας οχημάτων"
+        "https://www.statistics.gr/documents/20181/b92de907-79a9-8f5f-e163-2e1c84481813": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
+        "https://www.statistics.gr/documents/20181/3e2c57a3-66ea-a983-1e40-23964d255a78": "Δείκτης μισθολογικού κόστους",
+        "https://www.statistics.gr/documents/20181/ada08576-90bb-ceae-635e-35a4466b0dc6": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "randstad": {
@@ -179,7 +186,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "8fb81898345d1175ad76f1e0816d921c3bbddf98e3b24abf3ecd46a5a00a5165",
+      "hash": "0ec575330560eeccafb925b346634afb87d308185f408a4507191b6d218aa18c",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -210,7 +217,7 @@
       "name": "Υπουργείο Εργασίας",
       "url": "https://ypergasias.gov.gr/",
       "ok": true,
-      "hash": "78a5c0deb1639d9988c813942ae4a8e623559d71a14f0aa8b167bae91e96443e",
+      "hash": "deaa3c4a2d8b5b14ffa49a4bb6119289f1e72a5b11c1eb9763ba21b16c8725f8",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -234,6 +241,7 @@
         "https://ypergasias.gov.gr/apascholisi/ethniki-stratigiki-gia-tis-energitikes-politikes-apascholisis/": "Εθνική Στρατηγική για τις Ενεργητικές Πολιτικές Απασχόλησης",
         "https://ypergasias.gov.gr/apascholisi/stratigiki-dexiotiton-ergatikou-dynamikou/": "Στρατηγική Δεξιοτήτων Εργατικού Δυναμικού",
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές",
+        "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης",
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους",
         "https://ypergasias.gov.gr/ypeka-n-kerameos-sti-vouli-afxisi-kata-924-stis-dilotheises-yperories-se-neous-kladous-tis-psifiakis-kartas-ergasias-ton-oktovrio/": "ΥΠΕΚΑ Ν. Κεραμέως στη Βουλή: Αύξηση κατά 924% στις δηλωθείσες υπερωρίες σε νέους κλάδους της ψηφιακής κάρτας εργασίας τον Οκτώβριο",
         "https://ypergasias.gov.gr/n-kerameos-dyo-opseis-tou-idiou-nomismatos-i-sybliromatiki-syntaxi-kai-i-ependysi-stin-oikonomia/": "Ν. Κεραμέως: «Δύο όψεις του ίδιου νομίσματος» η συμπληρωματική σύνταξη και η επένδυση στην οικονομία",
@@ -241,14 +249,19 @@
         "https://ypergasias.gov.gr/prokiryxi-gia-tin-plirosi-mias-1-theseos-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ananeosis-ap-2/": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΕΩΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ",
         "https://ypergasias.gov.gr/mataiosi-prokiryxis-gia-tin-plirosi-mias-1-thesis-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ana/": "ΜΑΤΑΙΩΣΗ ΠΡΟΚΗΡΥΞΗΣ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ."
       },
-      "changed": false,
-      "new_candidates": []
+      "changed": true,
+      "new_candidates": [
+        {
+          "url": "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/",
+          "title": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης"
+        }
+      ]
     },
     "finance": {
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
       "ok": true,
-      "hash": "04140036ff0e23e82307c75bdc477e49f0225e87ab680ced1cf4239ef17134f7",
+      "hash": "5f7c3cae9689ffaffcec83aee0313fb24ff49c82beaf0a1df212975c5322a414",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
@@ -261,13 +274,13 @@
         "https://minfin.gov.gr/kodikopoiisi-forologikis-nomothesias/": "Κωδικοποίηση Φορολογικής – Τελωνειακής Νομοθεσίας",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/programma-stegasi-kai-ergasia/": "Πρόγραμμα «Στέγαση και Εργασία»",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/pagies-rythmiseis-24-doseon-se-eforia-kai-asfalistika-tameia/": "Πάγιες ρυθμίσεις 24 δόσεων σε εφορία και ασφαλιστικά ταμεία",
-        "https://minfin.gov.gr/kyriakos-pierrakakis-schedon-800-ekat-evro-epipleon-refstotita-stin-pragmatiki-oikonomia-to-2027-apo-ti-stadiaki-katargisi-tis-prokatavolis-forou-afta-einai-chrimata-pou-boroun-n/": "Κυριάκος Πιερρακάκης: «Σχεδόν 800 εκατ. ευρώ επιπλέον ρευστότητα στην πραγματική οικονομία το 2027 από τη σταδιακή κατάργηση της προκαταβολής φόρου» – «Αυτά είναι χρήματα που μπορούν να γίνουν νέες επενδύσεις, νέες θέσεις εργασίας, καλύτεροι μισθοί»"
+        "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-pyrosvestikis-ypiresias-karpenisiou/": "Διακήρυξη μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Πυροσβεστικής Υπηρεσίας Καρπενησίου"
       },
       "changed": true,
       "new_candidates": [
         {
-          "url": "https://minfin.gov.gr/kyriakos-pierrakakis-schedon-800-ekat-evro-epipleon-refstotita-stin-pragmatiki-oikonomia-to-2027-apo-ti-stadiaki-katargisi-tis-prokatavolis-forou-afta-einai-chrimata-pou-boroun-n/",
-          "title": "Κυριάκος Πιερρακάκης: «Σχεδόν 800 εκατ. ευρώ επιπλέον ρευστότητα στην πραγματική οικονομία το 2027 από τη σταδιακή κατάργηση της προκαταβολής φόρου» – «Αυτά είναι χρήματα που μπορούν να γίνουν νέες επενδύσεις, νέες θέσεις εργασίας, καλύτεροι μισθοί»"
+          "url": "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-pyrosvestikis-ypiresias-karpenisiou/",
+          "title": "Διακήρυξη μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Πυροσβεστικής Υπηρεσίας Καρπενησίου"
         }
       ]
     },
@@ -321,7 +334,7 @@
       "name": "Υπουργείο Εργασίας – κατώτατος μισθός",
       "url": "https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/",
       "ok": true,
-      "hash": "2e94984cc2af2c8161c1dc3c9f08410b9f80d9c7fc82e0fddbb4036d3877c538",
+      "hash": "b13d01022f15637347512db2e4f0025b5885aa922cab790de85b0aebe205292e",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -345,12 +358,18 @@
         "https://ypergasias.gov.gr/apascholisi/ethniki-stratigiki-gia-tis-energitikes-politikes-apascholisis/": "Εθνική Στρατηγική για τις Ενεργητικές Πολιτικές Απασχόλησης",
         "https://ypergasias.gov.gr/apascholisi/stratigiki-dexiotiton-ergatikou-dynamikou/": "Στρατηγική Δεξιοτήτων Εργατικού Δυναμικού",
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές",
+        "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης",
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους",
         "https://ypergasias.gov.gr/ypeka-n-kerameos-sti-vouli-afxisi-kata-924-stis-dilotheises-yperories-se-neous-kladous-tis-psifiakis-kartas-ergasias-ton-oktovrio/": "ΥΠΕΚΑ Ν. Κεραμέως στη Βουλή: Αύξηση κατά 924% στις δηλωθείσες υπερωρίες σε νέους κλάδους της ψηφιακής κάρτας εργασίας τον Οκτώβριο",
         "https://ypergasias.gov.gr/n-kerameos-dyo-opseis-tou-idiou-nomismatos-i-sybliromatiki-syntaxi-kai-i-ependysi-stin-oikonomia/": "Ν. Κεραμέως: «Δύο όψεις του ίδιου νομίσματος» η συμπληρωματική σύνταξη και η επένδυση στην οικονομία"
       },
-      "changed": false,
-      "new_candidates": []
+      "changed": true,
+      "new_candidates": [
+        {
+          "url": "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/",
+          "title": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης"
+        }
+      ]
     },
     "efka_rules": {
       "name": "e-ΕΦΚΑ – εγκύκλιος 4/2026",
@@ -406,6 +425,7 @@
     "elstat",
     "finance",
     "labour",
+    "lci",
     "minimum",
     "omed",
     "tax_rules"
@@ -622,6 +642,19 @@
       "failed_checks": [
         "elstat"
       ]
+    },
+    {
+      "at": "2026-12-17T13:25:55.295408+00:00",
+      "changed_sources": [
+        "lci",
+        "business_cba_2026",
+        "elstat",
+        "aade",
+        "labour",
+        "finance",
+        "minimum"
+      ],
+      "failed_checks": []
     }
   ],
   "note": "Detection only; not legal interpretation or approval."
