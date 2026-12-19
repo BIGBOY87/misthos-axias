@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T12:59:41.407722+00:00",
+  "checked_at": "2026-12-19T12:29:48.925603+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -32,8 +32,7 @@
     "cba_registry": {
       "name": "Υπουργείο · μητρώο ΣΣΕ",
       "url": "https://ypergasias.gov.gr/syllogikes-rythmiseis-ergasias/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
+      "ok": true,
       "hash": "4ae01240ef669c1856dc02f99fad31c1e573ca0fa5f7a907bc3b52c7cd3a3a51",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
@@ -65,9 +64,8 @@
     "business_cba_2026": {
       "name": "Υπουργείο · επιχειρησιακές ΣΣΕ 2026",
       "url": "https://ypergasias.gov.gr/epicheirisiakes-sse-etous-2026-a-examino/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
-      "hash": "ced7d975eac69e93c3e96ba38c928e558368505b1dbc76b95a768dc409d52353",
+      "ok": true,
+      "hash": "96acc1f66fa5a52be4ca55ce3f6f017d02011b6cd479abcf69b44f2ac4cd7db6",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -94,17 +92,16 @@
         "https://ypergasias.gov.gr/category/sillogikes_rythmiseis_ergasias/": "Συλλογικές Ρυθμίσεις Εργασίας",
         "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης",
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους",
-        "https://ypergasias.gov.gr/ypeka-n-kerameos-sti-vouli-afxisi-kata-924-stis-dilotheises-yperories-se-neous-kladous-tis-psifiakis-kartas-ergasias-ton-oktovrio/": "ΥΠΕΚΑ Ν. Κεραμέως στη Βουλή: Αύξηση κατά 924% στις δηλωθείσες υπερωρίες σε νέους κλάδους της ψηφιακής κάρτας εργασίας τον Οκτώβριο",
-        "https://ypergasias.gov.gr/n-kerameos-dyo-opseis-tou-idiou-nomismatos-i-sybliromatiki-syntaxi-kai-i-ependysi-stin-oikonomia/": "Ν. Κεραμέως: «Δύο όψεις του ίδιου νομίσματος» η συμπληρωματική σύνταξη και η επένδυση στην οικονομία"
+        "https://ypergasias.gov.gr/ypeka-n-kerameos-sti-vouli-afxisi-kata-924-stis-dilotheises-yperories-se-neous-kladous-tis-psifiakis-kartas-ergasias-ton-oktovrio/": "ΥΠΕΚΑ Ν. Κεραμέως στη Βουλή: Αύξηση κατά 924% στις δηλωθείσες υπερωρίες σε νέους κλάδους της ψηφιακής κάρτας εργασίας τον Οκτώβριο"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "omed": {
       "name": "ΟΜΕΔ · συλλογικές ρυθμίσεις",
       "url": "https://www.omed.gr/el",
       "ok": true,
-      "hash": "475feb9471791554e011057d14e312bcfaf3fb5c758c0f33ee89d4b9277daa9e",
+      "hash": "ae959573adf72e29dc42949b82212ee689acee63db333411f4a87d52a755699c",
       "links": {
         "https://www.omed.gr/el/content/%CE%B7-%CE%AD%CE%BD%CE%BD%CE%BF%CE%B9%CE%B1-%CF%84%CE%B7%CF%82-%CE%BC%CE%B5%CF%83%CE%BF%CE%BB%CE%AC%CE%B2%CE%B7%CF%83%CE%B7%CF%82-%CF%83%CF%84%CE%BF-%CF%80%CE%BB%CE%B1%CE%AF%CF%83%CE%B9%CE%BF-%CF%84%CE%BF%CF%85-%CE%BF%CE%BC%CE%B5%CE%B4": "Καθορισμός όρων αμοιβής και εργασίας",
         "https://www.omed.gr/el/content/%CE%B4%CE%B9%CE%B5%CF%85%CE%B8%CE%AD%CF%84%CE%B7%CF%83%CE%B7-%CF%84%CE%BF%CF%85-%CF%87%CF%81%CF%8C%CE%BD%CE%BF%CF%85-%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%CF%82": "Διευθέτηση χρόνου εργασίας",
@@ -114,14 +111,14 @@
         "https://www.omed.gr/el/taxonomy/term/15": "συλλογικές διαπραγματεύσεις",
         "https://www.omed.gr/syllogikes-rythmiseis": "Συλλογικές Ρυθμίσεις & Κωδικοποιήσεις"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "elstat": {
       "name": "ΕΛΣΤΑΤ · ημερολόγιο δημοσιεύσεων",
       "url": "https://www.statistics.gr/el/web/guest/calendar",
       "ok": true,
-      "hash": "a6846f74461b37a21c88c8ecc1e8e4f0f8db0592f34d1077a10ddfec3c274752",
+      "hash": "18be4b57517f33056055355650f4dc0e6ee98716fa81c222340fcda1a67ddb16",
       "links": {
         "https://www.statistics.gr/el/international-organizations-cooperation": "Συνεργασία με Διεθνείς Οργανισμούς",
         "https://www.statistics.gr/documents/20181/e4ce528e-43f4-19bf-da9d-8eb7a863907d": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
@@ -165,7 +162,7 @@
         "https://www.statistics.gr/documents/20181/3e2c57a3-66ea-a983-1e40-23964d255a78": "Δείκτης μισθολογικού κόστους",
         "https://www.statistics.gr/documents/20181/ada08576-90bb-ceae-635e-35a4466b0dc6": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "randstad": {
@@ -183,7 +180,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "a953a8d18b2b32a7d27e2fd07e96c4056f02dc7cd892f970428f64891f19db69",
+      "hash": "e1b934330c3ae0f91c8059c34d7a91d3e27c301f85d1737c81eeaa259f3d5858",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -213,9 +210,8 @@
     "labour": {
       "name": "Υπουργείο Εργασίας",
       "url": "https://ypergasias.gov.gr/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
-      "hash": "deaa3c4a2d8b5b14ffa49a4bb6119289f1e72a5b11c1eb9763ba21b16c8725f8",
+      "ok": true,
+      "hash": "11e8faee6a174dc91e4545121bf293acb34b647777d12b57b5eda074f6ad8960",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -247,15 +243,14 @@
         "https://ypergasias.gov.gr/prokiryxi-gia-tin-plirosi-mias-1-theseos-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ananeosis-ap-2/": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΕΩΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ",
         "https://ypergasias.gov.gr/mataiosi-prokiryxis-gia-tin-plirosi-mias-1-thesis-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ana/": "ΜΑΤΑΙΩΣΗ ΠΡΟΚΗΡΥΞΗΣ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ."
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "finance": {
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
-      "hash": "5f7c3cae9689ffaffcec83aee0313fb24ff49c82beaf0a1df212975c5322a414",
+      "ok": true,
+      "hash": "e10dd0808b3a879554658669f42bf43a9119710df93634582e899f74efd8cc37",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
@@ -268,9 +263,10 @@
         "https://minfin.gov.gr/kodikopoiisi-forologikis-nomothesias/": "Κωδικοποίηση Φορολογικής – Τελωνειακής Νομοθεσίας",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/programma-stegasi-kai-ergasia/": "Πρόγραμμα «Στέγαση και Εργασία»",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/pagies-rythmiseis-24-doseon-se-eforia-kai-asfalistika-tameia/": "Πάγιες ρυθμίσεις 24 δόσεων σε εφορία και ασφαλιστικά ταμεία",
+        "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-dioikisis-pyrosvestikon-ypiresion-nomou-di-p-y-n-lasithiou/": "Διακήρυξη Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Διοίκησης Πυροσβεστικών Υπηρεσιών Νομού (ΔΙ.Π.Υ.Ν.) Λασιθίου",
         "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-pyrosvestikis-ypiresias-karpenisiou/": "Διακήρυξη μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Πυροσβεστικής Υπηρεσίας Καρπενησίου"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "efka": {
@@ -286,13 +282,8 @@
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/ekdosi-apofaseon-aponomis-epikoyrikis-syntaxis-e-efka": "10 Νοε 2026 Έκδοση Αποφάσεων Απονομής Επικουρικής Σύνταξης e-EΦΚΑ Teaser Description Έκδοση Αποφάσεων Απονομής Επικουρικής Σύνταξης e-EΦΚΑ",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-1": "10 Νοε 2026 Γενικό Έγγραφο Teaser Description Ημερομηνία αναζήτησης των 600 ημερών ή δύο (2) ετών ασφάλισης για τη συνταξιοδότηση λόγω αναπηρίας από κοινή νόσο."
       },
-      "changed": true,
-      "new_candidates": [
-        {
-          "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-262026",
-          "title": "17 Δεκ 2026 Εγκύκλιος 26/2026 Teaser Description Αναπροσαρμογή, από 01.01.2027, των ορίων των ημερήσιων μισθών και των τεκμαρτών ημερομισθίων των ασφαλιστικών κλάσεων."
-        }
-      ]
+      "changed": false,
+      "new_candidates": []
     },
     "gazette": {
       "name": "Εθνικό Τυπογραφείο",
@@ -306,8 +297,7 @@
     "tax_rules": {
       "name": "ΥΠΕΘΟΟ – φορολογικός οδηγός",
       "url": "https://minfin.gov.gr/forologiki-politiki/forologikos-odigos/forologia-eisodimatos/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
+      "ok": true,
       "hash": "95b72c9d850156fb3b2652a5857a7bd2d4bfbcb1c9985f6cce67f75e22cb27b7",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
@@ -328,9 +318,8 @@
     "minimum": {
       "name": "Υπουργείο Εργασίας – κατώτατος μισθός",
       "url": "https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/",
-      "ok": false,
-      "error": "ValueError: Insufficient page content",
-      "hash": "b13d01022f15637347512db2e4f0025b5885aa922cab790de85b0aebe205292e",
+      "ok": true,
+      "hash": "b4ef1c8349215b15967d55ec092505c125fb4382b6ce1e17c972e8cb5426f2bd",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -356,10 +345,9 @@
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές",
         "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης",
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους",
-        "https://ypergasias.gov.gr/ypeka-n-kerameos-sti-vouli-afxisi-kata-924-stis-dilotheises-yperories-se-neous-kladous-tis-psifiakis-kartas-ergasias-ton-oktovrio/": "ΥΠΕΚΑ Ν. Κεραμέως στη Βουλή: Αύξηση κατά 924% στις δηλωθείσες υπερωρίες σε νέους κλάδους της ψηφιακής κάρτας εργασίας τον Οκτώβριο",
-        "https://ypergasias.gov.gr/n-kerameos-dyo-opseis-tou-idiou-nomismatos-i-sybliromatiki-syntaxi-kai-i-ependysi-stin-oikonomia/": "Ν. Κεραμέως: «Δύο όψεις του ίδιου νομίσματος» η συμπληρωματική σύνταξη και η επένδυση στην οικονομία"
+        "https://ypergasias.gov.gr/ypeka-n-kerameos-sti-vouli-afxisi-kata-924-stis-dilotheises-yperories-se-neous-kladous-tis-psifiakis-kartas-ergasias-ton-oktovrio/": "ΥΠΕΚΑ Ν. Κεραμέως στη Βουλή: Αύξηση κατά 924% στις δηλωθείσες υπερωρίες σε νέους κλάδους της ψηφιακής κάρτας εργασίας τον Οκτώβριο"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "efka_rules": {
@@ -392,9 +380,8 @@
       "url": "https://bigboy87.github.io/misthos-axias/data/esco-occupations.json"
     },
     "workable": {
-      "ok": false,
-      "url": "https://apply.workable.com/api/v1/widget/accounts/nepa-economic-consulting?details=true",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "url": "https://apply.workable.com/api/v1/widget/accounts/nepa-economic-consulting?details=true"
     },
     "greenhouse": {
       "ok": true,
@@ -663,6 +650,19 @@
         "minimum",
         "workable"
       ]
+    },
+    {
+      "at": "2026-12-19T12:29:48.925603+00:00",
+      "changed_sources": [
+        "business_cba_2026",
+        "omed",
+        "elstat",
+        "aade",
+        "labour",
+        "finance",
+        "minimum"
+      ],
+      "failed_checks": []
     }
   ],
   "note": "Detection only; not legal interpretation or approval."
