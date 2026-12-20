@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T12:29:48.925603+00:00",
+  "checked_at": "2026-12-20T12:36:30.931373+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -94,7 +94,7 @@
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους",
         "https://ypergasias.gov.gr/ypeka-n-kerameos-sti-vouli-afxisi-kata-924-stis-dilotheises-yperories-se-neous-kladous-tis-psifiakis-kartas-ergasias-ton-oktovrio/": "ΥΠΕΚΑ Ν. Κεραμέως στη Βουλή: Αύξηση κατά 924% στις δηλωθείσες υπερωρίες σε νέους κλάδους της ψηφιακής κάρτας εργασίας τον Οκτώβριο"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "omed": {
@@ -111,7 +111,7 @@
         "https://www.omed.gr/el/taxonomy/term/15": "συλλογικές διαπραγματεύσεις",
         "https://www.omed.gr/syllogikes-rythmiseis": "Συλλογικές Ρυθμίσεις & Κωδικοποιήσεις"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "elstat": {
@@ -162,7 +162,7 @@
         "https://www.statistics.gr/documents/20181/3e2c57a3-66ea-a983-1e40-23964d255a78": "Δείκτης μισθολογικού κόστους",
         "https://www.statistics.gr/documents/20181/ada08576-90bb-ceae-635e-35a4466b0dc6": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "randstad": {
@@ -204,7 +204,7 @@
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-10122026": "Δελτίο Τύπου 10/12/2026 Ενισχύεται η συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος",
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-08122026": "Δελτίο Τύπου 08/12/2026 Φορολογία ακινήτων και διαδικασίες επαναπατρισμού στο επίκεντρο της συνάντησης της ΑΑΔΕ με την ομογένεια της Νέας Υόρκης"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "labour": {
@@ -243,7 +243,7 @@
         "https://ypergasias.gov.gr/prokiryxi-gia-tin-plirosi-mias-1-theseos-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ananeosis-ap-2/": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΕΩΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ",
         "https://ypergasias.gov.gr/mataiosi-prokiryxis-gia-tin-plirosi-mias-1-thesis-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ana/": "ΜΑΤΑΙΩΣΗ ΠΡΟΚΗΡΥΞΗΣ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ."
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "finance": {
@@ -266,7 +266,7 @@
         "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-dioikisis-pyrosvestikon-ypiresion-nomou-di-p-y-n-lasithiou/": "Διακήρυξη Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Διοίκησης Πυροσβεστικών Υπηρεσιών Νομού (ΔΙ.Π.Υ.Ν.) Λασιθίου",
         "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-pyrosvestikis-ypiresias-karpenisiou/": "Διακήρυξη μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Πυροσβεστικής Υπηρεσίας Καρπενησίου"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "efka": {
@@ -347,7 +347,7 @@
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους",
         "https://ypergasias.gov.gr/ypeka-n-kerameos-sti-vouli-afxisi-kata-924-stis-dilotheises-yperories-se-neous-kladous-tis-psifiakis-kartas-ergasias-ton-oktovrio/": "ΥΠΕΚΑ Ν. Κεραμέως στη Βουλή: Αύξηση κατά 924% στις δηλωθείσες υπερωρίες σε νέους κλάδους της ψηφιακής κάρτας εργασίας τον Οκτώβριο"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "efka_rules": {
