@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T12:36:30.931373+00:00",
+  "checked_at": "2026-12-21T15:45:30.624863+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -65,7 +65,7 @@
       "name": "Υπουργείο · επιχειρησιακές ΣΣΕ 2026",
       "url": "https://ypergasias.gov.gr/epicheirisiakes-sse-etous-2026-a-examino/",
       "ok": true,
-      "hash": "96acc1f66fa5a52be4ca55ce3f6f017d02011b6cd479abcf69b44f2ac4cd7db6",
+      "hash": "9aae8370ba6b0ed578a38d6313918f14fa1a964acb61b4a9a064d4b4dc1d8c0f",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -94,7 +94,7 @@
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους",
         "https://ypergasias.gov.gr/ypeka-n-kerameos-sti-vouli-afxisi-kata-924-stis-dilotheises-yperories-se-neous-kladous-tis-psifiakis-kartas-ergasias-ton-oktovrio/": "ΥΠΕΚΑ Ν. Κεραμέως στη Βουλή: Αύξηση κατά 924% στις δηλωθείσες υπερωρίες σε νέους κλάδους της ψηφιακής κάρτας εργασίας τον Οκτώβριο"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "omed": {
@@ -160,10 +160,16 @@
         "https://www.statistics.gr/documents/20181/c924886b-fe1a-02f8-7588-da3244ecb08b": "Έρευνα εργατικού δυναμικού",
         "https://www.statistics.gr/documents/20181/b92de907-79a9-8f5f-e163-2e1c84481813": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
         "https://www.statistics.gr/documents/20181/3e2c57a3-66ea-a983-1e40-23964d255a78": "Δείκτης μισθολογικού κόστους",
-        "https://www.statistics.gr/documents/20181/ada08576-90bb-ceae-635e-35a4466b0dc6": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών"
+        "https://www.statistics.gr/documents/20181/ada08576-90bb-ceae-635e-35a4466b0dc6": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών",
+        "https://www.statistics.gr/documents/20181/bc6cab98-c18e-65c5-577b-0dd5b9140754": "Δημογραφικά και κοινωνικά χαρακτηριστικά των αυτοαπασχολούμενων"
       },
       "changed": false,
-      "new_candidates": []
+      "new_candidates": [
+        {
+          "url": "https://www.statistics.gr/documents/20181/bc6cab98-c18e-65c5-577b-0dd5b9140754",
+          "title": "Δημογραφικά και κοινωνικά χαρακτηριστικά των αυτοαπασχολούμενων"
+        }
+      ]
     },
     "randstad": {
       "name": "Randstad HR Trends",
@@ -180,7 +186,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "e1b934330c3ae0f91c8059c34d7a91d3e27c301f85d1737c81eeaa259f3d5858",
+      "hash": "9edb9a5d12cec3e0ee8fbe978ea2801e01f2b44ce62456fbc02af022ef13e27e",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -204,14 +210,14 @@
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-10122026": "Δελτίο Τύπου 10/12/2026 Ενισχύεται η συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος",
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-08122026": "Δελτίο Τύπου 08/12/2026 Φορολογία ακινήτων και διαδικασίες επαναπατρισμού στο επίκεντρο της συνάντησης της ΑΑΔΕ με την ομογένεια της Νέας Υόρκης"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "labour": {
       "name": "Υπουργείο Εργασίας",
       "url": "https://ypergasias.gov.gr/",
       "ok": true,
-      "hash": "11e8faee6a174dc91e4545121bf293acb34b647777d12b57b5eda074f6ad8960",
+      "hash": "d1c81a3df515ffe8c3c2da0321d57888222df79c046a71e98e0e99ca7c85c111",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -238,19 +244,18 @@
         "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης",
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους",
         "https://ypergasias.gov.gr/ypeka-n-kerameos-sti-vouli-afxisi-kata-924-stis-dilotheises-yperories-se-neous-kladous-tis-psifiakis-kartas-ergasias-ton-oktovrio/": "ΥΠΕΚΑ Ν. Κεραμέως στη Βουλή: Αύξηση κατά 924% στις δηλωθείσες υπερωρίες σε νέους κλάδους της ψηφιακής κάρτας εργασίας τον Οκτώβριο",
-        "https://ypergasias.gov.gr/n-kerameos-dyo-opseis-tou-idiou-nomismatos-i-sybliromatiki-syntaxi-kai-i-ependysi-stin-oikonomia/": "Ν. Κεραμέως: «Δύο όψεις του ίδιου νομίσματος» η συμπληρωματική σύνταξη και η επένδυση στην οικονομία",
         "https://ypergasias.gov.gr/prosklisi-gia-symmetochi-se-prokatarktiki-diavoulefsi-gia-to-fysiko-kai-oikonomiko-antikeimeno-tis-parochis-ypiresion-gia-dekatreis-13-theseis-fylaxis-apo-01-05-2028-eos-30-04-2030-sta-ktiria-opou/": "Πρόσκληση για συμμετοχή σε προκαταρκτική διαβούλευση για το φυσικό και οικονομικό αντικείμενο της παροχής υπηρεσιών για δεκατρείς [13] θέσεις φύλαξης από 01-05-2028 έως 30-04-2030, στα κτήρια, όπου στεγάζονται οι υπηρεσίες του Υπουργείου Εργασίας και Κοινωνικής Ασφάλισης",
         "https://ypergasias.gov.gr/prokiryxi-gia-tin-plirosi-mias-1-theseos-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ananeosis-ap-2/": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΕΩΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ",
         "https://ypergasias.gov.gr/mataiosi-prokiryxis-gia-tin-plirosi-mias-1-thesis-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ana/": "ΜΑΤΑΙΩΣΗ ΠΡΟΚΗΡΥΞΗΣ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ."
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "finance": {
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
       "ok": true,
-      "hash": "e10dd0808b3a879554658669f42bf43a9119710df93634582e899f74efd8cc37",
+      "hash": "f69e998734e2eddbe3730b4f665bb3cd9b7abb6a4753121320eab03058ae4978",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
@@ -263,26 +268,39 @@
         "https://minfin.gov.gr/kodikopoiisi-forologikis-nomothesias/": "Κωδικοποίηση Φορολογικής – Τελωνειακής Νομοθεσίας",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/programma-stegasi-kai-ergasia/": "Πρόγραμμα «Στέγαση και Εργασία»",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/pagies-rythmiseis-24-doseon-se-eforia-kai-asfalistika-tameia/": "Πάγιες ρυθμίσεις 24 δόσεων σε εφορία και ασφαλιστικά ταμεία",
-        "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-dioikisis-pyrosvestikon-ypiresion-nomou-di-p-y-n-lasithiou/": "Διακήρυξη Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Διοίκησης Πυροσβεστικών Υπηρεσιών Νομού (ΔΙ.Π.Υ.Ν.) Λασιθίου",
-        "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-pyrosvestikis-ypiresias-karpenisiou/": "Διακήρυξη μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Πυροσβεστικής Υπηρεσίας Καρπενησίου"
+        "https://minfin.gov.gr/diakiryxi-g-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-d-nsis-dason-arkadias/": "Διακήρυξη Γ’ επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Δ/νσης Δασών Αρκαδίας.",
+        "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-oikimatos-gia-ti-stegasi-tou-dasonomeiou-tropaion/": "Διακήρυξη μειοδοτικής δημοπρασίας μίσθωσης οικήματος για τη στέγαση του Δασονομείου Τροπαίων",
+        "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-meiodotikis-dimoprasias-misthosis-oikimatos-gia-ti-stegasi-tis-perifereiakis-ypiresias-tripolis-tis-ethnikis-archis-diafaneias/": "Διακήρυξη Α’ επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης οικήματος για τη στέγαση της Περιφερειακής Υπηρεσίας Τρίπολης της Εθνικής Αρχής Διαφάνειας"
       },
-      "changed": false,
-      "new_candidates": []
+      "changed": true,
+      "new_candidates": [
+        {
+          "url": "https://minfin.gov.gr/diakiryxi-g-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-d-nsis-dason-arkadias/",
+          "title": "Διακήρυξη Γ’ επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Δ/νσης Δασών Αρκαδίας."
+        },
+        {
+          "url": "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-oikimatos-gia-ti-stegasi-tou-dasonomeiou-tropaion/",
+          "title": "Διακήρυξη μειοδοτικής δημοπρασίας μίσθωσης οικήματος για τη στέγαση του Δασονομείου Τροπαίων"
+        },
+        {
+          "url": "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-meiodotikis-dimoprasias-misthosis-oikimatos-gia-ti-stegasi-tis-perifereiakis-ypiresias-tripolis-tis-ethnikis-archis-diafaneias/",
+          "title": "Διακήρυξη Α’ επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης οικήματος για τη στέγαση της Περιφερειακής Υπηρεσίας Τρίπολης της Εθνικής Αρχής Διαφάνειας"
+        }
+      ]
     },
     "efka": {
       "name": "e-ΕΦΚΑ",
       "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha",
       "ok": true,
-      "hash": "8102c9978ebdb468b6c87454a80f2584a54f583b98fff574af58562e9b341623",
+      "hash": "6036967acd8633c2f0b04995bffe125cf5e26447e89e53c2cad7bbd353ecc6ae",
       "links": {
         "https://www.e-efka.gov.gr/el/kentro-eispraxes-asphalistikon-opheilon-keao": "Κέντρο Είσπραξης Ασφαλιστικών Οφειλών (K.E.A.O.)",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-262026": "17 Δεκ 2026 Εγκύκλιος 26/2026 Teaser Description Αναπροσαρμογή, από 01.01.2027, των ορίων των ημερήσιων μισθών και των τεκμαρτών ημερομισθίων των ασφαλιστικών κλάσεων.",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-3": "09 Δεκ 2026 Γενικό Έγγραφο Teaser Description Παράταση της αναπροσαρμογής των ποσών των ασφαλιστικών κατηγοριών Μη Μισθωτών (Ελ. Επαγγελματιών, Αυτοαπασχολούμενων και Αγροτών) βάσει της ετήσιας μεταβολής του Δείκτη Τιμών Καταναλωτή – Τροποποίηση άρθρου 38 του Ν.5167/2024",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-2": "25 Νοε 2026 Γενικό Έγγραφο Teaser Description Αναστολή και ρύθμιση ασφαλιστικών εισφορών για πληγέντες από τις πλημμύρες που εκδηλώθηκαν την 15η Αυγούστου 2026 σε περιοχές του Δήμου Ανατολικής Μάνης της Περιφερειακής Ενότητας Λακωνίας",
-        "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/ekdosi-apofaseon-aponomis-epikoyrikis-syntaxis-e-efka": "10 Νοε 2026 Έκδοση Αποφάσεων Απονομής Επικουρικής Σύνταξης e-EΦΚΑ Teaser Description Έκδοση Αποφάσεων Απονομής Επικουρικής Σύνταξης e-EΦΚΑ",
-        "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-1": "10 Νοε 2026 Γενικό Έγγραφο Teaser Description Ημερομηνία αναζήτησης των 600 ημερών ή δύο (2) ετών ασφάλισης για τη συνταξιοδότηση λόγω αναπηρίας από κοινή νόσο."
+        "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/ekdosi-apofaseon-aponomis-epikoyrikis-syntaxis-e-efka": "10 Νοε 2026 Έκδοση Αποφάσεων Απονομής Επικουρικής Σύνταξης e-EΦΚΑ Teaser Description Έκδοση Αποφάσεων Απονομής Επικουρικής Σύνταξης e-EΦΚΑ"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "gazette": {
@@ -319,7 +337,7 @@
       "name": "Υπουργείο Εργασίας – κατώτατος μισθός",
       "url": "https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/",
       "ok": true,
-      "hash": "b4ef1c8349215b15967d55ec092505c125fb4382b6ce1e17c972e8cb5426f2bd",
+      "hash": "8999f2ed9d501412da6a495e1c434f86b9aa04830d89745c31f84f04069d7d9d",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -347,7 +365,7 @@
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους",
         "https://ypergasias.gov.gr/ypeka-n-kerameos-sti-vouli-afxisi-kata-924-stis-dilotheises-yperories-se-neous-kladous-tis-psifiakis-kartas-ergasias-ton-oktovrio/": "ΥΠΕΚΑ Ν. Κεραμέως στη Βουλή: Αύξηση κατά 924% στις δηλωθείσες υπερωρίες σε νέους κλάδους της ψηφιακής κάρτας εργασίας τον Οκτώβριο"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "efka_rules": {
@@ -660,6 +678,18 @@
         "aade",
         "labour",
         "finance",
+        "minimum"
+      ],
+      "failed_checks": []
+    },
+    {
+      "at": "2026-12-21T15:45:30.624863+00:00",
+      "changed_sources": [
+        "business_cba_2026",
+        "aade",
+        "labour",
+        "finance",
+        "efka",
         "minimum"
       ],
       "failed_checks": []
