@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T14:19:47.799624+00:00",
+  "checked_at": "2026-12-23T14:00:28.300449+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -58,7 +58,7 @@
         "https://ypergasias.gov.gr/apascholisi/stratigiki-dexiotiton-ergatikou-dynamikou/": "Στρατηγική Δεξιοτήτων Εργατικού Δυναμικού",
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "business_cba_2026": {
@@ -118,7 +118,7 @@
       "name": "ΕΛΣΤΑΤ · ημερολόγιο δημοσιεύσεων",
       "url": "https://www.statistics.gr/el/web/guest/calendar",
       "ok": true,
-      "hash": "18be4b57517f33056055355650f4dc0e6ee98716fa81c222340fcda1a67ddb16",
+      "hash": "90fea25a8bfb6cac21c90ca7d626e83af2a6baaae80fea51429b4760f3494f80",
       "links": {
         "https://www.statistics.gr/el/international-organizations-cooperation": "Συνεργασία με Διεθνείς Οργανισμούς",
         "https://www.statistics.gr/documents/20181/e4ce528e-43f4-19bf-da9d-8eb7a863907d": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
@@ -163,7 +163,7 @@
         "https://www.statistics.gr/documents/20181/ada08576-90bb-ceae-635e-35a4466b0dc6": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών",
         "https://www.statistics.gr/documents/20181/bc6cab98-c18e-65c5-577b-0dd5b9140754": "Δημογραφικά και κοινωνικά χαρακτηριστικά των αυτοαπασχολούμενων"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "randstad": {
@@ -181,7 +181,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "7258d94f27800f0e8f1acc9f3ec13f36e93f070ec3362327ac987891e66752b5",
+      "hash": "157a7ae4541ef2d3a0d8a9e3a767e3a86dfd2f24f3b4b1f4d95e7b13e9b5353c",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -249,7 +249,7 @@
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
       "ok": true,
-      "hash": "607b6f6e8c6ffcf6bc760195b88330b87dd2f96b7cce15f7710675eac17ba939",
+      "hash": "8709b1b91340486db7568ffb626172e4ebaea32667177cccfe62b2e210ec6941",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
@@ -262,12 +262,16 @@
         "https://minfin.gov.gr/kodikopoiisi-forologikis-nomothesias/": "Κωδικοποίηση Φορολογικής – Τελωνειακής Νομοθεσίας",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/programma-stegasi-kai-ergasia/": "Πρόγραμμα «Στέγαση και Εργασία»",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/pagies-rythmiseis-24-doseon-se-eforia-kai-asfalistika-tameia/": "Πάγιες ρυθμίσεις 24 δόσεων σε εφορία και ασφαλιστικά ταμεία",
-        "https://minfin.gov.gr/diakiryxi-g-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-d-nsis-dason-arkadias/": "Διακήρυξη Γ’ επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Δ/νσης Δασών Αρκαδίας.",
-        "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-oikimatos-gia-ti-stegasi-tou-dasonomeiou-tropaion/": "Διακήρυξη μειοδοτικής δημοπρασίας μίσθωσης οικήματος για τη στέγαση του Δασονομείου Τροπαίων",
-        "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-meiodotikis-dimoprasias-misthosis-oikimatos-gia-ti-stegasi-tis-perifereiakis-ypiresias-tripolis-tis-ethnikis-archis-diafaneias/": "Διακήρυξη Α’ επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης οικήματος για τη στέγαση της Περιφερειακής Υπηρεσίας Τρίπολης της Εθνικής Αρχής Διαφάνειας"
+        "https://minfin.gov.gr/diakiryxi-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tou-a-t-messinis/": "Διακήρυξη δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του Α.Τ. Μεσσήνης",
+        "https://minfin.gov.gr/diakiryxi-g-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-d-nsis-dason-arkadias/": "Διακήρυξη Γ’ επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Δ/νσης Δασών Αρκαδίας."
       },
       "changed": true,
-      "new_candidates": []
+      "new_candidates": [
+        {
+          "url": "https://minfin.gov.gr/diakiryxi-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tou-a-t-messinis/",
+          "title": "Διακήρυξη δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του Α.Τ. Μεσσήνης"
+        }
+      ]
     },
     "efka": {
       "name": "e-ΕΦΚΑ",
@@ -280,7 +284,7 @@
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-3": "09 Δεκ 2026 Γενικό Έγγραφο Teaser Description Παράταση της αναπροσαρμογής των ποσών των ασφαλιστικών κατηγοριών Μη Μισθωτών (Ελ. Επαγγελματιών, Αυτοαπασχολούμενων και Αγροτών) βάσει της ετήσιας μεταβολής του Δείκτη Τιμών Καταναλωτή – Τροποποίηση άρθρου 38 του Ν.5167/2024",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-2": "25 Νοε 2026 Γενικό Έγγραφο Teaser Description Αναστολή και ρύθμιση ασφαλιστικών εισφορών για πληγέντες από τις πλημμύρες που εκδηλώθηκαν την 15η Αυγούστου 2026 σε περιοχές του Δήμου Ανατολικής Μάνης της Περιφερειακής Ενότητας Λακωνίας"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "gazette": {
@@ -682,6 +686,15 @@
         "aade",
         "finance",
         "efka"
+      ],
+      "failed_checks": []
+    },
+    {
+      "at": "2026-12-23T14:00:28.300449+00:00",
+      "changed_sources": [
+        "elstat",
+        "aade",
+        "finance"
       ],
       "failed_checks": []
     }
