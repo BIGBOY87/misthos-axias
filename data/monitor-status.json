@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T14:00:28.300449+00:00",
+  "checked_at": "2026-12-24T14:03:50.748962+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -101,7 +101,7 @@
       "name": "ΟΜΕΔ · συλλογικές ρυθμίσεις",
       "url": "https://www.omed.gr/el",
       "ok": true,
-      "hash": "ae959573adf72e29dc42949b82212ee689acee63db333411f4a87d52a755699c",
+      "hash": "58e21480335eacc937a79a4b3bded385662e3a336c298b78ad7f765ec2b53845",
       "links": {
         "https://www.omed.gr/el/content/%CE%B7-%CE%AD%CE%BD%CE%BD%CE%BF%CE%B9%CE%B1-%CF%84%CE%B7%CF%82-%CE%BC%CE%B5%CF%83%CE%BF%CE%BB%CE%AC%CE%B2%CE%B7%CF%83%CE%B7%CF%82-%CF%83%CF%84%CE%BF-%CF%80%CE%BB%CE%B1%CE%AF%CF%83%CE%B9%CE%BF-%CF%84%CE%BF%CF%85-%CE%BF%CE%BC%CE%B5%CE%B4": "Καθορισμός όρων αμοιβής και εργασίας",
         "https://www.omed.gr/el/content/%CE%B4%CE%B9%CE%B5%CF%85%CE%B8%CE%AD%CF%84%CE%B7%CF%83%CE%B7-%CF%84%CE%BF%CF%85-%CF%87%CF%81%CF%8C%CE%BD%CE%BF%CF%85-%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%CF%82": "Διευθέτηση χρόνου εργασίας",
@@ -111,7 +111,7 @@
         "https://www.omed.gr/el/taxonomy/term/15": "συλλογικές διαπραγματεύσεις",
         "https://www.omed.gr/syllogikes-rythmiseis": "Συλλογικές Ρυθμίσεις & Κωδικοποιήσεις"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "elstat": {
@@ -163,7 +163,7 @@
         "https://www.statistics.gr/documents/20181/ada08576-90bb-ceae-635e-35a4466b0dc6": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών",
         "https://www.statistics.gr/documents/20181/bc6cab98-c18e-65c5-577b-0dd5b9140754": "Δημογραφικά και κοινωνικά χαρακτηριστικά των αυτοαπασχολούμενων"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "randstad": {
@@ -181,7 +181,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "157a7ae4541ef2d3a0d8a9e3a767e3a86dfd2f24f3b4b1f4d95e7b13e9b5353c",
+      "hash": "15b53f82fde9990fcc536f809e89380e3251b312bf24aa39e87ae989263e6ec7",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -249,7 +249,7 @@
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
       "ok": true,
-      "hash": "8709b1b91340486db7568ffb626172e4ebaea32667177cccfe62b2e210ec6941",
+      "hash": "c9701d2175b677b7641545b2057925b26a67b7ca404e19bf04e971800de6a91c",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
@@ -266,26 +266,26 @@
         "https://minfin.gov.gr/diakiryxi-g-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-d-nsis-dason-arkadias/": "Διακήρυξη Γ’ επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Δ/νσης Δασών Αρκαδίας."
       },
       "changed": true,
-      "new_candidates": [
-        {
-          "url": "https://minfin.gov.gr/diakiryxi-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tou-a-t-messinis/",
-          "title": "Διακήρυξη δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του Α.Τ. Μεσσήνης"
-        }
-      ]
+      "new_candidates": []
     },
     "efka": {
       "name": "e-ΕΦΚΑ",
       "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha",
       "ok": true,
-      "hash": "02ceeebb39654bb20622c85e9f72393fe3e56318a5d9d51b7edc0a5673f6a7f4",
+      "hash": "86647f943fecfbde4fac3668e0e45586c4c1016507670c79c11c99e2b8c90037",
       "links": {
         "https://www.e-efka.gov.gr/el/kentro-eispraxes-asphalistikon-opheilon-keao": "Κέντρο Είσπραξης Ασφαλιστικών Οφειλών (K.E.A.O.)",
+        "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/geniko-eggrafo-405825424-12-2026": "24 Δεκ 2026 Γενικό Έγγραφο 4058254/24-12-2026 Teaser Description Προαιρετική ασφάλιση ανασφάλιστων διαζευγμένων για τον κλάδο ασθενείας σε είδος από τον e -ΕΦΚΑ , σύμφωνα με τις διατάξεις της παρ. 4 του άρθρου 22 του ν. 4529/2018",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-262026": "17 Δεκ 2026 Εγκύκλιος 26/2026 Teaser Description Αναπροσαρμογή, από 01.01.2027, των ορίων των ημερήσιων μισθών και των τεκμαρτών ημερομισθίων των ασφαλιστικών κλάσεων.",
-        "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-3": "09 Δεκ 2026 Γενικό Έγγραφο Teaser Description Παράταση της αναπροσαρμογής των ποσών των ασφαλιστικών κατηγοριών Μη Μισθωτών (Ελ. Επαγγελματιών, Αυτοαπασχολούμενων και Αγροτών) βάσει της ετήσιας μεταβολής του Δείκτη Τιμών Καταναλωτή – Τροποποίηση άρθρου 38 του Ν.5167/2024",
-        "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-2": "25 Νοε 2026 Γενικό Έγγραφο Teaser Description Αναστολή και ρύθμιση ασφαλιστικών εισφορών για πληγέντες από τις πλημμύρες που εκδηλώθηκαν την 15η Αυγούστου 2026 σε περιοχές του Δήμου Ανατολικής Μάνης της Περιφερειακής Ενότητας Λακωνίας"
+        "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-3": "09 Δεκ 2026 Γενικό Έγγραφο Teaser Description Παράταση της αναπροσαρμογής των ποσών των ασφαλιστικών κατηγοριών Μη Μισθωτών (Ελ. Επαγγελματιών, Αυτοαπασχολούμενων και Αγροτών) βάσει της ετήσιας μεταβολής του Δείκτη Τιμών Καταναλωτή – Τροποποίηση άρθρου 38 του Ν.5167/2024"
       },
-      "changed": false,
-      "new_candidates": []
+      "changed": true,
+      "new_candidates": [
+        {
+          "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/geniko-eggrafo-405825424-12-2026",
+          "title": "24 Δεκ 2026 Γενικό Έγγραφο 4058254/24-12-2026 Teaser Description Προαιρετική ασφάλιση ανασφάλιστων διαζευγμένων για τον κλάδο ασθενείας σε είδος από τον e -ΕΦΚΑ , σύμφωνα με τις διατάξεις της παρ. 4 του άρθρου 22 του ν. 4529/2018"
+        }
+      ]
     },
     "gazette": {
       "name": "Εθνικό Τυπογραφείο",
@@ -356,16 +356,21 @@
       "name": "e-ΕΦΚΑ – εγκύκλιος 4/2026",
       "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-42026",
       "ok": true,
-      "hash": "3d1d3d69448618bd6f05478366ac5a7e9a556826cdc947acd60429c12267ba66",
+      "hash": "7821ad21ba0d1ffc00c8ff6150c5324ee6857475bb6b7075c435835966bb0dac",
       "links": {
         "https://www.e-efka.gov.gr/el/kentro-eispraxes-asphalistikon-opheilon-keao": "Κέντρο Είσπραξης Ασφαλιστικών Οφειλών (K.E.A.O.)",
+        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-437": "24 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Καταβολή αναδρομικών σε 109 συνταξιούχους του τ. Δημοσίου σε εκτέλεση αποφάσεων του Ελεγκτικού Συνεδρίου",
         "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-436": "14 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Καταβολή Αδειοδωροσήμου Χριστουγέννων 2026 σε εργατοτεχνίτες οικοδόμους",
         "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-435": "11 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Ενεργοποίηση της ηλεκτρονικής υπηρεσίας επιλογής ασφαλιστικής κατηγορίας για το έτος 2027 για ελεύθερους επαγγελματίες, αυτοαπασχολούμενους, αγρότες…",
-        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-433": "09 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Ημερομηνίες πληρωμής των συντάξεων μηνός Ιανουαρίου 2027",
-        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-432": "03 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Από τις 3 Δεκεμβρίου η νέα ρύθμιση ασφαλιστικών οφειλών έως 120 δόσεις"
+        "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-433": "09 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Ημερομηνίες πληρωμής των συντάξεων μηνός Ιανουαρίου 2027"
       },
-      "changed": false,
-      "new_candidates": []
+      "changed": true,
+      "new_candidates": [
+        {
+          "url": "https://www.e-efka.gov.gr/el/deltia-typoy/deltio-typoy-437",
+          "title": "24 Δεκ ΔΕΛΤΙΟ ΤΥΠΟΥ Καταβολή αναδρομικών σε 109 συνταξιούχους του τ. Δημοσίου σε εκτέλεση αποφάσεων του Ελεγκτικού Συνεδρίου"
+        }
+      ]
     }
   },
   "health": {
@@ -695,6 +700,17 @@
         "elstat",
         "aade",
         "finance"
+      ],
+      "failed_checks": []
+    },
+    {
+      "at": "2026-12-24T14:03:50.748962+00:00",
+      "changed_sources": [
+        "omed",
+        "aade",
+        "finance",
+        "efka",
+        "efka_rules"
       ],
       "failed_checks": []
     }
