@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T14:00:22.390851+00:00",
+  "checked_at": "2026-12-26T13:25:32.228886+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -93,7 +93,7 @@
         "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης",
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "omed": {
@@ -203,7 +203,7 @@
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-11122026": "Δελτίο Τύπου 11/12/2026 ΑΑΔΕ–ΔΕΟΣ: Συνταξιούχος πλαστικός χειρουργός έκανε αδήλωτες αισθητικές επεμβάσεις σε ιδιωτική κλινική – Κατασχέθηκαν πλαστά σκευάσματα botox",
         "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-10122026": "Δελτίο Τύπου 10/12/2026 Ενισχύεται η συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "labour": {
@@ -241,7 +241,7 @@
         "https://ypergasias.gov.gr/prokiryxi-gia-tin-plirosi-mias-1-theseos-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ananeosis-ap-2/": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΕΩΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ",
         "https://ypergasias.gov.gr/mataiosi-prokiryxis-gia-tin-plirosi-mias-1-thesis-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ana/": "ΜΑΤΑΙΩΣΗ ΠΡΟΚΗΡΥΞΗΣ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ."
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "finance": {
@@ -342,7 +342,7 @@
         "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης",
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους"
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "efka_rules": {
