@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T16:56:28.569866+00:00",
+  "checked_at": "2026-12-29T15:12:41.684191+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -33,7 +33,7 @@
       "name": "Υπουργείο · μητρώο ΣΣΕ",
       "url": "https://ypergasias.gov.gr/syllogikes-rythmiseis-ergasias/",
       "ok": true,
-      "hash": "27d6a1c1b51b8bcff2cf81d675e4323e04a63b35263f4efa599fc200f2b65e5d",
+      "hash": "f235165c3aa513761a2fc5cb7186c37a90107e2b6602100742f87dad4cf53d65",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -58,14 +58,14 @@
         "https://ypergasias.gov.gr/apascholisi/stratigiki-dexiotiton-ergatikou-dynamikou/": "Στρατηγική Δεξιοτήτων Εργατικού Δυναμικού",
         "https://ypergasias.gov.gr/koinoniki-asfalisi/syntaxeis/prosyntaxiodotikes-paroches/": "Προσυνταξιοδοτικές Παροχές"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "business_cba_2026": {
       "name": "Υπουργείο · επιχειρησιακές ΣΣΕ 2026",
       "url": "https://ypergasias.gov.gr/epicheirisiakes-sse-etous-2026-a-examino/",
       "ok": true,
-      "hash": "41b512da1290fed81d5947ead2042c546de741d1c195ff24b762b33cac07892a",
+      "hash": "cc1bdaeb962706f213b87fc55419b1ccab005866406a473f4efffa16d4de6e4c",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -93,7 +93,7 @@
         "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης",
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "omed": {
@@ -180,7 +180,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "ea375ebe398500f60b78d5568bf9dd4be396132a031f5e9f2528191e51944752",
+      "hash": "74aa5f2ae63e5e78128dca73456c3071e3be1f73a96576529e05035a0067e1f2",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -200,17 +200,16 @@
         "https://www.aade.gr/omogeneis-katoikoi-exoterikoy/dikaiomata-forologoymenon": "Δικαιώματα φορολογούμενων",
         "https://www.aade.gr/omogeneis-katoikoi-exoterikoy/dikaiomata-forologoymenon/dikaioma-ypobolis-forologikis-dilosis": "Δικαίωμα υποβολής φορολογικής δήλωσης",
         "https://www.aade.gr/fota": "Εκπαίδευση - Φορολογική & Τελωνειακή Ακαδημία",
-        "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-11122026": "Δελτίο Τύπου 11/12/2026 ΑΑΔΕ–ΔΕΟΣ: Συνταξιούχος πλαστικός χειρουργός έκανε αδήλωτες αισθητικές επεμβάσεις σε ιδιωτική κλινική – Κατασχέθηκαν πλαστά σκευάσματα botox",
-        "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-10122026": "Δελτίο Τύπου 10/12/2026 Ενισχύεται η συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος"
+        "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-11122026": "Δελτίο Τύπου 11/12/2026 ΑΑΔΕ–ΔΕΟΣ: Συνταξιούχος πλαστικός χειρουργός έκανε αδήλωτες αισθητικές επεμβάσεις σε ιδιωτική κλινική – Κατασχέθηκαν πλαστά σκευάσματα botox"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "labour": {
       "name": "Υπουργείο Εργασίας",
       "url": "https://ypergasias.gov.gr/",
       "ok": true,
-      "hash": "d5f11d26ec539823e2ce1cdf6e5eb01ee1b90aff46799543fa75308b6a5b138a",
+      "hash": "f506c3e6195367da693f2b17ae130b8a35df989a4b5b9ea4f330a4fda4b1d73b",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -241,14 +240,14 @@
         "https://ypergasias.gov.gr/prokiryxi-gia-tin-plirosi-mias-1-theseos-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ananeosis-ap-2/": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΕΩΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ",
         "https://ypergasias.gov.gr/mataiosi-prokiryxis-gia-tin-plirosi-mias-1-thesis-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ana/": "ΜΑΤΑΙΩΣΗ ΠΡΟΚΗΡΥΞΗΣ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ."
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "finance": {
       "name": "Υπουργείο Οικονομικών",
       "url": "https://minfin.gov.gr/",
       "ok": true,
-      "hash": "986bb10c12f78015832a4196821aa49f5ae116ce7ce3872ea44a3ad23b99769a",
+      "hash": "0c762ef43959826f8005d538971746c5a12ace29dd6e6188bfa4c09d6873a02d",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
@@ -261,14 +260,14 @@
         "https://minfin.gov.gr/kodikopoiisi-forologikis-nomothesias/": "Κωδικοποίηση Φορολογικής – Τελωνειακής Νομοθεσίας",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/programma-stegasi-kai-ergasia/": "Πρόγραμμα «Στέγαση και Εργασία»",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/pagies-rythmiseis-24-doseon-se-eforia-kai-asfalistika-tameia/": "Πάγιες ρυθμίσεις 24 δόσεων σε εφορία και ασφαλιστικά ταμεία",
-        "https://minfin.gov.gr/diakiryxi-v-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-dioikisis-pyrosvestikis-ypiresias-n-zakynthou/": "Διακήρυξη Β’ Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου για τη στέγαση της Διοίκησης Πυροσβεστικής Υπηρεσίας Ν. Ζακύνθου",
-        "https://minfin.gov.gr/diakiryxi-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tou-a-t-messinis/": "Διακήρυξη δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του Α.Τ. Μεσσήνης"
+        "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-ton-genikon-archeion-tou-kratous-tmima-evrytanias/": "Διακήρυξη Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση των Γενικών Αρχείων του Κράτους – Τμήμα Ευρυτανίας",
+        "https://minfin.gov.gr/diakiryxi-v-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-dioikisis-pyrosvestikis-ypiresias-n-zakynthou/": "Διακήρυξη Β’ Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου για τη στέγαση της Διοίκησης Πυροσβεστικής Υπηρεσίας Ν. Ζακύνθου"
       },
       "changed": true,
       "new_candidates": [
         {
-          "url": "https://minfin.gov.gr/diakiryxi-v-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-gia-ti-stegasi-tis-dioikisis-pyrosvestikis-ypiresias-n-zakynthou/",
-          "title": "Διακήρυξη Β’ Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου για τη στέγαση της Διοίκησης Πυροσβεστικής Υπηρεσίας Ν. Ζακύνθου"
+          "url": "https://minfin.gov.gr/diakiryxi-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-ton-genikon-archeion-tou-kratous-tmima-evrytanias/",
+          "title": "Διακήρυξη Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση των Γενικών Αρχείων του Κράτους – Τμήμα Ευρυτανίας"
         }
       ]
     },
@@ -282,7 +281,7 @@
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/geniko-eggrafo-405825424-12-2026": "24 Δεκ 2026 Γενικό Έγγραφο 4058254/24-12-2026 Teaser Description Προαιρετική ασφάλιση ανασφάλιστων διαζευγμένων για τον κλάδο ασθενείας σε είδος από τον e -ΕΦΚΑ , σύμφωνα με τις διατάξεις της παρ. 4 του άρθρου 22 του ν. 4529/2018",
         "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-262026": "17 Δεκ 2026 Εγκύκλιος 26/2026 Teaser Description Αναπροσαρμογή, από 01.01.2027, των ορίων των ημερήσιων μισθών και των τεκμαρτών ημερομισθίων των ασφαλιστικών κλάσεων."
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "gazette": {
@@ -298,7 +297,7 @@
       "name": "ΥΠΕΘΟΟ – φορολογικός οδηγός",
       "url": "https://minfin.gov.gr/forologiki-politiki/forologikos-odigos/forologia-eisodimatos/",
       "ok": true,
-      "hash": "95b72c9d850156fb3b2652a5857a7bd2d4bfbcb1c9985f6cce67f75e22cb27b7",
+      "hash": "260623a46314eb2c7a5a0cdcb5367546c1eb396970176a7f584a0142c198ab26",
       "links": {
         "https://minfin.gov.gr/ypourgeio/politiki-igesia/yfypourgos-ethnikis-oikonomias-kai-oikonomikon-armodios-gia-ti-forologiki-politiki/": "Υφυπουργός Εθνικής Οικονομίας και Οικονομικών, αρμόδιος για τη Φορολογική Πολιτική",
         "https://minfin.gov.gr/ypourgeio/genikes-grammateies/g-g-forologikis-politikis/": "Γ.Γ. Φορολογικής Πολιτικής",
@@ -312,14 +311,14 @@
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/programma-stegasi-kai-ergasia/": "Πρόγραμμα «Στέγαση και Εργασία»",
         "https://minfin.gov.gr/diacheirisi-idiotikou-xreous/rythmisi-ofeilon/pagies-rythmiseis-24-doseon-se-eforia-kai-asfalistika-tameia/": "Πάγιες ρυθμίσεις 24 δόσεων σε εφορία και ασφαλιστικά ταμεία"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "minimum": {
       "name": "Υπουργείο Εργασίας – κατώτατος μισθός",
       "url": "https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/",
       "ok": true,
-      "hash": "325cc49c0ef163750d4c1dd7be470fc64a314f2b3f6a0d109eef6263754ad8cd",
+      "hash": "0eb0175bbebae99a1c3b7e0b0bc01e978c6aecf00b8dd70ab529c3b8ca440d1e",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -346,7 +345,7 @@
         "https://ypergasias.gov.gr/n-kerameos-sto-ert-news-noritera-oi-syntaxeis-ianouariou-me-afxisi-29-kai-pliri-katargisi-tis-prosopikis-diaforas-tria-nea-programmata-apascholisis/": "Ν. Κεραμέως στο ERT News: Νωρίτερα οι συντάξεις Ιανουαρίου με αύξηση 2,9% και πλήρη κατάργηση της προσωπικής διαφοράς – Τρία νέα προγράμματα απασχόλησης",
         "https://ypergasias.gov.gr/se-leitourgia-to-psifiako-mitroo-syllogikon-rythmiseon-ergasias-nea-syllogiki-symvasi-ergasias-gia-pano-apo-80-000-ergazomenous/": "Σε λειτουργία το Ψηφιακό Μητρώο Συλλογικών Ρυθμίσεων Εργασίας – Νέα Συλλογική Σύμβαση Εργασίας για πάνω από 80.000 εργαζόμενους"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "efka_rules": {
@@ -721,6 +720,19 @@
       "changed_sources": [
         "finance",
         "efka"
+      ],
+      "failed_checks": []
+    },
+    {
+      "at": "2026-12-29T15:12:41.684191+00:00",
+      "changed_sources": [
+        "cba_registry",
+        "business_cba_2026",
+        "aade",
+        "labour",
+        "finance",
+        "tax_rules",
+        "minimum"
       ],
       "failed_checks": []
     }
