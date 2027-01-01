@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T14:43:29.144135+00:00",
+  "checked_at": "2027-01-01T15:08:28.787983+00:00",
   "sources": {
     "lci": {
       "name": "Eurostat · δείκτης ωριαίων μισθών D11",
@@ -65,7 +65,7 @@
       "name": "Υπουργείο · επιχειρησιακές ΣΣΕ 2026",
       "url": "https://ypergasias.gov.gr/epicheirisiakes-sse-etous-2026-a-examino/",
       "ok": true,
-      "hash": "1837607c729dc18a0cd599b487184bb17f05192942c088d1824df9e11692576e",
+      "hash": "369900760ae67efe33659aec432602586e956bef6899e18d9b0ea4a724489b76",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -116,52 +116,11 @@
       "name": "ΕΛΣΤΑΤ · ημερολόγιο δημοσιεύσεων",
       "url": "https://www.statistics.gr/el/web/guest/calendar",
       "ok": true,
-      "hash": "90fea25a8bfb6cac21c90ca7d626e83af2a6baaae80fea51429b4760f3494f80",
+      "hash": "1dbecb5d85b9558c05a2adc5a98bf5bd97118536331bba9916ea6e2753209c9a",
       "links": {
-        "https://www.statistics.gr/el/international-organizations-cooperation": "Συνεργασία με Διεθνείς Οργανισμούς",
-        "https://www.statistics.gr/documents/20181/e4ce528e-43f4-19bf-da9d-8eb7a863907d": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/535db0b1-e741-13af-4792-5c4f1195e6bb": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/0a03f0ff-6fef-9690-339b-af7e24bc4bd6": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/c9be367a-aca9-e6ba-c077-89cad3daf903": "Βραχυχρόνιοι Δείκτες Απασχόλησης",
-        "https://www.statistics.gr/documents/20181/416dda9c-b3bb-c831-3326-b3f67b0ec711": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/6735a60a-f625-20f9-fb87-f811d76c984d": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/0d4d9dad-6be3-ec54-0cae-fcfb9844fdfe": "Έρευνα εργατικού δυναμικού",
-        "https://www.statistics.gr/documents/20181/082b25e0-a31b-2bed-f123-0823c3c8d5dc": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών",
-        "https://www.statistics.gr/documents/20181/2bab5abe-7a5b-1c20-f4e0-ece7a1b8b7b8": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/4183cb05-2a0b-5800-4e76-c4b0839608ce": "Δείκτης μισθολογικού κόστους",
-        "https://www.statistics.gr/documents/20181/6bb582a3-f86e-f2a8-406b-9a0555c9fea8": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/b6a507c4-fd99-e8e3-d276-8a7e8491fade": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/d2a32ae2-9df0-7e10-624e-ad36a30b5ca3": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/b61d2195-1b0f-b6e4-a5db-61358b064940": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/1f658874-2861-884a-5a50-9c70ba5cb3e4": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/6320ed29-cec6-f13e-04d1-4ab62ea5f0f0": "Έρευνα εργατικού δυναμικού",
-        "https://www.statistics.gr/documents/20181/5413970a-b03c-8be2-7bb9-79fa189ac47a": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών",
-        "https://www.statistics.gr/documents/20181/0ef01dcf-ffaf-bbfb-54b9-13f9f5980220": "Δείκτης μισθολογικού κόστους",
-        "https://www.statistics.gr/documents/20181/89859edd-653b-934d-ac14-2ca749d5dad9": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/b5cb8395-673f-12df-ec2a-9b4dae2664cd": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/b3630b32-3eca-168e-f2f8-30d7b24e4e9f": "Έρευνα εργατικών ατυχημάτων",
-        "https://www.statistics.gr/documents/20181/f230123a-1882-2348-af88-c8d3006c2f73": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/abde8b71-2b67-7355-eed2-46b871dbf535": "Κίνηση καταλυμάτων βραχυχρόνιας μίσθωσης που δραστηριοποιούνται μέσω ψηφιακών πλατφορμών (Πειραματική Στατιστική)",
-        "https://www.statistics.gr/documents/20181/d894e610-b504-e23f-8654-fc3cebac2fea": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/a42715ca-86bc-c708-84b7-e013e89f6f02": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/c74980f5-58a4-b4e1-b689-2aa5cf610b70": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/5ed934cf-41ba-169e-4f33-b1c6dbd5eb3c": "Έρευνα εργατικού δυναμικού",
-        "https://www.statistics.gr/documents/20181/1ea180a6-545e-bea8-3e7e-bd82ba111418": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/f1fb51bd-9a33-ae74-cfd4-15074d16ed12": "Δείκτης μισθολογικού κόστους",
-        "https://www.statistics.gr/documents/20181/eefe968d-77ae-2e9b-1f43-5f2f0bcbc3bf": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών",
-        "https://www.statistics.gr/documents/20181/fd2b82d4-6a85-ebd3-02c1-c124ef18e23e": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/eaa66ced-cef9-0f2e-8236-f134ba102955": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/a3bf4ee2-8354-5a10-31ad-eb38c2ba2c5c": "Ad hoc έρευνα για το συνδυασμό οικογενειακής ζωής και εργασίας",
-        "https://www.statistics.gr/documents/20181/1a5a143b-bf68-04c6-3899-f0733be0e4ae": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/853c6e10-3a68-bfea-2ee7-7beacf652b53": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/6e38dcc9-bd0e-f126-7e74-c8efdaa9ecd7": "Έρευνα εργατικού δυναμικού (μηνιαίες εκτιμήσεις)",
-        "https://www.statistics.gr/documents/20181/c924886b-fe1a-02f8-7588-da3244ecb08b": "Έρευνα εργατικού δυναμικού",
-        "https://www.statistics.gr/documents/20181/b92de907-79a9-8f5f-e163-2e1c84481813": "Χορήγηση αδειών κυκλοφορίας οχημάτων",
-        "https://www.statistics.gr/documents/20181/3e2c57a3-66ea-a983-1e40-23964d255a78": "Δείκτης μισθολογικού κόστους",
-        "https://www.statistics.gr/documents/20181/ada08576-90bb-ceae-635e-35a4466b0dc6": "Δείκτες απασχόλησης, ωρών εργασίας και αμοιβών",
-        "https://www.statistics.gr/documents/20181/bc6cab98-c18e-65c5-577b-0dd5b9140754": "Δημογραφικά και κοινωνικά χαρακτηριστικά των αυτοαπασχολούμενων"
+        "https://www.statistics.gr/el/international-organizations-cooperation": "Συνεργασία με Διεθνείς Οργανισμούς"
       },
-      "changed": false,
+      "changed": true,
       "new_candidates": []
     },
     "randstad": {
@@ -179,7 +138,7 @@
       "name": "ΑΑΔΕ",
       "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
       "ok": true,
-      "hash": "3fbf0a5c1d8e3acb3ab9d2df40b91880abeea5930c22c63e0bcf9a1bd1ca688a",
+      "hash": "f29770064b12cc777e83c1c2b1f4ba67cb1aec762a66c14fccba49abb7b3e8d6",
       "links": {
         "https://www.aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/oroi-politiki-hrisis-kai-epexergasias-dedomenon-prosopikoy-haraktira-sta": "Όροι & Πολιτική Χρήσης και Επεξεργασίας Δεδομένων Προσωπικού Χαρακτήρα στα Social Media",
         "https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy": "Θέματα διεθνούς φορολογικού περιεχομένου",
@@ -237,7 +196,7 @@
         "https://ypergasias.gov.gr/prokiryxi-gia-tin-plirosi-mias-1-theseos-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ananeosis-ap-2/": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΕΩΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ",
         "https://ypergasias.gov.gr/mataiosi-prokiryxis-gia-tin-plirosi-mias-1-thesis-proistamenou-is-tis-genikis-diefthynsis-syntaxeon-toy-ilektronikou-ethnikou-forea-koinonikis-asfalisis-e-efka-me-trieti-thiteia-me-dynatotita-ana/": "ΜΑΤΑΙΩΣΗ ΠΡΟΚΗΡΥΞΗΣ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΜΙΑΣ (1) ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ/ΗΣ ΤΗΣ ΓΕΝΙΚΗΣ ΔΙΕΥΘΥΝΣΗΣ ΣΥΝΤΑΞΕΩΝ ΤOY ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΘΝΙΚΟΥ ΦΟΡΕΑ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ (e-ΕΦΚΑ) ΜΕ ΤΡΙΕΤΗ ΘΗΤΕΙΑ, ΜΕ ΔΥΝΑΤΟΤΗΤΑ ΑΝΑΝΕΩΣΗΣ ΑΠΑΞ."
       },
-      "changed": true,
+      "changed": false,
       "new_candidates": []
     },
     "finance": {
@@ -261,21 +220,8 @@
         "https://minfin.gov.gr/diakiryxi-g-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-ypiresias-diefthynsi-astynomias-florinas-kai-ton-yfistamenon-ypiresion-tis-edras-tis/": "Διακήρυξη Γ’ Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Υπηρεσίας «Διεύθυνση Αστυνομίας Φλώρινας και των Υφιστάμενων Υπηρεσιών της έδρας της»",
         "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-ypiresias-tmima-epitheorisis-ergasiakon-scheseont-e-e-s-florinas-tis-anexartitis-archis-epitheori/": "Διακήρυξη Α’ Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Υπηρεσίας Τμήμα Επιθεώρησης Εργασιακών Σχέσεων(Τ.Ε.Ε.Σ) Φλώρινας της Ανεξάρτητης Αρχής Επιθεώρησης Εργασίας"
       },
-      "changed": true,
-      "new_candidates": [
-        {
-          "url": "https://minfin.gov.gr/diakiryxi-v-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-ypiresias-dimosia-oikonomiki-ypiresia-florinasd-o-y-florinas-tis-anexartitis-archis-dimosion-esod/",
-          "title": "Διακήρυξη Β’ Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Υπηρεσίας Δημόσια Οικονομική Υπηρεσία Φλώρινας(Δ.Ο.Υ Φλώρινας) της Ανεξάρτητης Αρχής Δημοσίων Εσόδων"
-        },
-        {
-          "url": "https://minfin.gov.gr/diakiryxi-g-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-ypiresias-diefthynsi-astynomias-florinas-kai-ton-yfistamenon-ypiresion-tis-edras-tis/",
-          "title": "Διακήρυξη Γ’ Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Υπηρεσίας «Διεύθυνση Αστυνομίας Φλώρινας και των Υφιστάμενων Υπηρεσιών της έδρας της»"
-        },
-        {
-          "url": "https://minfin.gov.gr/diakiryxi-a-epanaliptikis-meiodotikis-dimoprasias-misthosis-akinitou-katallilou-gia-ti-stegasi-tis-ypiresias-tmima-epitheorisis-ergasiakon-scheseont-e-e-s-florinas-tis-anexartitis-archis-epitheori/",
-          "title": "Διακήρυξη Α’ Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση της Υπηρεσίας Τμήμα Επιθεώρησης Εργασιακών Σχέσεων(Τ.Ε.Ε.Σ) Φλώρινας της Ανεξάρτητης Αρχής Επιθεώρησης Εργασίας"
-        }
-      ]
+      "changed": false,
+      "new_candidates": []
     },
     "efka": {
       "name": "e-ΕΦΚΑ",
@@ -324,7 +270,7 @@
       "name": "Υπουργείο Εργασίας – κατώτατος μισθός",
       "url": "https://ypergasias.gov.gr/se-ischy-apo-simera-o-neos-katotatos-misthos-ofelei-15-ekatommyrio-polites/",
       "ok": true,
-      "hash": "43c55fa401f983e355a060eb9ce504aea9e5b5f3a9f37a49fe49f624cdd40a8c",
+      "hash": "97e0585fdaa6dd04b76e40b5b2e32b4c1506c439be0a7951c08cde09ec338a49",
       "links": {
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/": "Ατομικές Εργασιακές Σχέσεις",
         "https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/symvasi-exartimenis-ergasias/": "Σύμβαση Εξαρτημένης Εργασίας",
@@ -756,6 +702,16 @@
         "aade",
         "labour",
         "finance",
+        "minimum"
+      ],
+      "failed_checks": []
+    },
+    {
+      "at": "2027-01-01T15:08:28.787983+00:00",
+      "changed_sources": [
+        "business_cba_2026",
+        "elstat",
+        "aade",
         "minimum"
       ],
       "failed_checks": []
